@@ -1,6 +1,6 @@
 # Guion visual: «Why are flamingos born grey?» (5/12/2026)
 
-Formato `explainer`, categoría naturaleza, longitud estándar (control), rol `variant` del experimento B3-time-slots (se publica a las 00:30 de Madrid del día siguiente = 18:30 NY). Reglas de impacto `impact-v1` (pregunta concreta sobre el dato más llamativo, no «Why are flamingos pink?»). Escrito por el plan semanal del 30/11/2026; no ha gastado créditos.
+Formato `explainer`, categoría naturaleza, longitud estándar (control), rol `variant` del experimento B3-time-slots, hora 23:30 de Madrid (17:30 NY). Reglas de impacto `impact-v1` (pregunta concreta sobre el dato más llamativo, no «Why are flamingos pink?»). Escrito por el plan semanal del 30/11/2026; no ha gastado créditos.
 
 **Por qué se enviaría:** «el rosa no está en sus genes, está en su menú» y «los padres dan leche roja hasta quedarse pálidos» asombran y se cuentan en una frase.
 **Dato más fuerte (abre el vídeo):** el polluelo gris al lado del adulto rosa en el fotograma 0.

@@ -199,7 +199,7 @@
    }
   ],
   "plan_2026_11_23": "Monday plan of 2026-11-23: batch full and not closed (waits for 7-day figures of 2026-11-23), and the queue says time_slots opens only after B2-length closes. So 2026-11-26 and 2026-11-28 are `base` with length `standard` (control); no variant this week.",
-  "plan_2026_11_30": "Monday plan of 2026-11-30: B2-length is full and not formally closed (lightning_vs_sun reaches 7 days tonight; closes as failure at the review of 2026-12-07), and the queue says time_slots opens only after B2-length is closed, so no new batch was opened. All 7 daily reels 2026-12-01..2026-12-07 are `base` with length `standard` (control) and time 20:30 (control). They are also the first `impact-v1` reels: say so before using them to refresh a baseline (FACTORY step 4). time_slots (B3) can open in the plan of 2026-12-07 for the days from 2026-12-08. UPDATE same day: the owner asked to start the time-slot test now; B3-time-slots opened as next_batch (see there) and the plan entries were changed to variant/control."
+  "plan_2026_11_30": "Monday plan of 2026-11-30: B2-length is full and not formally closed (lightning_vs_sun reaches 7 days tonight; closes as failure at the review of 2026-12-07), and the queue says time_slots opens only after B2-length is closed, so no new batch was opened. All 7 daily reels 2026-12-01..2026-12-07 are `base` with length `standard` (control) and time 20:30 (control). They are also the first `impact-v1` reels: say so before using them to refresh a baseline (FACTORY step 4). time_slots (B3) can open in the plan of 2026-12-07 for the days from 2026-12-08. UPDATE same day: the owner asked to start the time test now and to try every slot except 20:30 (known); B3-time-slots opened as next_batch with 14:00, 17:30, 23:30 and 00:30, 3 reels each over two weeks."
  },
  "queue": [
   {
@@ -377,7 +377,7 @@
   "control": "20:30",
   "rule": "fixed: always use `control`. testing: use the option the week plan assigns in `experiment`; if the plan has no entry for today, alternate (the option with fewer videos in the log). decided: `control` is the winner and stays fixed.",
   "note_2026_11_16": "La usuaria decidió el 16/11 publicar el reel de ese día a las 00:30 (18:30 NY) sin esperar a cerrar B2-length. Es un dato adelantado del test de horario, NO una tanda: 2026-11-16 mezcla length=short y time_slot=00:30, así que no cuenta limpio para ninguno de los dos; mencionarlo al medir.",
-  "note_2026_11_30": "La dueña pidió empezar ya (30/11). testing: B3-time-slots en next_batch; la opción de cada día está en el campo `experiment` de growth/week_plan.json."
+  "note_2026_11_30": "La dueña pidió empezar ya y probar varias horas (30/11). testing: B3-time-slots en next_batch prueba 14:00, 17:30, 23:30 y 00:30 (3 reels cada una) contra 20:30 como referencia conocida; la hora de cada día está en el campo `experiment` y en `scheduled` de growth/week_plan.json."
  },
  "hook_style": {
   "status": "fixed",
@@ -441,14 +441,19 @@
   "id": "B3-time-slots",
   "status": "running",
   "test": "time_slots",
-  "variant": "00:30",
+  "variant": [
+   "14:00",
+   "17:30",
+   "23:30",
+   "00:30"
+  ],
   "control": "20:30",
   "opened": "2026-11-30",
-  "opened_by": "the owner, 30/11/2026 in chat: «Empieza con la prueba del horario ya» (before B2-length closes formally; B2's outcome is already locked and its 3 videos are published, so no video carries two variables)",
-  "hypothesis": "Publishing at 00:30 Madrid (6:30 pm New York, 3:30 pm Los Angeles, the US evening window) reaches more of the mostly-US audience than 20:30 Madrid (2:30 pm NY), so the 00:30 reels get more Instagram views and a lower 3-second skip rate. Measured on the 7-day figures of the 3 variant reels (2026-12-01, 2026-12-03, 2026-12-05) against the controls of the same week (2026-12-02, 2026-12-04, 2026-12-06), all impact-v1 and standard length.",
-  "schedule_rule": "00:30 means 00:30 Madrid of the NEXT calendar day (the reel dated D is scheduled at D+1 00:30 +01:00 = 18:30 NY on D), as on 2026-11-16. Controls at D 20:30.",
+  "opened_by": "the owner, 30/11/2026 in chat: «Empieza con la prueba del horario ya» and then «Prueba más horas ya que tenemos la opción y ya sabemos cómo funciona a las 20:30». So every reel of the batch goes at a non-20:30 slot; 20:30 is the known reference.",
+  "hypothesis": "The mostly-US audience is online at other hours than 20:30 Madrid (2:30 pm NY). Each of the four other slots (14:00 = 8 am NY, 17:30 = 11:30 am NY, 23:30 = 5:30 pm NY, 00:30 = 6:30 pm NY) is tried on 3 reels; a slot that gets clearly more Instagram views than the 20:30 reference, without a higher 3-second skip rate, becomes the new time. Measured on 7-day figures.",
+  "schedule_rule": "00:30 means 00:30 Madrid of the NEXT calendar day (reel dated D goes out at D+1 00:30 +01:00). The other slots are on the reel's own date. Each week_plan entry has the exact `scheduled` time.",
   "measurement": {
-   "note": "Time of day changes reach, not how well the video holds people, so watch_pct is reported but NOT decisive. Baseline = the batch's own controls, because every reel from 2026-12-01 uses the new impact-v1 script rules and older reels are not comparable.",
+   "note": "Time changes reach, not how well the video holds people: watch_pct is reported, not decisive. The reference is 20:30 because the owner considers it known; caveat: the 20:30 reels before 2026-12-01 use the old script rules (impact-v1 starts 2026-12-01), so a small rise could come from the new rules, not the hour. Hence a high bar (+20% in 2 of 3) and comparing the four slots with each other too.",
    "decisive": [
     "ig_views (IGRE23)",
     "ig_skip_rate_3s (IGRE30)"
@@ -457,26 +462,35 @@
     "youtube_views and tiktok_views from Buffer get_post",
     "watch_pct and average watch seconds",
     "(likes+comments+shares+saves) per 100 views",
-    "followers gained in the 48 h after each post"
+    "followers gained in the 48 h after each post",
+    "the ranking of the four slots by median ig_views"
    ],
-   "baseline": "median ig_views and median ig_skip_rate_3s of the controls 2026-12-02, 2026-12-04, 2026-12-06 (final 7-day figures); also report against the usual last-5 base/control median, flagged as not comparable (pre impact-v1)."
+   "baseline": "median ig_views and median ig_skip_rate_3s of the last 5 final reels published at 20:30 with role base or control (the usual baseline)."
   },
-  "success": "in at least 2 of the 3 variant reels, ig_views is more than 20% above the control median AND ig_skip_rate_3s is not higher than the control median",
-  "failure": "in at least 2 of the 3 variant reels, ig_views is more than 20% below the control median",
-  "inconclusive": "anything else: repeat once (B3b-time-slots); if still inconclusive, keep 20:30.",
-  "adopt": "if it succeeds, 00:30 becomes the time_slots control.",
-  "slots": 3,
+  "success": "per slot: in at least 2 of its 3 reels, ig_views is more than 20% above the 20:30 baseline AND ig_skip_rate_3s is not higher than the baseline. If several slots succeed, adopt the one with the highest median ig_views.",
+  "failure": "per slot: in at least 2 of its 3 reels, ig_views is more than 20% below the baseline; that slot is dropped.",
+  "inconclusive": "a slot that neither succeeds nor fails: if no slot succeeds, keep 20:30 and repeat only the best-ranked slot once (B3b).",
+  "adopt": "the winning slot becomes the time_slots control.",
+  "slots": 12,
   "videos": [
    "2026-12-01",
-   "2026-12-03",
-   "2026-12-05"
-  ],
-  "controls": [
    "2026-12-02",
+   "2026-12-03",
    "2026-12-04",
+   "2026-12-05",
    "2026-12-06",
    "2026-12-07"
   ],
-  "note": "Variants and controls alternate day by day so topic, category and week effects spread over both. Topics: 1/12 knuckles (body, myth), 3/12 Apollo vs phone (tech, versus), 5/12 flamingos (nature, explainer) at 00:30; 2/12 Mars (space, quiz), 4/12 ant-size (science, what_if), 6/12 Vikings (history, myth) at 20:30. 7/12 liver is a control at 20:30 but outside the comparison set (extra point). Final figures: last variant 2026-12-05 (posted 12-06 00:30) is 7 days old on 2026-12-13, so the batch closes at the review of 2026-12-14."
+  "note": "12 reels (4 slots x 3), over two weeks. This week (7): 23:30 on 1 and 5 Dec, 17:30 on 2 and 7 Dec, 00:30 on 3 and 6 Dec, 14:00 on 4 Dec. Remaining 5 for the plan of 2026-12-07 (reels 8-12 Dec): 14:00 x2, 17:30, 23:30, 00:30, spread over different weekdays than this week. No reel at 20:30 while the batch runs. Verdict after the 12th reel has 7-day figures (review of 2026-12-21).",
+  "per_option": 3,
+  "assignment": {
+   "2026-12-01": "23:30",
+   "2026-12-02": "17:30",
+   "2026-12-03": "00:30",
+   "2026-12-04": "14:00",
+   "2026-12-05": "23:30",
+   "2026-12-06": "00:30",
+   "2026-12-07": "17:30"
+  }
  }
 }
