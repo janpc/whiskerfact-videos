@@ -1,6 +1,6 @@
 # Guion visual: «Vikings wore horned helmets. Myth or fact?» (6/12/2026)
 
-Formato `myth`, categoría historia, longitud estándar (control), rol `base`. Reglas de impacto `impact-v1`. Escrito por el plan semanal del 30/11/2026; no ha gastado créditos.
+Formato `myth`, categoría historia, longitud estándar (control), rol `control` del experimento B3-time-slots (20:30 Madrid). Reglas de impacto `impact-v1`. Escrito por el plan semanal del 30/11/2026; no ha gastado créditos.
 
 **Por qué se enviaría:** los cuernos vikingos son un disfraz de toda la vida; que salieran de una ópera de 1876 —y que los cascos con cuernos sí existieran, pero 1.700 años antes— es justo el dato que se manda al amigo que va de vikingo en carnaval.
 **Dato más fuerte (abre el vídeo):** el casco con cuernos grande en el fotograma 0; en la segunda frase, «solo se han encontrado dos cascos vikingos casi completos y ninguno tiene cuernos».

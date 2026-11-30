@@ -1,6 +1,6 @@
 # Guion visual: «Which organ grows back after losing two-thirds? Pop quiz.» (7/12/2026)
 
-Formato `quiz`, categoría cuerpo (`body`), longitud estándar (control), rol `base`. Reglas de impacto `impact-v1`; regla 5b (pregunta primero, etiqueta «Pop quiz» después). Escrito por el plan semanal del 30/11/2026; no ha gastado créditos. **Se renderiza en la noche del domingo 6 al lunes 7**, antes del próximo plan semanal: el plan del 7/12 debe dejar esta entrada sin tocar.
+Formato `quiz`, categoría cuerpo (`body`), longitud estándar (control), rol `control` del experimento B3-time-slots (20:30 Madrid). Reglas de impacto `impact-v1`; regla 5b (pregunta primero, etiqueta «Pop quiz» después). Escrito por el plan semanal del 30/11/2026; no ha gastado créditos. **Se renderiza en la noche del domingo 6 al lunes 7**, antes del próximo plan semanal: el plan del 7/12 debe dejar esta entrada sin tocar.
 
 **Por qué se enviaría:** «puedes perder dos tercios del hígado y te vuelve a crecer» asombra, y el donante vivo (los dos trozos crecen) lo hace humano. Sin sangre ni quirófano explícito.
 **Dato más fuerte (abre el vídeo):** el hígado con la parte que falta (línea de puntos) y que vuelve a crecer en el fotograma 0.

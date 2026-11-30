@@ -33,15 +33,17 @@
    "finger_joint_cutaway",
    "mri_scanner"
   ],
-  "notes": "Strongest fact: one doctor (Donald Unger) cracked only his left hand's knuckles for ~60 years and neither hand got arthritis (Ig Nobel 2009); larger studies (deWeber 2011, Castellanos 1990) found no link, though one found more hand swelling. The pop = a gas bubble forming in the joint fluid (MRI, Kawchuk 2015, PLOS ONE). Send filter: everyone has been told 'you'll get arthritis'. Hook (myth: claim first, label after; control question style). Category body: rotation after history (28/11). Format myth: tie at 3 with quiz/versus/what_if, used longest ago (18/11). Closing: loop only (Ig Nobel as final twist). Sources to check on the day: Unger 1998 (Arthritis & Rheumatism), Scientific American, Harvard Health, deWeber 2011, Kawchuk 2015, Versus Arthritis. Length standard.",
+  "notes": "Strongest fact: one doctor (Donald Unger) cracked only his left hand's knuckles for ~60 years and neither hand got arthritis (Ig Nobel 2009); larger studies (deWeber 2011, Castellanos 1990) found no link, though one found more hand swelling. The pop = a gas bubble forming in the joint fluid (MRI, Kawchuk 2015, PLOS ONE). Send filter: everyone has been told 'you'll get arthritis'. Hook (myth: claim first, label after; control question style). Category body: rotation after history (28/11). Format myth: tie at 3 with quiz/versus/what_if, used longest ago (18/11). Closing: loop only (Ig Nobel as final twist). Sources to check on the day: Unger 1998 (Arthritis & Rheumatism), Scientific American, Harvard Health, deWeber 2011, Kawchuk 2015, Versus Arthritis. Length standard (fixed control). Time slot: 00:30 of the next day (variant B3).",
   "experiment": {
-   "batch": "B2-length",
-   "test": "length",
-   "option": "standard",
-   "role": "base"
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "00:30",
+   "role": "variant"
   },
   "storyboard": "growth/storyboards/2026-12-01_knuckle_cracking.md",
-  "script_rules": "impact-v1"
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-02T00:30:00+01:00",
+  "length": "standard"
  },
  {
   "date": "2026-12-02",
@@ -87,15 +89,17 @@
    "wet_mars",
    "drill_hole"
   ],
-  "notes": "Strongest fact: Mars is literally covered in rust, and a 2025 study (Valantinas et al., Nature Communications; Brown + Bern) found the best match is ferrihydrite, a rust that forms with cool water, not dry hematite. Options A lava / B rust / C sunlight. Bonus: the red is skin deep; drilled powder is grey (Curiosity). Send filter: 'Mars is rusty and the rust needed water'. From growth/topics.md (space, 'Why is Mars red?', 7). Category space: rotation after body. Format quiz: fewest reels, used longest ago (21/11). Quiz rule 5b: question first, label after. Sources: NASA/JPL 25/2/2025, Brown University news, Astronomy.com, NASA Mars facts. Length standard.",
+  "notes": "Strongest fact: Mars is literally covered in rust, and a 2025 study (Valantinas et al., Nature Communications; Brown + Bern) found the best match is ferrihydrite, a rust that forms with cool water, not dry hematite. Options A lava / B rust / C sunlight. Bonus: the red is skin deep; drilled powder is grey (Curiosity). Send filter: 'Mars is rusty and the rust needed water'. From growth/topics.md (space, 'Why is Mars red?', 7). Category space: rotation after body. Format quiz: fewest reels, used longest ago (21/11). Quiz rule 5b: question first, label after. Sources: NASA/JPL 25/2/2025, Brown University news, Astronomy.com, NASA Mars facts. Length standard (fixed control). Time slot: 20:30 (control B3).",
   "experiment": {
-   "batch": "B2-length",
-   "test": "length",
-   "option": "standard",
-   "role": "base"
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "20:30",
+   "role": "control"
   },
   "storyboard": "growth/storyboards/2026-12-02_mars_red.md",
-  "script_rules": "impact-v1"
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-02T20:30:00+01:00",
+  "length": "standard"
  },
  {
   "date": "2026-12-03",
@@ -134,15 +138,17 @@
    "phone_chip",
    "rope_memory"
   ],
-  "notes": "3 rounds, same units: memory (AGC ~4 KB erasable vs typical phone 8 GB -> ~2 million x, phone), clock ticks per second (2.048 MHz vs ~3 GHz, phone), crewed Moon landings (6 vs 0, Apollo). Twist: Apollo software was core rope memory woven by hand, mostly by women (through the ring = 1, around = 0), and could not be erased. Final 2-1 phone. Send filter: 'two million times the memory and it still hasn't left your pocket'. Category tech: rotation after space. Format versus: used longest ago among the remaining (23/11). Sources: NASA history 'Computers in Spaceflight', MIT/Draper, Smithsonian NASM, a current phone spec sheet. Length standard.",
+  "notes": "3 rounds, same units: memory (AGC ~4 KB erasable vs typical phone 8 GB -> ~2 million x, phone), clock ticks per second (2.048 MHz vs ~3 GHz, phone), crewed Moon landings (6 vs 0, Apollo). Twist: Apollo software was core rope memory woven by hand, mostly by women (through the ring = 1, around = 0), and could not be erased. Final 2-1 phone. Send filter: 'two million times the memory and it still hasn't left your pocket'. Category tech: rotation after space. Format versus: used longest ago among the remaining (23/11). Sources: NASA history 'Computers in Spaceflight', MIT/Draper, Smithsonian NASM, a current phone spec sheet. Length standard (fixed control). Time slot: 00:30 of the next day (variant B3).",
   "experiment": {
-   "batch": "B2-length",
-   "test": "length",
-   "option": "standard",
-   "role": "base"
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "00:30",
+   "role": "variant"
   },
   "storyboard": "growth/storyboards/2026-12-03_apollo_vs_phone.md",
-  "script_rules": "impact-v1"
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-04T00:30:00+01:00",
+  "length": "standard"
  },
  {
   "date": "2026-12-04",
@@ -179,15 +185,17 @@
    "mine_shaft",
    "water_drop"
   ],
-  "notes": "Grounded what_if, light and not scary. Strongest fact: at ant size a fall is harmless (air resistance vs weight; Haldane 1926: a mouse dropped down a mine shaft walks away if the ground is soft) but water becomes a trap (surface tension), you lose heat fast and must eat constantly (a mouse eats ~1/4 of its weight a day, Haldane), and you'd be relatively much stronger (strength ~ cross-section). Square-cube law, 'one reason there are no giant ants'. Send filter: the paradox 'survive the fall, trapped by a raindrop'. Category science: rotation after tech. Format what_if (26/11 last). Sources: Haldane 'On Being the Right Size' + a second source per effect on the day. Length standard.",
+  "notes": "Grounded what_if, light and not scary. Strongest fact: at ant size a fall is harmless (air resistance vs weight; Haldane 1926: a mouse dropped down a mine shaft walks away if the ground is soft) but water becomes a trap (surface tension), you lose heat fast and must eat constantly (a mouse eats ~1/4 of its weight a day, Haldane), and you'd be relatively much stronger (strength ~ cross-section). Square-cube law, 'one reason there are no giant ants'. Send filter: the paradox 'survive the fall, trapped by a raindrop'. Category science: rotation after tech. Format what_if (26/11 last). Sources: Haldane 'On Being the Right Size' + a second source per effect on the day. Length standard (fixed control). Time slot: 20:30 (control B3).",
   "experiment": {
-   "batch": "B2-length",
-   "test": "length",
-   "option": "standard",
-   "role": "base"
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "20:30",
+   "role": "control"
   },
   "storyboard": "growth/storyboards/2026-12-04_ant_size.md",
-  "script_rules": "impact-v1"
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-04T20:30:00+01:00",
+  "length": "standard"
  },
  {
   "date": "2026-12-05",
@@ -231,15 +239,17 @@
    "parent_feeding_chick",
    "salt_lake"
   ],
-  "notes": "Strongest fact: flamingo chicks are grey; pink comes from carotenoids in algae and brine shrimp; zoo flamingos faded without them (pigment now added to food); both parents feed the chick red crop milk and turn pale doing it. Send filter: 'their pink is on their menu' + red milk. Impact rule 1: specific question, not 'why are flamingos pink'. Category nature: rotation after science. Format explainer: all formats tie at 4, explainer used longest ago (28/11). Sources: Britannica, Smithsonian National Zoo, Smithsonian Magazine, SeaWorld, Discover Wildlife. Length standard.",
+  "notes": "Strongest fact: flamingo chicks are grey; pink comes from carotenoids in algae and brine shrimp; zoo flamingos faded without them (pigment now added to food); both parents feed the chick red crop milk and turn pale doing it. Send filter: 'their pink is on their menu' + red milk. Impact rule 1: specific question, not 'why are flamingos pink'. Category nature: rotation after science. Format explainer: all formats tie at 4, explainer used longest ago (28/11). Sources: Britannica, Smithsonian National Zoo, Smithsonian Magazine, SeaWorld, Discover Wildlife. Length standard (fixed control). Time slot: 00:30 of the next day (variant B3).",
   "experiment": {
-   "batch": "B2-length",
-   "test": "length",
-   "option": "standard",
-   "role": "base"
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "00:30",
+   "role": "variant"
   },
   "storyboard": "growth/storyboards/2026-12-05_flamingo_pink.md",
-  "script_rules": "impact-v1"
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-06T00:30:00+01:00",
+  "length": "standard"
  },
  {
   "date": "2026-12-06",
@@ -281,15 +291,17 @@
    "peat_bog",
    "bronze_horned_helmet"
   ],
-  "notes": "Strongest fact: only two nearly complete Viking-age helmets are known (Gjermundbu, Norway; Yarm, England, identified 2020) and neither has horns; the horns come from Carl Emil Doepler's costumes for Wagner's Ring at Bayreuth, 1876. Twist: horned helmets did exist in Scandinavia, the bronze Veksø helmets (found 1942 in a Danish bog, ~900 BC), ~1,700 years before the Vikings. Send filter: the party-costume myth comes from an opera. Category history: rotation after nature. Format myth: tie at 4 with explainer/quiz..., myth used longest ago (1/12). Sources: Smithsonian, National Geographic, History Hit, sciencenorway.no, National Museum of Denmark, Durham University (Yarm). Length standard.",
+  "notes": "Strongest fact: only two nearly complete Viking-age helmets are known (Gjermundbu, Norway; Yarm, England, identified 2020) and neither has horns; the horns come from Carl Emil Doepler's costumes for Wagner's Ring at Bayreuth, 1876. Twist: horned helmets did exist in Scandinavia, the bronze Veksø helmets (found 1942 in a Danish bog, ~900 BC), ~1,700 years before the Vikings. Send filter: the party-costume myth comes from an opera. Category history: rotation after nature. Format myth: tie at 4 with explainer/quiz..., myth used longest ago (1/12). Sources: Smithsonian, National Geographic, History Hit, sciencenorway.no, National Museum of Denmark, Durham University (Yarm). Length standard (fixed control). Time slot: 20:30 (control B3).",
   "experiment": {
-   "batch": "B2-length",
-   "test": "length",
-   "option": "standard",
-   "role": "base"
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "20:30",
+   "role": "control"
   },
   "storyboard": "growth/storyboards/2026-12-06_viking_horns.md",
-  "script_rules": "impact-v1"
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-06T20:30:00+01:00",
+  "length": "standard"
  },
  {
   "date": "2026-12-07",
@@ -331,14 +343,16 @@
    "liver_cut",
    "greek_rock_chains"
   ],
-  "notes": "Rendered in the night of Sunday 6 to Monday 7: the weekly plan of 7/12 must keep this entry unchanged. Strongest fact: surgeons can remove up to about two-thirds of a healthy liver and it grows back to near full size in months (living donors: both pieces grow); kidney only enlarges, heart scars. Catch: it regrows size, not shape. Bonus: Prometheus myth (historians argue whether the Greeks knew). Options A heart / B liver / C kidney. Sensitive-ish (surgery, donation): neutral tone, no blood, no cat_take. Category body: rotation after history. Format quiz: fewest reels (3), used longest ago (2/12). Sources: Cleveland Clinic, Johns Hopkins, NIDDK/NKF, AHA, Colorado State pathophysiology, PMC review on Prometheus. Length standard.",
+  "notes": "Rendered in the night of Sunday 6 to Monday 7: the weekly plan of 7/12 must keep this entry unchanged. Strongest fact: surgeons can remove up to about two-thirds of a healthy liver and it grows back to near full size in months (living donors: both pieces grow); kidney only enlarges, heart scars. Catch: it regrows size, not shape. Bonus: Prometheus myth (historians argue whether the Greeks knew). Options A heart / B liver / C kidney. Sensitive-ish (surgery, donation): neutral tone, no blood, no cat_take. Category body: rotation after history. Format quiz: fewest reels (3), used longest ago (2/12). Sources: Cleveland Clinic, Johns Hopkins, NIDDK/NKF, AHA, Colorado State pathophysiology, PMC review on Prometheus. Length standard (fixed control). Time slot: 20:30 (control B3).",
   "experiment": {
-   "batch": "B2-length",
-   "test": "length",
-   "option": "standard",
-   "role": "base"
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "20:30",
+   "role": "control"
   },
   "storyboard": "growth/storyboards/2026-12-07_liver_regrow.md",
-  "script_rules": "impact-v1"
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-07T20:30:00+01:00",
+  "length": "standard"
  }
 ]

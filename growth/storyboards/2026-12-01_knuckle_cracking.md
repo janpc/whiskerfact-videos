@@ -1,6 +1,6 @@
 # Guion visual: «Cracking your knuckles gives you arthritis. Myth or fact?» (1/12/2026)
 
-Formato `myth`, categoría cuerpo (`body`), longitud estándar (control), rol `base` (sin experimento esta semana). Reglas de impacto `impact-v1`. Escrito por el plan semanal del 30/11/2026; no ha gastado créditos. La hoja `knuckles_w49` se genera a partir del inventario de la sección 4 (una sola hoja 4x4 a 2K).
+Formato `myth`, categoría cuerpo (`body`), longitud estándar (control), rol `variant` del experimento B3-time-slots (se publica a las 00:30 de Madrid del día siguiente = 18:30 NY). Reglas de impacto `impact-v1`. Escrito por el plan semanal del 30/11/2026; no ha gastado créditos. La hoja `knuckles_w49` se genera a partir del inventario de la sección 4 (una sola hoja 4x4 a 2K).
 
 **Por qué se enviaría (filtro de envío):** casi todo el mundo ha oído «te va a dar artritis» y un médico que se pasó 60 años crujiendo solo una mano para comprobarlo es una historia que dan ganas de mandar al amigo que cruje los nudillos.
 **Dato más fuerte (abre el vídeo):** el mito, grande, con el «¡pop!» del nudillo en el fotograma 0; el experimento de 60 años llega en la segunda frase.

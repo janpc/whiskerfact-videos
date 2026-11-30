@@ -1,6 +1,6 @@
 # Guion visual: «Your phone vs Apollo 11's computer: who really wins?» (3/12/2026)
 
-Formato `versus`, categoría tecnología, longitud estándar (control), rol `base`. Reglas de impacto `impact-v1`. Escrito por el plan semanal del 30/11/2026; no ha gastado créditos.
+Formato `versus`, categoría tecnología, longitud estándar (control), rol `variant` del experimento B3-time-slots (se publica a las 00:30 de Madrid del día siguiente = 18:30 NY). Reglas de impacto `impact-v1`. Escrito por el plan semanal del 30/11/2026; no ha gastado créditos.
 
 **Por qué se enviaría:** todo el mundo lleva el teléfono en la mano; «tu móvil tiene dos millones de veces más memoria y aun así no ha ido a la Luna», más la memoria tejida a mano por mujeres, es de esos datos que se reenvían.
 **Dato más fuerte (abre el vídeo):** el fotograma 0 muestra la pelea: el ordenador del Apolo frente al móvil, con «4 KB vs 8 GB» en código.
