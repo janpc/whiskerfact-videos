@@ -30,3 +30,5 @@ Cualquier línea que contenga `PROMPT: <frase en inglés>` se añade sola al fin
 5. Después de recortar: anotar aquí lo que haya fallado, con fecha y regla.
 
 - 23/11 · Para que una tira ancha (varios objetos en fila) no se coma la celda vecina: PROMPT: For any single horizontal strip item, keep it on a flat green background with no black bar behind it.
+- 30/11 · Con menos de 16 elementos, Gemini rellena las celdas libres copiando objetos de la referencia (rover, cohete, satélite) y dibuja líneas negras entre celdas; además un elemento grande puede ocupar 2x2. Si lo del guion está bien, no regenerar: pintar de verde lo sobrante en una copia o recortar cada elemento por su celda. El prompt ya prohíbe rellenar las celdas libres.
+- 30/11 · `cut` separa por manchas: una pareja (dos manoplas) sale como dos figuras y descuadra los nombres. Mirar siempre cada sprite recortado; si no cuadra, recortar por celdas.

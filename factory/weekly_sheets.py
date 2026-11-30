@@ -40,7 +40,7 @@ def spec(md):
 def lessons_extra(path=os.path.join(L.DIR, "LESSONS.md")):
     """lineas de LESSONS.md marcadas con 'PROMPT:' se añaden al prompt (reglas aprendidas que se aplican solas)"""
     if not os.path.exists(path): return ""
-    return " ".join(re.findall(r"PROMPT:\s*(.+)", open(path, encoding="utf-8").read()))
+    return " ".join(re.findall(r"^- \d.*?PROMPT:\s*(.+)", open(path, encoding="utf-8").read(), re.M))
 
 def build_prompt(sp):
     n, lines = 0, []
@@ -50,7 +50,8 @@ def build_prompt(sp):
         lines.append(f"{len(lines)+1}. {tag}{c['desc']}")
     if n > 16: sys.exit(f"la hoja necesita {n} celdas (>16): dividir el inventario o quitar elementos")
     p = PREAMBLE + ";\n".join(lines) + "."
-    if n < 16: p += f"\nLeave the remaining {16 - n} cells empty (flat green)."
+    if n < 16: p += (f"\nThe list ends at item {len(lines)}. The remaining {16 - n} cells must stay completely empty: only flat green, "
+                       "no objects at all. Never fill them with extra items or with anything from the reference. No lines between cells.")
     ex = lessons_extra()
     return p + (f"\n{ex}" if ex else ""), n
 

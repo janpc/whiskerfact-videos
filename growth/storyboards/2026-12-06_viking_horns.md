@@ -37,7 +37,7 @@ Zona segura: y 740-1370, nada a la derecha de x ≈ 880, ni abajo a la izquierda
 | 2 | 3.0-7.8 s | Myth. And the horns came from an opera, centuries after the Vikings. | Sello MYTH tras 1 s; el escenario de ópera con el telón que se abre. | `viking_w49:opera_stage` | L | El telón se abre (máscara en código) |
 | 3 | 7.8-12.6 s | Only two nearly complete Viking-age helmets have ever been found. Neither has horns. | Dos vitrinas (código) con el casco de Gjermundbu repetido en pequeño; «2» grande en amarillo. | `viking_w49:gjermundbu_helmet` ×2 | M ×2 | El «2» cae con golpe |
 | 4 | 12.6-17.6 s | The best known, from Gjermundbu in Norway, is a rounded iron cap with a guard around the eyes. | El casco de Gjermundbu enorme, de tres cuartos. Rótulo «Norway, 10th century». | `viking_w49:gjermundbu_helmet` | L (≈500 px) | Giro suave ≤8° |
-| 5 | 17.6-21.8 s | Iron was costly, so most Vikings probably fought in simple caps, or no helmet at all. | El joven antiguo con escudo redondo y hacha, sin casco, y un gorro de cuero al lado. | `ancient_youth:front; viking_w49:round_shield; viking_w49:leather_cap` | Personaje M + objetos S | Escudo entra de lado |
+| 5 | 17.6-21.8 s | Iron was costly, so most Vikings probably fought in simple caps, or no helmet at all. | El joven antiguo con escudo redondo y hacha, sin casco, y un gorro de cuero al lado. | `ancient_youth:front; viking_w49:round_shield; viking_w49:viking_axe; viking_w49:leather_cap` | Personaje M + objetos S | Escudo entra de lado |
 | 6 | 21.8-28.4 s | So who gave them horns? In 1876, Richard Wagner staged his giant opera cycle, The Ring of the Nibelung. | El escenario de ópera con la luz de foco (código) y «1876». | `viking_w49:opera_stage` | L | Foco que barre |
 | 7 | 28.4-35.6 s | His costume designer, Carl Emil Doepler, put horns and wings on the Norse heroes. The look stuck: paintings, cartoons, sports mascots. | Hoja de diseño de vestuario con el casco alado; luego el casco con cuernos y el alado entran escalonados en tres marcos (código). | `viking_w49:costume_sketch; viking_w49:winged_helmet; viking_w49:horned_helmet` | L y M ×2 | Escalonado con «paintings, cartoons, mascots» |
 | 8 | 35.6-40.2 s | But here's the twist: horned helmets were real in Scandinavia. Just not Viking. | Destello estructural (único del vídeo) y la turbera danesa. | `viking_w49:peat_bog` | L | Corte con destello de 2 fotogramas |
@@ -46,7 +46,7 @@ Zona segura: y 740-1370, nada a la derecha de x ≈ 880, ni abajo a la izquierda
 | 11 puente | 52.0-55.0 s | So next time a party shop tells you | El casco de disfraz en una estantería (código) y en la última palabra vuelve la portada idéntica al fotograma 0. | `viking_w49:horned_helmet` | Idéntico al gancho | Último fotograma = primero |
 
 ## 4. Inventario
-- **Nuevo, hoja `viking_w49`:** `horned_helmet`, `gjermundbu_helmet`, `opera_stage`, `costume_sketch`, `winged_helmet`, `peat_bog`, `bronze_horned_helmet`, `longship`, `round_shield`, `leather_cap`. 10 celdas.
+- **Nuevo, hoja `viking_w49`:** `horned_helmet`, `gjermundbu_helmet`, `opera_stage`, `costume_sketch`, `winged_helmet`, `peat_bog`, `bronze_horned_helmet`, `longship`, `round_shield`, `viking_axe`, `leather_cap`. 11 celdas.
 - **De la biblioteca:** `ancient_youth:front`.
 - **En código:** sello MYTH, «?», vitrinas, foco, marcos, línea del tiempo, destello.
 - **Grandes (BIG):** `horned_helmet`, `gjermundbu_helmet`, `opera_stage`, `peat_bog`, `bronze_horned_helmet`.
@@ -68,6 +68,7 @@ Zona segura: y 740-1370, nada a la derecha de x ≈ 880, ni abajo a la izquierda
   {"name": "bronze_horned_helmet", "size": "BIG", "desc": "an ancient Bronze Age ceremonial helmet made of greenish-gold bronze with two long S-curved horns, no face, no eyes"},
   {"name": "longship", "desc": "a Viking longship with a dragon-head prow and a red and white striped square sail, side view facing right, on small waves"},
   {"name": "round_shield", "desc": "a round wooden Viking shield painted in red and cream quarters with an iron boss in the centre"},
+  {"name": "viking_axe", "desc": "a simple Viking axe with a wooden handle and a plain iron blade, standing upright"},
   {"name": "leather_cap", "desc": "a simple round brown leather cap"}
  ]
 }

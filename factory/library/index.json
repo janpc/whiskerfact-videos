@@ -936,5 +936,23 @@
    "space"
   ],
   "source": "elevenlabs"
+ },
+ "knuckles_w49": {
+  "poses": {
+   "joint_bubble": "knuckles_w49/joint_bubble.png",
+   "finger_joint_cutaway": "knuckles_w49/finger_joint_cutaway.png",
+   "mittens_pair": "knuckles_w49/mittens_pair.png",
+   "doctor_coat": "knuckles_w49/doctor_coat.png",
+   "clipboard": "knuckles_w49/clipboard.png",
+   "mri_scanner": "knuckles_w49/mri_scanner.png",
+   "golden_trophy": "knuckles_w49/golden_trophy.png"
+  },
+  "tags": [
+   "body",
+   "illustration",
+   "joint",
+   "object"
+  ],
+  "source": "elevenlabs"
  }
 }

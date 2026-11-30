@@ -7,7 +7,7 @@
   "date": "2026-11-23",
   "note": "dicho por la dueña tras ampliar a Creator; renueva el 23/12; antes de las hojas B (918 v1 descartada + 918 v2 + 609 edición fallida)"
  },
- "estimated_balance": 118035,
+ "estimated_balance": 117117,
  "warn_below": 8000,
  "image_budget_month": 4000,
  "costs_estimate": {
@@ -221,6 +221,13 @@
    "what": "music (video-to-music, 1 generation)",
    "credits": 1200,
    "note": "flow Q4RWsQia6pHRGabsab5B, node lbULgT0B2M0CxjTfGDui, generation Pan9FHcCJvjOVULLEfJ8, session 3pLcNCMJV5Xnxt7igJQp"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "knuckle_cracking",
+   "what": "hoja knuckles_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+   "credits": 918,
+   "note": "flow Q4RWsQia6pHRGabsab5B, node GTvw6pyRy42A6dbhmFqw, generation fibzJxz9sCaLER6ZLUwT"
   }
  ],
  "renewal_day": 30,
