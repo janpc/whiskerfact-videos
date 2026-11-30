@@ -14,7 +14,7 @@ All public-facing content is in **English**. **The video engine is Remotion (`re
 
 ## 1. Is today a publishing day?
 - `schedule.json` holds `daily_first` (5), `daily_from` (a date) and `then_gaps` ([2, 3]).
-- **From `daily_from` (Europe/Madrid date) onwards, publish EVERY day** and ignore the gap rules below (decided 23/11/2026, 1 reel a day). Each daily reel needs its entry in `growth/week_plan.json` with a `storyboard` and its illustration sheet already in the library; if the entry or the sheet is missing, say so in the notification.
+- **From `daily_from` (Europe/Madrid date) onwards, publish EVERY day** and ignore the gap rules below (decided 23/11/2026, 1 reel a day). Each daily reel needs its entry in `growth/week_plan.json` with a `storyboard` and its illustrations already in the library; if the entry or an illustration is missing, say so in the notification.
 - Count the published entries in `log/published.json`. Entries with a `note` containing "test" don't count.
 - While that count is below `daily_first`, publish every day.
 - After that, the gaps between reels alternate 2 days, then 3 days, and so on. Use the gap that follows the previous one, which gives about 12–13 reels a month.
@@ -127,7 +127,7 @@ Follow **`remotion/README.md`** for every technical step: export the materials, 
 - **One big image per idea (impact rules, 30/11/2026):** each sentence gets one image that explains it at a glance (a metaphor or a comparison of scale), large and high-contrast, rather than a row of small objects. This prevails over «many illustrations»: supporting items only if they add meaning. Impact comes from changing the image and the scale, not from more movement.
 - **Story:** each scene opens on a sentence boundary, lasts 3-7 s (hard limit 8 s), and something changes at least every 2 s. A visual punch about every 10 s. Every visual accent has its sound effect.
 - **Many illustrations** (the owner likes it that way): in each scene the main element plus 1-2 supporting characters or objects, from the library (`factory/library/index.json`) and the storyboard. Do not replace a storyboard illustration with a shape drawn in code; code is for diagrams, numbers and effects. Library sprites are small: no more than about 1.3x (about 2x on large cards).
-- **At most 1 ElevenLabs sheet per reel**, with the rules of PLAN.md step 5b/5c, only if `growth/credits.json` shows room. If a needed illustration is missing, say so in the notification.
+- **Sheets are shared by the whole week (PLAN.md 6b); in the nightly run, at most 1 extra ElevenLabs sheet** (only for missing items), with the rules of PLAN.md step 5b/5c, only if `growth/credits.json` shows room. If a needed illustration is missing, say so in the notification.
 - **Backgrounds vary in every reel.** `remotion/refs/fondos/` are style references only, never a catalogue: new skies, palettes, terrains, interiors, sea or space according to the topic. Consecutive scenes never share a background. Read `variants.look` of the last 3 log entries, do not repeat the combination, and record today's.
 - **Ground:** characters and street objects stand with `Stand` (contact shadow), never floating. No walk cycles, no still pose sliding. A bust goes in `Medallion`.
 - **Calm animation:** few clear moves, held poses, soft easing; never jitter or constant bouncing.

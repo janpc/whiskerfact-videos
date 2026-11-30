@@ -1,13 +1,15 @@
 """Hojas de ilustraciones de la semana, a partir de los guiones visuales (PLAN.md paso 5b).
 
-  python3 weekly_sheets.py list                    # guiones visuales de week_plan.json y estado de su hoja
-  python3 weekly_sheets.py prompt <storyboard.md>  # prompt de la hoja (receta + reglas de LESSONS.md) y coste
-  python3 weekly_sheets.py check <hoja.png> <storyboard.md>   # comprobacion previa al recorte (no escribe nada)
-  python3 weekly_sheets.py cut <hoja.png> <storyboard.md>     # recorta a la biblioteca, quita barras negras de las tiras,
+  python3 weekly_sheets.py list                    # guiones visuales de week_plan.json y estado de sus ilustraciones
+  python3 weekly_sheets.py pack                    # junta lo pendiente de TODOS los videos en las menos hojas posibles
+  python3 weekly_sheets.py prompt <hoja.json>  # prompt de la hoja (receta + reglas de LESSONS.md) y coste
+  python3 weekly_sheets.py check <hoja.png> <hoja.json>   # comprobacion previa al recorte (no escribe nada)
+  python3 weekly_sheets.py cut <hoja.png> <hoja.json>     # recorta a la biblioteca, quita barras negras de las tiras,
                                                               # aplica correcciones de conteo y lista lo que revisar
 
 La generacion (ElevenLabs, gemini-3.1-flash-image, 2K, 1:1, UNA referencia = growth/style_ref_objects_4x4.png) la hace el
-agente con las herramientas MCP: este script no gasta creditos. Cada guion visual lleva un bloque ```sheet con JSON:
+agente con las herramientas MCP: este script no gasta creditos. Cada guion visual lleva un bloque ```sheet con JSON (su inventario; `sheet` es la carpeta
+de la biblioteca donde caen sus recortes, aunque la imagen generada mezcle varios videos):
   {"sheet": "week_w48", "tags": [...], "cells": [{"name": "...", "desc": "...", "size": "BIG|normal|strip|wide"}, ...],
    "derive": {"saturn": {"from": "seven_lights", "x": [0.80, 1.0]}}}
 Las celdas van en orden de lectura. `strip` = tira que cabe en una celda; `wide` = tira que se desborda a 2 celdas (cuenta como 2 y la celda siguiente queda vacia).
@@ -32,6 +34,8 @@ PREAMBLE = ("The attached reference is a sheet of 16 Moon-themed objects. Use it
             "65% of their cell.\n\nCells in reading order, left to right, top to bottom:\n")
 
 def spec(md):
+    """bloque ```sheet de un guion visual, o una hoja mezclada (.json) creada por `pack`"""
+    if md.endswith(".json"): return json.load(open(md, encoding="utf-8"))
     t = open(md, encoding="utf-8").read()
     m = re.search(r"```sheet\s*(\{.*?\})\s*```", t, re.S)
     if not m: sys.exit(f"{md}: falta el bloque ```sheet con la hoja del guion visual")
@@ -54,6 +58,50 @@ def build_prompt(sp):
                        "no objects at all. Never fill them with extra items or with anything from the reference. No lines between cells.")
     ex = lessons_extra()
     return p + (f"\n{ex}" if ex else ""), n
+
+def width(c): return 2 if c.get("size") == "wide" else 1
+
+def pending():
+    """por video del plan (en orden de fecha), las celdas que aun no estan en la biblioteca, en grupos indivisibles"""
+    idx, out = L._index(), []
+    for e in json.load(open(os.path.join(ROOT, "growth", "week_plan.json"))):
+        sb = e.get("storyboard")
+        if not sb or not os.path.exists(os.path.join(ROOT, sb)): print(f"AVISO {e['date']}: sin guion visual"); continue
+        sp = spec(os.path.join(ROOT, sb))
+        have = idx.get(sp["sheet"], {}).get("poses", {})
+        cells = [dict(c, set=sp["sheet"], tags=sp.get("tags", [])) for c in sp["cells"]]
+        # "the same ..." = mismo personaje u objeto que antes: todo hasta la ultima celda asi va en la misma hoja
+        last = max([i for i, c in enumerate(cells) if "the same" in c["desc"].lower()], default=-1)
+        groups = ([cells[:last + 1]] if last >= 0 else []) + [[c] for c in cells[last + 1:]]
+        for g in groups:
+            g = [c for c in g if c["name"] not in have]
+            if g: out.append(g)
+    return out
+
+def bins(groups):
+    """reparte los grupos en el minimo de hojas de 16 celdas, llenando antes las de los videos que salen primero"""
+    sheets = []
+    for g in groups:
+        n = sum(map(width, g))
+        if n > 16: sys.exit(f"{g[0]['set']}: un grupo indivisible ocupa {n} celdas (>16)")
+        for s in sheets:
+            if sum(map(width, s)) + n <= 16: s.extend(g); break
+        else: sheets.append(list(g))
+    return sheets
+
+def pack():
+    out = os.path.join(ROOT, "growth", "sheets"); sheets = bins(pending())
+    if not sheets: print("Nada pendiente: no hay que generar ninguna hoja."); return
+    os.makedirs(out, exist_ok=True)
+    first = json.load(open(os.path.join(ROOT, "growth", "week_plan.json")))[0]["date"]
+    k = 0
+    for s in sheets:
+        k += 1
+        while os.path.exists(os.path.join(out, f"{first}_{k}.json")): k += 1
+        name = f"{first}_{k}"; p = os.path.join(out, name + ".json")
+        json.dump({"sheet": name, "cells": s}, open(p, "w"), indent=1)
+        print(f"growth/sheets/{name}.json: {sum(map(width, s))}/16 celdas, videos: {', '.join(dict.fromkeys(c['set'] for c in s))}")
+    print(f"{len(sheets)} hojas, ≈{918 * len(sheets)} creditos")
 
 def figures(sheet):
     im = Image.open(sheet).convert("RGB"); full = L.key(im)
@@ -105,37 +153,35 @@ def cut_cells(sheet, sp):
         if h * w < 900: continue
         x = (s[1].start + s[1].stop) / 2; y = s[0].start + min(n / 10, h / 2)
         cells.setdefault(int(y * 4 // n) * 4 + int(x * 4 // n), []).append(i)
-    d = os.path.join(L.DIR, sp["sheet"]); os.makedirs(d, exist_ok=True)
-    im.save(os.path.join(d, "sheet1.png")); saved, k = {}, 0
+    raw = os.path.join(L.DIR, "_sheets"); os.makedirs(raw, exist_ok=True)
+    im.save(os.path.join(raw, sp["sheet"] + ".png"))
+    idx, k = L._index(), 0
     for c in sp["cells"]:
-        wide = c.get("size") == "wide"
-        ids = cells.get(k, []) + (cells.get(k + 1, []) if wide else [])
-        k += 2 if wide else 1
+        ids = cells.get(k, []) + (cells.get(k + 1, []) if width(c) == 2 else [])
+        k += width(c)
         if not ids: print(f"  FALTA: {c['name']} (celda {k} vacia)"); continue
+        name = c.get("set", sp["sheet"]); os.makedirs(os.path.join(L.DIR, name), exist_ok=True)
         out = np.asarray(full).copy(); out[..., 3][~(np.isin(lab, ids) & al)] = 0
-        o = Image.fromarray(out); o.crop(o.getbbox()).save(os.path.join(d, c["name"] + ".png"))
-        saved[c["name"]] = f"{sp['sheet']}/{c['name']}.png"
-    idx = L._index(); old = idx.get(sp["sheet"], dict(poses={}, tags=[], source="elevenlabs"))
-    old["poses"].update(saved); old["tags"] = sorted(set(old["tags"]) | set(sp.get("tags", [])))
-    idx[sp["sheet"]] = old; json.dump(idx, open(L.INDEX, "w"), indent=1)
+        o = Image.fromarray(out); path = os.path.join(L.DIR, name, c["name"] + ".png"); o.crop(o.getbbox()).save(path)
+        if c.get("size") in ("wide", "strip"): strip_black(path)
+        entry = idx.setdefault(name, dict(poses={}, tags=[], source="elevenlabs"))
+        entry["poses"][c["name"]] = f"{name}/{c['name']}.png"
+        entry["tags"] = sorted(set(entry["tags"]) | set(c.get("tags", sp.get("tags", []))))
+        print(f"  {name}:{c['name']} {Image.open(path).size}")
+    json.dump(idx, open(L.INDEX, "w"), indent=1)
 
 def cut(sheet, md):
     sp = spec(md)
     if not check(sheet, md): print("El recorte sigue, pero revisa el aviso de arriba.")
     cut_cells(sheet, sp)
-    base = os.path.join(L.DIR, sp["sheet"])
-    for c in sp["cells"]:
-        if c.get("size") in ("wide", "strip"): strip_black(os.path.join(base, c["name"] + ".png"))
     idx = L._index()
     for new, d in sp.get("derive", {}).items():
+        base = os.path.join(L.DIR, sp["sheet"])
         im = Image.open(os.path.join(base, d["from"] + ".png")); w, h = im.size
         sub = im.crop((int(w * d["x"][0]), 0, int(w * d["x"][1]), h)); sub = sub.crop(sub.getbbox())
         sub.save(os.path.join(base, new + ".png")); idx[sp["sheet"]]["poses"][new] = f"{sp['sheet']}/{new}.png"
         print(f"  derivado {new} {sub.size}")
     json.dump(idx, open(L.INDEX, "w"), indent=1)
-    for c in sp["cells"]:
-        p = os.path.join(base, c["name"] + ".png")
-        if os.path.exists(p): print(f"  {c['name']}: {Image.open(p).size}")
     print("Ahora: pasar la lista de comprobacion de LESSONS.md, corregir por codigo los conteos y anotar defectos nuevos en LESSONS.md.")
 
 def status():
@@ -149,11 +195,12 @@ def status():
         try: sp = spec(p)
         except SystemExit as x: print(f"{e['date']}: {x}"); continue
         have = sp["sheet"] in idx and all(c["name"] in idx[sp["sheet"]]["poses"] for c in sp["cells"])
-        print(f"{e['date']}: hoja {sp['sheet']} {'en la biblioteca' if have else 'POR GENERAR (918 creditos; la primera vez se genera sin preguntar)'}")
+        print(f"{e['date']}: hoja {sp['sheet']} {'en la biblioteca' if have else 'POR GENERAR (usar `pack`)'}")
 
 if __name__ == "__main__":
     a = sys.argv[1:]
     if not a or a[0] == "list": status()
+    elif a[0] == "pack": pack()
     elif a[0] == "prompt": pr, n = build_prompt(spec(a[1])); print(pr); print(f"\n[{n}/16 celdas; ≈918 creditos a 2K con una referencia]")
     elif a[0] == "check": check(a[1], a[2])
     elif a[0] == "cut": cut(a[1], a[2])
