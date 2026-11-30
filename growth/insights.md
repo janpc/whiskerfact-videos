@@ -2,6 +2,44 @@
 
 Written by the weekly review. Newest first. Each entry: date, what was compared, numbers, conclusion, and what changed.
 
+## 2026-11-30 — weekly review
+
+**Data.** 16 public reels (29 Oct – 28 Nov). Metricool for Instagram and TikTok views; **Buffer** (`get_post`, metrics updated 29 Nov) for the TikTok watch time and YouTube views of the two Buffer reels (dog_nose, week_7_days). `week_7_days` (28 Nov, base, Remotion) is 38 h old: stored, not scored. Snapshot: `growth/metrics/2026-11-30.json`.
+- Watch % for scoring and the baseline is still **Instagram** (`IGRE24` ÷ length). New: Buffer gives TikTok average watch time for Buffer reels — dog_nose 9.6 s (14.3 % of 67 s), week_7_days 16.5 s (20.6 % of 80 s, at ~18 h). TikTok holds viewers for fewer seconds than Instagram on the same video.
+- **YouTube is visible for the first time (Buffer):** dog_nose **1,237 views** (23 likes) and week_7_days **891 views** (16 likes) in ~1–3 days — far more than either got on Instagram (187) or TikTok (230). Metricool `YTVV` still returns nothing, so older reels have no YouTube figure to compare.
+- Followers: Instagram 16 → 16; **TikTok 10 → 38 on 22 Nov** (day after the Thanksgiving reel; 36–37 since); YouTube 8 → 10 (27 Nov).
+- Metricool vs Buffer TikTok views differ for week_7_days (90 vs 208); Buffer is fresher.
+- **Unlogged reel:** an Instagram-only reel went out on 29 Nov 21:46 Madrid ("Send this to someone whose dog knows too much 🐶", 130 views, 3.5 s average watch, 57.3 % skip at 13 h). It is not in `log/published.json`; stored under `unlogged`, not scored.
+- Country: still no Instagram/YouTube country rows; TikTok countries next monthly ask ~7 Dec.
+- TikTok `api`: every reel past 7 days has 220–1,954 views → no warning.
+
+| Video | Length | Role | Window (age) | IG watch % | Avg watch | IG views | 3-s skip | Eng/100 | TikTok views |
+|---|---|---|---|---|---|---|---|---|---|
+| moon_earth_view | 56.2 s | B2 variant (00:30) | final (322 h) | **17.0** | 9.5 s | 193 | 59.2 | 2.07 | 239 |
+| overnight_charging | 54.8 s | B2 variant | final (278 h) | 30.1 | 16.5 s | 694 | 40.1 | 2.74 | 272 |
+| first_thanksgiving | 74.3 s | base | final (207 h) | **40.3** | 30.0 s | 1431 | **26.0** | 2.94 | **1954** |
+| lightning_vs_sun | 55.7 s | B2 variant (Remotion) | early (158 h) | (33.2) | 18.5 s | 422 | 38.8 | 4.03 | 220 |
+| dog_nose | 66.7 s | base (Remotion) | early (87 h) | (24.1; TikTok 14.3) | 16.1 s | 187 | 54.6 | 3.74 | 230 (YT 1,237) |
+| week_7_days | 80.0 s | base (Remotion) | too early (39 h) | (33.8) | 27.1 s | 1001 | 38.6 | 5.19 | 90–208 (YT 891) |
+
+Older reels unchanged since 23 Nov (all final; see snapshot).
+
+**Baseline** (last 5 base/control with final figures: vampire_bats, hottest_planet, wifi_bands, bone_vs_steel, first_thanksgiving — first_thanksgiving replaces goosebumps): watch % **34.0** (35.3, 34.0, 29.5, 21.7, 40.3), up from 29.5. For B2: median IG views **1,431**, median 3-s skip **40.7 %**.
+
+**Batch B2-length (short vs standard) — 2 of 3 final, outcome locked: failure.** moon_earth_view −86.5 % IG views (skip 59.2 %), overnight_charging −51.5 % (skip 40.1 %), both final; lightning_vs_sun −70.5 % (skip 38.8 %) at 158 h, early. Two final variants already more than 20 % below the baseline, so the failure rule is met whatever happens tonight — and it holds even without the confounded moon_earth_view (00:30). Not closed today because lightning_vs_sun only reaches 7 days at 20:33 Madrid tonight (the run book closes a batch only with 3 finals); it closes on 7 Dec: `standard` stays control, `time_slots` opens.
+
+**Best / worst by watch % (newly final this week).** Best: first_thanksgiving, 40.3 % of 74 s — lowest skip ever (26 %), 1,954 TikTok views and the +28 TikTok followers jump. Worst: moon_earth_view, 17.0 % of 56 s — 59 % skip, 9.5 s watched, and it went out at 00:30.
+
+**Hypotheses (not rules):**
+- *Short reels lose seconds, not just length:* all three short reels hold 9.5–18.5 s on Instagram against 22–30 s for most standard reels. Watch % looks fine on lightning_vs_sun (33 %) but the reels get 193–694 views. Three cases now.
+- *Low skip rate is not enough on its own:* overnight_charging (40.1 %) and lightning_vs_sun (38.8 %) are both under the old 42 % line but stay at 422–694 views; every standard reel under 42 % has 1,270–2,522. The "below ~42 % → 1,300+" rule may only hold for standard-length reels (maybe total seconds watched matters too).
+- *Themed / seasonal reels travel:* first_thanksgiving is now the best final reel on skip and TikTok, and brought most of the channel's TikTok followers; vampire_bats (Halloween) also did well. Two cases.
+- *YouTube may be the strongest network for the Buffer reels* (1,237 and 891 views in days vs ~200 on TikTok/IG). Only two videos and no YouTube history to compare: check whether it holds and whether older reels are visible somewhere.
+- *Remotion engine:* three Remotion reels so far — week_7_days (38.6 % skip, 1,001 IG views in 39 h) and lightning_vs_sun (38.8 %) hook well; dog_nose (54.6 %) does not. No engine effect visible; `nature`/what_if topic may explain dog_nose more than the engine.
+- *`body`* still the weakest category (2 videos); *myth* still solid (overnight_charging best short reel).
+
+**Changed:** `experiments.json` → 2026-11-30 read added to B2-length (2 of 3 final, failure locked, closes 7 Dec) and its `note` updated. No test status changed (length testing, the rest fixed); queue unchanged.
+
 ## 2026-11-23 — weekly review
 
 **Data.** 13 public reels in Metricool (29 Oct – 21 Nov). `first_thanksgiving` (21 Nov, base) is 38 h old: stored, not scored. `lightning_vs_sun` (23 Nov, third B2-length variant) goes out tonight 20:30. Snapshot: `growth/metrics/2026-11-23.json`.

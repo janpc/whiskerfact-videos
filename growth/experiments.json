@@ -61,7 +61,7 @@
    "2026-11-18",
    "2026-11-23"
   ],
-  "note": "Batch full since the Monday plan of 2026-11-16: variants 2026-11-16, 2026-11-18 and 2026-11-23 (2026-11-21 is the themed Thanksgiving reel, role base, length standard). Promoted from `next_batch` to `batch` on 2026-11-23 when B1-hook-style closed. 2026-11-23 goes out at 20:30, so it is only ~158 h old at the Monday review of 2026-11-30 (early read); the batch closes at the review of 2026-12-07 unless a review runs after 2026-11-30 20:30.",
+  "note": "Batch full since the Monday plan of 2026-11-16: variants 2026-11-16, 2026-11-18 and 2026-11-23 (2026-11-21 is the themed Thanksgiving reel, role base, length standard). Promoted from `next_batch` to `batch` on 2026-11-23 when B1-hook-style closed. 2026-11-23 goes out at 20:30, so it is only ~158 h old at the Monday review of 2026-11-30 (early read); the batch closes at the review of 2026-12-07 unless a review runs after 2026-11-30 20:30. 2026-11-30 review: 2 of 3 final, failure already locked (see reads); formally closed on 2026-12-07 when 2026-11-23 has 7-day figures.",
   "reads": [
    {
     "review": "2026-11-16",
@@ -133,6 +133,69 @@
      }
     },
     "note": "Early reads only (provisional). Both published variants are >20% below the baseline median on IG views; if that holds at 7 days the batch closes as failure (2 of 3 below -20%). Absolute average watch time fell to 9.5-16.5 s (standard reels: ~21-27 s), so shorter reels are not keeping the same seconds watched. Closes once 2026-11-23 has 7-day figures (after 2026-11-30 20:30, so most likely the review of 2026-12-07)."
+   },
+   {
+    "review": "2026-11-30",
+    "final_figures": "2 of 3",
+    "baseline_ig_views_median": 1431,
+    "baseline_ig_skip_rate_3s_median": 40.7,
+    "baseline_videos": [
+     "vampire_bats",
+     "hottest_planet",
+     "wifi_bands",
+     "bone_vs_steel",
+     "first_thanksgiving"
+    ],
+    "videos": {
+     "2026-11-16": {
+      "window": "final",
+      "age_h": 322.4,
+      "length_s": 56.2,
+      "ig_views": 193,
+      "vs_baseline_views_pct": -86.5,
+      "ig_skip_rate_3s": 59.2,
+      "skip_below_baseline": false,
+      "watch_pct": 17.0,
+      "avg_watch_s": 9.5,
+      "eng_per_100": 2.07,
+      "shares": 0,
+      "saves": 0,
+      "tiktok_views": 239,
+      "note": "final; also published at 00:30 (time_slot leak), not a clean length read"
+     },
+     "2026-11-18": {
+      "window": "final",
+      "age_h": 278.4,
+      "length_s": 54.8,
+      "ig_views": 694,
+      "vs_baseline_views_pct": -51.5,
+      "ig_skip_rate_3s": 40.1,
+      "skip_below_baseline": true,
+      "watch_pct": 30.1,
+      "avg_watch_s": 16.5,
+      "eng_per_100": 2.74,
+      "shares": 0,
+      "saves": 3,
+      "tiktok_views": 272
+     },
+     "2026-11-23": {
+      "window": "early",
+      "age_h": 158.4,
+      "length_s": 55.7,
+      "ig_views": 422,
+      "vs_baseline_views_pct": -70.5,
+      "ig_skip_rate_3s": 38.8,
+      "skip_below_baseline": true,
+      "watch_pct": 33.2,
+      "avg_watch_s": 18.5,
+      "eng_per_100": 4.03,
+      "shares": 1,
+      "saves": 0,
+      "tiktok_views": 220,
+      "note": "provisional (early read); 7 days at 2026-11-30 20:33 Madrid"
+     }
+    },
+    "note": "Not closed: lightning_vs_sun reaches 7 days tonight (20:33 Madrid), after this review. The outcome is already locked: 2 of 3 variants have FINAL ig_views more than 20% below the baseline median (-86.5%, -51.5%), which meets the failure rule whatever the third video does (and it is at -70.5% at 158 h). Even leaving out the confounded moon_earth_view, the other two are both below -20%. Skip rate is below the baseline in 2 of 3 (40.1, 38.8 vs 40.7) but views do not follow, and absolute watch time fell to 9.5-18.5 s (standard reels ~22-30 s). Closes as failure at the review of 2026-12-07: `standard` stays the control, time_slots opens next."
    }
   ],
   "plan_2026_11_23": "Monday plan of 2026-11-23: batch full and not closed (waits for 7-day figures of 2026-11-23), and the queue says time_slots opens only after B2-length closes. So 2026-11-26 and 2026-11-28 are `base` with length `standard` (control); no variant this week."
