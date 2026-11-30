@@ -9,5 +9,4 @@ Remove a line when it is used.
 | body | Why do people enjoy being scared? | 3 | 2 | 1 | 6 | 2026-10-31 |
 | nature | Why does a carved pumpkin rot so fast? | 2 | 1 | 3 | 6 | 2026-10-31 |
 | space | Why is space dark if the Sun is so bright? | 3 | 2 | 2 | 7 | 2026-11-01 |
-| space | Why is Mars red? | 3 | 1 | 3 | 7 | 2026-11-01 |
 | space | Is a day on Venus really longer than its year? | 2 | 3 | 2 | 7 | 2026-11-01 |

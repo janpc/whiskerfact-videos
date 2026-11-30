@@ -1,125 +1,344 @@
 [
  {
-  "date": "2026-11-23",
-  "topic": "Lightning vs the Sun: which is really hotter?",
-  "category": "science",
-  "format": "versus",
+  "date": "2026-12-01",
+  "topic": "Cracking your knuckles gives you arthritis. Myth or fact?",
+  "category": "body",
+  "format": "myth",
+  "characters": [
+   "child_boy"
+  ],
+  "objects": [
+   "mammoth_quiz_items:hourglass",
+   "moon_items:stopwatch",
+   "knuckles_w49:joint_bubble",
+   "knuckles_w49:finger_joint_cutaway",
+   "knuckles_w49:mittens_pair",
+   "knuckles_w49:doctor_coat",
+   "knuckles_w49:clipboard",
+   "knuckles_w49:mri_scanner",
+   "knuckles_w49:golden_trophy"
+  ],
+  "illustrations": [],
+  "missing": [
+   "knuckles_w49:joint_bubble",
+   "knuckles_w49:finger_joint_cutaway",
+   "knuckles_w49:mittens_pair",
+   "knuckles_w49:doctor_coat",
+   "knuckles_w49:clipboard",
+   "knuckles_w49:mri_scanner",
+   "knuckles_w49:golden_trophy"
+  ],
+  "large": [
+   "joint_bubble",
+   "finger_joint_cutaway",
+   "mri_scanner"
+  ],
+  "notes": "Strongest fact: one doctor (Donald Unger) cracked only his left hand's knuckles for ~60 years and neither hand got arthritis (Ig Nobel 2009); larger studies (deWeber 2011, Castellanos 1990) found no link, though one found more hand swelling. The pop = a gas bubble forming in the joint fluid (MRI, Kawchuk 2015, PLOS ONE). Send filter: everyone has been told 'you'll get arthritis'. Hook (myth: claim first, label after; control question style). Category body: rotation after history (28/11). Format myth: tie at 3 with quiz/versus/what_if, used longest ago (18/11). Closing: loop only (Ig Nobel as final twist). Sources to check on the day: Unger 1998 (Arthritis & Rheumatism), Scientific American, Harvard Health, deWeber 2011, Kawchuk 2015, Versus Arthritis. Length standard.",
+  "experiment": {
+   "batch": "B2-length",
+   "test": "length",
+   "option": "standard",
+   "role": "base"
+  },
+  "storyboard": "growth/storyboards/2026-12-01_knuckle_cracking.md",
+  "script_rules": "impact-v1"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "What made Mars rusty red? Pop quiz.",
+  "category": "space",
+  "format": "quiz",
   "characters": [
    "scientist"
   ],
   "objects": [
    "moon_items:sun",
-   "moon_items:stopwatch",
-   "battery_items:thermometer",
-   "lightning_items:lightning_bolt",
-   "lightning_items:storm_cloud",
-   "lightning_items:fulgurite",
-   "lightning_items:lightning_rod",
-   "lightning_items:struck_tree",
-   "lightning_items:solar_prominence",
-   "lightning_items:sun_core_glow",
-   "lightning_items:hourglass_space"
+   "wifi_objects:clock",
+   "mars_w49:mars_big",
+   "mars_w49:lava_volcano",
+   "mars_w49:rusty_nail",
+   "mars_w49:red_dust_pile",
+   "mars_w49:dust_storm",
+   "mars_w49:butterscotch_sky",
+   "mars_w49:hematite_rock",
+   "mars_w49:lab_flask",
+   "mars_w49:wet_mars",
+   "mars_w49:mars_rover",
+   "mars_w49:drill_hole"
   ],
-  "illustrations": [
-   "large_w47:sun_cutaway",
-   "large_w47:thunderstorm"
-  ],
+  "illustrations": [],
   "missing": [
-   "lightning_items",
-   "large_w47:sun_cutaway",
-   "large_w47:thunderstorm"
+   "mars_w49:mars_big",
+   "mars_w49:lava_volcano",
+   "mars_w49:rusty_nail",
+   "mars_w49:red_dust_pile",
+   "mars_w49:dust_storm",
+   "mars_w49:butterscotch_sky",
+   "mars_w49:hematite_rock",
+   "mars_w49:lab_flask",
+   "mars_w49:wet_mars",
+   "mars_w49:mars_rover",
+   "mars_w49:drill_hole"
   ],
   "large": [
-   "sun_cutaway",
-   "thunderstorm"
+   "mars_big",
+   "dust_storm",
+   "butterscotch_sky",
+   "wet_mars",
+   "drill_hole"
   ],
-  "notes": "3 rounds, same units on both sides (degrees F or C, seconds): 1) surface heat: a lightning channel can reach ~50,000 F (NWS) vs the Sun's visible surface ~10,000 F (NASA) -> lightning, about 5x hotter; 2) how long: a flash lasts a fraction of a second vs the Sun shining for ~4.6 billion years -> Sun; 3) hottest point: lightning ~50,000 F vs the Sun's core ~27 million F -> Sun. Twist: the bolt beats the Sun's skin, but not its heart. Final 2-1 Sun. Fulgurite (sand fused to glass) as the visual proof of lightning heat. Sources to check: weather.gov/safety/lightning-temperature, NOAA SciJinks, NASA Sun facts (surface and core), Britannica. Plausibility 16/11: NWS and NASA give these figures. Hook (control, question): 'Lightning vs the Sun: which is hotter?' First second: a bolt flashing next to the Sun. Category science: rotation after tech (18/11; themed 21/11 does not count). Format versus: fewest reels once 18/11 (myth) and 21/11 (quiz) are out, tie with what_if, used longest ago (13/11).",
+  "notes": "Strongest fact: Mars is literally covered in rust, and a 2025 study (Valantinas et al., Nature Communications; Brown + Bern) found the best match is ferrihydrite, a rust that forms with cool water, not dry hematite. Options A lava / B rust / C sunlight. Bonus: the red is skin deep; drilled powder is grey (Curiosity). Send filter: 'Mars is rusty and the rust needed water'. From growth/topics.md (space, 'Why is Mars red?', 7). Category space: rotation after body. Format quiz: fewest reels, used longest ago (21/11). Quiz rule 5b: question first, label after. Sources: NASA/JPL 25/2/2025, Brown University news, Astronomy.com, NASA Mars facts. Length standard.",
   "experiment": {
    "batch": "B2-length",
    "test": "length",
-   "option": "short",
-   "role": "variant"
-  }
+   "option": "standard",
+   "role": "base"
+  },
+  "storyboard": "growth/storyboards/2026-12-02_mars_red.md",
+  "script_rules": "impact-v1"
  },
  {
-  "date": "2026-11-26",
-  "topic": "What if you had a dog's nose for one day?",
-  "category": "nature",
-  "format": "what_if",
+  "date": "2026-12-03",
+  "topic": "Your phone vs Apollo 11's computer: who really wins?",
+  "category": "tech",
+  "format": "versus",
   "characters": [
-   "dog",
    "young_man"
   ],
   "objects": [
+   "wifi_objects:phone",
    "wifi_objects:clock",
-   "nose_w48:man_dog_nose",
-   "nose_w48:nose_cutaway",
-   "nose_w48:brain_compare",
-   "nose_w48:dog_sniffing",
-   "nose_w48:human_crawl_trail",
-   "nose_w48:breakfast_plate",
-   "nose_w48:fried_eggs",
-   "nose_w48:bacon",
-   "nose_w48:toast",
-   "nose_w48:coffee_mug",
-   "nose_w48:sugar_spoon",
-   "nose_w48:swimming_pool",
-   "nose_w48:shoe_prints",
-   "nose_w48:newspaper",
-   "nose_w48:lamp_post",
-   "nose_w48:chocolate_bar"
+   "moon_items:lander",
+   "moon_items:moon_surface",
+   "week_w48:wall_calendar",
+   "apollo_w49:agc_console",
+   "apollo_w49:phone_chip",
+   "apollo_w49:rope_memory",
+   "apollo_w49:copper_spool",
+   "apollo_w49:core_ring_through",
+   "apollo_w49:core_ring_around",
+   "apollo_w49:jeans_pocket"
   ],
   "illustrations": [],
-  "missing": [],
-  "large": [],
-  "notes": "Grounded what_if, not scary. Premise: you wake up with a dog's nose (dogs have up to ~300 million olfactory receptors vs ~6 million in people, NOVA/PBS). First minute: breakfast smells as separate layers, not one smell; a dog could notice a teaspoon of sugar in a million gallons of water, about two Olympic pools (NOVA, Alexandra Horowitz). First hour: on a walk you smell in stereo (each nostril samples separately, so you know where a smell comes from) and the slits at the side of the nose push exhaled air away so sniffing never stops; you can 'smell time': an old trail smells weaker than a fresh one, so you know how long ago someone passed (Horowitz). Long term: the part of the brain that analyses smells is, proportionally, about 40x bigger in a dog (NOVA). What it teaches: a walk is your dog's newspaper, so let it sniff; twist: humans are not as bad as we think (McGann 2017, Science: human smell is a 19th-century myth; people can follow a chocolate scent trail on all fours, Porter et al. 2007). Say 'scientists estimate'; receptor counts vary by source and breed, keep 'up to'. Sources to check on the day: pbs.org/wgbh/nova/article/dogs-sense-of-smell, NOVA '6 stinking cool facts about dog noses', AKC 'The nose knows', McGann 2017 (Science), Porter 2007 (Nature Neuroscience). Plausibility 23/11: NOVA and AKC agree on the figures. Hook (control, question), max 10 words, e.g. 'What if you had a dog's nose for one day?'. First second: the young man sniffing with a big dog nose and smell trails flying in. Category nature: rotation after science (23/11). Format what_if: fewest reels in the log (2; the others have 3). 26/11 is Thanksgiving but the themed reel was already published 21/11 (reels: 1), so this is a regular reel. Closing: not cat_take (23/11); a light cat_take could fit but use real_life or bonus. Length standard (control): B2-length has no free slots.",
+  "missing": [
+   "apollo_w49:agc_console",
+   "apollo_w49:phone_chip",
+   "apollo_w49:rope_memory",
+   "apollo_w49:copper_spool",
+   "apollo_w49:core_ring_through",
+   "apollo_w49:core_ring_around",
+   "apollo_w49:jeans_pocket"
+  ],
+  "large": [
+   "agc_console",
+   "phone_chip",
+   "rope_memory"
+  ],
+  "notes": "3 rounds, same units: memory (AGC ~4 KB erasable vs typical phone 8 GB -> ~2 million x, phone), clock ticks per second (2.048 MHz vs ~3 GHz, phone), crewed Moon landings (6 vs 0, Apollo). Twist: Apollo software was core rope memory woven by hand, mostly by women (through the ring = 1, around = 0), and could not be erased. Final 2-1 phone. Send filter: 'two million times the memory and it still hasn't left your pocket'. Category tech: rotation after space. Format versus: used longest ago among the remaining (23/11). Sources: NASA history 'Computers in Spaceflight', MIT/Draper, Smithsonian NASM, a current phone spec sheet. Length standard.",
   "experiment": {
    "batch": "B2-length",
    "test": "length",
    "option": "standard",
    "role": "base"
   },
-  "storyboard": "growth/storyboards/2026-11-26_dog_nose.md"
+  "storyboard": "growth/storyboards/2026-12-03_apollo_vs_phone.md",
+  "script_rules": "impact-v1"
  },
  {
-  "date": "2026-11-28",
-  "topic": "Why does a week have 7 days?",
-  "category": "history",
-  "format": "explainer",
+  "date": "2026-12-04",
+  "topic": "What if you were ant-sized and fell off a skyscraper?",
+  "category": "science",
+  "format": "what_if",
   "characters": [
    "young_man",
-   "ancient_person"
+   "mouse"
   ],
   "objects": [
-   "moon_items:sun",
-   "moon_items:moon_near",
-   "week_w48:wall_calendar",
-   "week_w48:ziggurat",
-   "week_w48:clay_tablet",
-   "week_w48:babylon_night_sky",
-   "week_w48:saturn",
-   "week_w48:jupiter",
-   "week_w48:mars",
-   "week_w48:venus",
-   "week_w48:mercury",
-   "week_w48:moon_phases",
-   "week_w48:market_stall",
-   "week_w48:roman_coin",
-   "week_w48:revolution_calendar",
-   "week_w48:decimal_clock",
-   "week_w48:weekend_hammock",
-   "week_w48:star_chart"
+   "battery_items:thermometer",
+   "bone_steel_items:balance",
+   "antsize_w49:skyscraper",
+   "antsize_w49:dandelion_seed",
+   "antsize_w49:ant",
+   "antsize_w49:mine_shaft",
+   "antsize_w49:water_drop",
+   "antsize_w49:crumb_pile",
+   "antsize_w49:sugar_cube"
   ],
   "illustrations": [],
-  "missing": [],
-  "large": [],
-  "notes": "Explainer: hook 'Why does a week have 7 days?' (question, control). Context: days, months and years follow the sky; the week does not. Steps: 1) the Babylonians watched seven moving lights (Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn) and the Moon's phases change about every 7 days (a lunar cycle of ~29.5 days split in four); 2) the Jewish seven-day week with a day of rest spread it; the Romans (who used an 8-day market week, the nundinae) adopted the planetary week, and Emperor Constantine made it official in 321 AD; 3) the day names still carry the planets: Saturday = Saturn, Sunday = Sun, Monday = Moon (other languages keep more: Spanish martes = Mars). Surprising fact: France tried a 10-day week after the Revolution (1793) and dropped it by 1805; the Soviet Union tried 5- and 6-day weeks (1929-1940) and went back. Say 'historians think' where the origin is uncertain (the exact Babylonian link is debated); keep religion neutral and factual. Sources to check on the day: Britannica 'week', Astronomy.com 'Why are there 7 days in a week? Thank the Babylonians', Atlas Obscura 'Why can't we get rid of the 7-day week?', Almanac.com, webexhibits.org/calendars/week.html. Plausibility 23/11: Astronomy.com, Atlas Obscura and Almanac agree. Characters: reuse ancient_person (generic ancient tunic) as the sky-watcher, young_man with a calendar. Category history: rotation after nature (26/11). Format explainer: all other formats tie at 3 once 26/11 (what_if) is out; explainer used longest ago (goosebumps 30/10). Not the same format as 26/11. Length standard (control).",
+  "missing": [
+   "antsize_w49:skyscraper",
+   "antsize_w49:dandelion_seed",
+   "antsize_w49:ant",
+   "antsize_w49:mine_shaft",
+   "antsize_w49:water_drop",
+   "antsize_w49:crumb_pile",
+   "antsize_w49:sugar_cube"
+  ],
+  "large": [
+   "skyscraper",
+   "mine_shaft",
+   "water_drop"
+  ],
+  "notes": "Grounded what_if, light and not scary. Strongest fact: at ant size a fall is harmless (air resistance vs weight; Haldane 1926: a mouse dropped down a mine shaft walks away if the ground is soft) but water becomes a trap (surface tension), you lose heat fast and must eat constantly (a mouse eats ~1/4 of its weight a day, Haldane), and you'd be relatively much stronger (strength ~ cross-section). Square-cube law, 'one reason there are no giant ants'. Send filter: the paradox 'survive the fall, trapped by a raindrop'. Category science: rotation after tech. Format what_if (26/11 last). Sources: Haldane 'On Being the Right Size' + a second source per effect on the day. Length standard.",
   "experiment": {
    "batch": "B2-length",
    "test": "length",
    "option": "standard",
    "role": "base"
   },
-  "storyboard": "growth/storyboards/2026-11-28_week_7_days.md"
+  "storyboard": "growth/storyboards/2026-12-04_ant_size.md",
+  "script_rules": "impact-v1"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Why are flamingos born grey?",
+  "category": "nature",
+  "format": "explainer",
+  "characters": [],
+  "objects": [
+   "flamingo_w49:flamingo_adult",
+   "flamingo_w49:flamingo_chick",
+   "flamingo_w49:flamingo_feeding",
+   "flamingo_w49:flamingo_pale",
+   "flamingo_w49:parent_feeding_chick",
+   "flamingo_w49:salt_lake",
+   "flamingo_w49:mud_nest_egg",
+   "flamingo_w49:brine_shrimp",
+   "flamingo_w49:algae_drop",
+   "flamingo_w49:carrots",
+   "flamingo_w49:zoo_food_bowl",
+   "flamingo_w49:pink_feather"
+  ],
+  "illustrations": [],
+  "missing": [
+   "flamingo_w49:flamingo_adult",
+   "flamingo_w49:flamingo_chick",
+   "flamingo_w49:flamingo_feeding",
+   "flamingo_w49:flamingo_pale",
+   "flamingo_w49:parent_feeding_chick",
+   "flamingo_w49:salt_lake",
+   "flamingo_w49:mud_nest_egg",
+   "flamingo_w49:brine_shrimp",
+   "flamingo_w49:algae_drop",
+   "flamingo_w49:carrots",
+   "flamingo_w49:zoo_food_bowl",
+   "flamingo_w49:pink_feather"
+  ],
+  "large": [
+   "flamingo_adult",
+   "flamingo_feeding",
+   "flamingo_pale",
+   "parent_feeding_chick",
+   "salt_lake"
+  ],
+  "notes": "Strongest fact: flamingo chicks are grey; pink comes from carotenoids in algae and brine shrimp; zoo flamingos faded without them (pigment now added to food); both parents feed the chick red crop milk and turn pale doing it. Send filter: 'their pink is on their menu' + red milk. Impact rule 1: specific question, not 'why are flamingos pink'. Category nature: rotation after science. Format explainer: all formats tie at 4, explainer used longest ago (28/11). Sources: Britannica, Smithsonian National Zoo, Smithsonian Magazine, SeaWorld, Discover Wildlife. Length standard.",
+  "experiment": {
+   "batch": "B2-length",
+   "test": "length",
+   "option": "standard",
+   "role": "base"
+  },
+  "storyboard": "growth/storyboards/2026-12-05_flamingo_pink.md",
+  "script_rules": "impact-v1"
+ },
+ {
+  "date": "2026-12-06",
+  "topic": "Vikings wore horned helmets. Myth or fact?",
+  "category": "history",
+  "format": "myth",
+  "characters": [
+   "ancient_youth"
+  ],
+  "objects": [
+   "viking_w49:horned_helmet",
+   "viking_w49:gjermundbu_helmet",
+   "viking_w49:opera_stage",
+   "viking_w49:costume_sketch",
+   "viking_w49:winged_helmet",
+   "viking_w49:peat_bog",
+   "viking_w49:bronze_horned_helmet",
+   "viking_w49:longship",
+   "viking_w49:round_shield",
+   "viking_w49:leather_cap"
+  ],
+  "illustrations": [],
+  "missing": [
+   "viking_w49:horned_helmet",
+   "viking_w49:gjermundbu_helmet",
+   "viking_w49:opera_stage",
+   "viking_w49:costume_sketch",
+   "viking_w49:winged_helmet",
+   "viking_w49:peat_bog",
+   "viking_w49:bronze_horned_helmet",
+   "viking_w49:longship",
+   "viking_w49:round_shield",
+   "viking_w49:leather_cap"
+  ],
+  "large": [
+   "horned_helmet",
+   "gjermundbu_helmet",
+   "opera_stage",
+   "peat_bog",
+   "bronze_horned_helmet"
+  ],
+  "notes": "Strongest fact: only two nearly complete Viking-age helmets are known (Gjermundbu, Norway; Yarm, England, identified 2020) and neither has horns; the horns come from Carl Emil Doepler's costumes for Wagner's Ring at Bayreuth, 1876. Twist: horned helmets did exist in Scandinavia, the bronze Veksø helmets (found 1942 in a Danish bog, ~900 BC), ~1,700 years before the Vikings. Send filter: the party-costume myth comes from an opera. Category history: rotation after nature. Format myth: tie at 4 with explainer/quiz..., myth used longest ago (1/12). Sources: Smithsonian, National Geographic, History Hit, sciencenorway.no, National Museum of Denmark, Durham University (Yarm). Length standard.",
+  "experiment": {
+   "batch": "B2-length",
+   "test": "length",
+   "option": "standard",
+   "role": "base"
+  },
+  "storyboard": "growth/storyboards/2026-12-06_viking_horns.md",
+  "script_rules": "impact-v1"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "Which organ grows back after losing two-thirds? Pop quiz.",
+  "category": "body",
+  "format": "quiz",
+  "characters": [],
+  "objects": [
+   "wifi_objects:clock",
+   "bone_steel_items:balance",
+   "moon_items:sun",
+   "moon_items:moon_near",
+   "liver_w49:liver_whole",
+   "liver_w49:liver_cut",
+   "liver_w49:heart_organ",
+   "liver_w49:heart_scar",
+   "liver_w49:kidney",
+   "liver_w49:surgical_tray",
+   "liver_w49:medical_cooler",
+   "liver_w49:greek_rock_chains",
+   "liver_w49:eagle",
+   "liver_w49:greek_vase"
+  ],
+  "illustrations": [],
+  "missing": [
+   "liver_w49:liver_whole",
+   "liver_w49:liver_cut",
+   "liver_w49:heart_organ",
+   "liver_w49:heart_scar",
+   "liver_w49:kidney",
+   "liver_w49:surgical_tray",
+   "liver_w49:medical_cooler",
+   "liver_w49:greek_rock_chains",
+   "liver_w49:eagle",
+   "liver_w49:greek_vase"
+  ],
+  "large": [
+   "liver_whole",
+   "liver_cut",
+   "greek_rock_chains"
+  ],
+  "notes": "Rendered in the night of Sunday 6 to Monday 7: the weekly plan of 7/12 must keep this entry unchanged. Strongest fact: surgeons can remove up to about two-thirds of a healthy liver and it grows back to near full size in months (living donors: both pieces grow); kidney only enlarges, heart scars. Catch: it regrows size, not shape. Bonus: Prometheus myth (historians argue whether the Greeks knew). Options A heart / B liver / C kidney. Sensitive-ish (surgery, donation): neutral tone, no blood, no cat_take. Category body: rotation after history. Format quiz: fewest reels (3), used longest ago (2/12). Sources: Cleveland Clinic, Johns Hopkins, NIDDK/NKF, AHA, Colorado State pathophysiology, PMC review on Prometheus. Length standard.",
+  "experiment": {
+   "batch": "B2-length",
+   "test": "length",
+   "option": "standard",
+   "role": "base"
+  },
+  "storyboard": "growth/storyboards/2026-12-07_liver_regrow.md",
+  "script_rules": "impact-v1"
  }
 ]
