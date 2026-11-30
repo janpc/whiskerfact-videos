@@ -954,5 +954,133 @@
    "object"
   ],
   "source": "elevenlabs"
+ },
+ "mars_w49": {
+  "poses": {
+   "mars_big": "mars_w49/mars_big.png",
+   "lava_volcano": "mars_w49/lava_volcano.png",
+   "rusty_nail": "mars_w49/rusty_nail.png",
+   "red_dust_pile": "mars_w49/red_dust_pile.png",
+   "dust_storm": "mars_w49/dust_storm.png",
+   "butterscotch_sky": "mars_w49/butterscotch_sky.png",
+   "hematite_rock": "mars_w49/hematite_rock.png",
+   "lab_flask": "mars_w49/lab_flask.png",
+   "wet_mars": "mars_w49/wet_mars.png",
+   "mars_rover": "mars_w49/mars_rover.png",
+   "drill_hole": "mars_w49/drill_hole.png"
+  },
+  "tags": [
+   "illustration",
+   "mars",
+   "object",
+   "space"
+  ],
+  "source": "elevenlabs"
+ },
+ "apollo_w49": {
+  "poses": {
+   "agc_console": "apollo_w49/agc_console.png",
+   "phone_chip": "apollo_w49/phone_chip.png",
+   "rope_memory": "apollo_w49/rope_memory.png",
+   "copper_spool": "apollo_w49/copper_spool.png",
+   "core_ring_through": "apollo_w49/core_ring_through.png",
+   "core_ring_around": "apollo_w49/core_ring_around.png",
+   "jeans_pocket": "apollo_w49/jeans_pocket.png"
+  },
+  "tags": [
+   "apollo",
+   "illustration",
+   "object",
+   "space",
+   "tech"
+  ],
+  "source": "elevenlabs"
+ },
+ "antsize_w49": {
+  "poses": {
+   "skyscraper": "antsize_w49/skyscraper.png",
+   "dandelion_seed": "antsize_w49/dandelion_seed.png",
+   "ant": "antsize_w49/ant.png",
+   "mine_shaft": "antsize_w49/mine_shaft.png",
+   "water_drop": "antsize_w49/water_drop.png",
+   "crumb_pile": "antsize_w49/crumb_pile.png",
+   "sugar_cube": "antsize_w49/sugar_cube.png"
+  },
+  "tags": [
+   "illustration",
+   "object",
+   "science",
+   "size"
+  ],
+  "source": "elevenlabs"
+ },
+ "flamingo_w49": {
+  "poses": {
+   "flamingo_adult": "flamingo_w49/flamingo_adult.png",
+   "flamingo_chick": "flamingo_w49/flamingo_chick.png",
+   "flamingo_feeding": "flamingo_w49/flamingo_feeding.png",
+   "flamingo_pale": "flamingo_w49/flamingo_pale.png",
+   "parent_feeding_chick": "flamingo_w49/parent_feeding_chick.png",
+   "salt_lake": "flamingo_w49/salt_lake.png",
+   "mud_nest_egg": "flamingo_w49/mud_nest_egg.png",
+   "brine_shrimp": "flamingo_w49/brine_shrimp.png",
+   "algae_drop": "flamingo_w49/algae_drop.png",
+   "carrots": "flamingo_w49/carrots.png",
+   "zoo_food_bowl": "flamingo_w49/zoo_food_bowl.png",
+   "pink_feather": "flamingo_w49/pink_feather.png"
+  },
+  "tags": [
+   "animal",
+   "bird",
+   "flamingo",
+   "illustration",
+   "nature",
+   "object"
+  ],
+  "source": "elevenlabs"
+ },
+ "viking_w49": {
+  "poses": {
+   "horned_helmet": "viking_w49/horned_helmet.png",
+   "gjermundbu_helmet": "viking_w49/gjermundbu_helmet.png",
+   "opera_stage": "viking_w49/opera_stage.png",
+   "costume_sketch": "viking_w49/costume_sketch.png",
+   "winged_helmet": "viking_w49/winged_helmet.png",
+   "peat_bog": "viking_w49/peat_bog.png",
+   "bronze_horned_helmet": "viking_w49/bronze_horned_helmet.png",
+   "longship": "viking_w49/longship.png",
+   "round_shield": "viking_w49/round_shield.png",
+   "viking_axe": "viking_w49/viking_axe.png",
+   "leather_cap": "viking_w49/leather_cap.png"
+  },
+  "tags": [
+   "history",
+   "illustration",
+   "object",
+   "viking"
+  ],
+  "source": "elevenlabs"
+ },
+ "liver_w49": {
+  "poses": {
+   "liver_whole": "liver_w49/liver_whole.png",
+   "liver_cut": "liver_w49/liver_cut.png",
+   "heart_organ": "liver_w49/heart_organ.png",
+   "heart_scar": "liver_w49/heart_scar.png",
+   "kidney": "liver_w49/kidney.png",
+   "surgical_tray": "liver_w49/surgical_tray.png",
+   "medical_cooler": "liver_w49/medical_cooler.png",
+   "greek_rock_chains": "liver_w49/greek_rock_chains.png",
+   "eagle": "liver_w49/eagle.png",
+   "greek_vase": "liver_w49/greek_vase.png"
+  },
+  "tags": [
+   "body",
+   "history",
+   "illustration",
+   "object",
+   "organ"
+  ],
+  "source": "elevenlabs"
  }
 }

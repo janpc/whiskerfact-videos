@@ -83,11 +83,46 @@ def strip_black(path):
     a[m, 3] = 0; a[:10] = 0; a[-10:] = 0; a[:, :10] = 0; a[:, -10:] = 0
     im = Image.fromarray(a); im.crop(im.getbbox()).save(path)
 
+def clean_lines(im):
+    """borra las lineas separadoras que Gemini a veces dibuja (filas o columnas casi enteras no verdes)"""
+    a = np.asarray(im).copy(); n = a.shape[0]
+    dark = a.astype(int)[..., 1] < 170
+    for k in range(5):
+        c = min(max(round(k * n / 4), 0), n - 1); lo, hi = max(c - 16, 0), min(c + 17, n)
+        for v in range(lo, hi):
+            if dark[v, :].mean() > 0.6: a[max(v - 3, 0):v + 4, :][dark[max(v - 3, 0):v + 4, :]] = (0, 255, 0)
+            if dark[:, v].mean() > 0.6: a[:, max(v - 3, 0):v + 4][dark[:, max(v - 3, 0):v + 4]] = (0, 255, 0)
+    return Image.fromarray(a)
+
+def cut_cells(sheet, sp):
+    """cada figura va a la celda donde empieza (centro horizontal, parte de arriba): ignora figuras sobrantes,
+    une las parejas de una misma celda y respeta las que se desbordan hacia abajo"""
+    im = clean_lines(Image.open(sheet).convert("RGB")); full = L.key(im); n = im.width
+    al = np.asarray(full.split()[3]) > 60
+    lab, _ = nd.label(nd.binary_dilation(al, iterations=5)); cells = {}
+    for i, s in enumerate(nd.find_objects(lab), 1):
+        h, w = s[0].stop - s[0].start, s[1].stop - s[1].start
+        if h * w < 900: continue
+        x = (s[1].start + s[1].stop) / 2; y = s[0].start + min(n / 10, h / 2)
+        cells.setdefault(int(y * 4 // n) * 4 + int(x * 4 // n), []).append(i)
+    d = os.path.join(L.DIR, sp["sheet"]); os.makedirs(d, exist_ok=True)
+    im.save(os.path.join(d, "sheet1.png")); saved, k = {}, 0
+    for c in sp["cells"]:
+        wide = c.get("size") == "wide"
+        ids = cells.get(k, []) + (cells.get(k + 1, []) if wide else [])
+        k += 2 if wide else 1
+        if not ids: print(f"  FALTA: {c['name']} (celda {k} vacia)"); continue
+        out = np.asarray(full).copy(); out[..., 3][~(np.isin(lab, ids) & al)] = 0
+        o = Image.fromarray(out); o.crop(o.getbbox()).save(os.path.join(d, c["name"] + ".png"))
+        saved[c["name"]] = f"{sp['sheet']}/{c['name']}.png"
+    idx = L._index(); old = idx.get(sp["sheet"], dict(poses={}, tags=[], source="elevenlabs"))
+    old["poses"].update(saved); old["tags"] = sorted(set(old["tags"]) | set(sp.get("tags", [])))
+    idx[sp["sheet"]] = old; json.dump(idx, open(L.INDEX, "w"), indent=1)
+
 def cut(sheet, md):
     sp = spec(md)
     if not check(sheet, md): print("El recorte sigue, pero revisa el aviso de arriba.")
-    names = [c["name"] for c in sp["cells"]]
-    L.add_blobs(sheet, sp["sheet"], names, tags=tuple(sp.get("tags", [])), source="elevenlabs")
+    cut_cells(sheet, sp)
     base = os.path.join(L.DIR, sp["sheet"])
     for c in sp["cells"]:
         if c.get("size") in ("wide", "strip"): strip_black(os.path.join(base, c["name"] + ".png"))

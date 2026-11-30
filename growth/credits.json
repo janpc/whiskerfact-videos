@@ -7,7 +7,7 @@
   "date": "2026-11-23",
   "note": "dicho por la dueña tras ampliar a Creator; renueva el 23/12; antes de las hojas B (918 v1 descartada + 918 v2 + 609 edición fallida)"
  },
- "estimated_balance": 117117,
+ "estimated_balance": 111609,
  "warn_below": 8000,
  "image_budget_month": 4000,
  "costs_estimate": {
@@ -228,6 +228,48 @@
    "what": "hoja knuckles_w49 (gemini-3.1-flash-image 2K + 1 ref)",
    "credits": 918,
    "note": "flow Q4RWsQia6pHRGabsab5B, node GTvw6pyRy42A6dbhmFqw, generation fibzJxz9sCaLER6ZLUwT"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "mars_red",
+   "what": "hoja mars_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+   "credits": 918,
+   "note": "flow Q4RWsQia6pHRGabsab5B, node 0FtMxFkqOB7TyU5msAge, generation bDVx44nQElSgzzFF5gCi"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "apollo_vs_phone",
+   "what": "hoja apollo_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+   "credits": 918,
+   "note": "flow Q4RWsQia6pHRGabsab5B, node GyWQADPr6fVRPpSEaA4q, generation U8XarFFfu2V1Y0GKGRQC"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "ant_size",
+   "what": "hoja antsize_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+   "credits": 918,
+   "note": "flow Q4RWsQia6pHRGabsab5B, node JWTALCGh1KafE5b4FbZJ, generation lVllRy2dWfD5PJdYBJhX"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "flamingo_pink",
+   "what": "hoja flamingo_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+   "credits": 918,
+   "note": "flow Q4RWsQia6pHRGabsab5B, node izCe3kQgTgbIXD4V5PDN, generation 7s2mKYl24S1Lfi4X9vR3"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "viking_horns",
+   "what": "hoja viking_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+   "credits": 918,
+   "note": "flow Q4RWsQia6pHRGabsab5B, node mMuq32bCMRe3XkluVWVs, generation ettW2Nt8CmlRTSIoUqKk"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "liver_regrow",
+   "what": "hoja liver_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+   "credits": 918,
+   "note": "flow Q4RWsQia6pHRGabsab5B, node oF6NPptiGp37DxxIuE0A, generation ZObWZoJiiq5J5BGdj1hK"
   }
  ],
  "renewal_day": 30,
