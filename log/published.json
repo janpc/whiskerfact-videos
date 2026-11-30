@@ -1083,6 +1083,17 @@
    "at": "2026-11-28",
    "file": "videos/2026-11-28_week_7_days_remotion.mp4",
    "note": "Sustituido por la version Remotion a peticion de la usuaria; variants.look describe la version Python"
+  },
+  "check": {
+   "at": "2026-12-01T00:40:00+01:00",
+   "tiktok": "sent",
+   "instagram": "sent",
+   "youtube": "sent"
+  },
+  "urls": {
+   "tiktok": "https://www.tiktok.com/@mrwhiskerfact/video/7713307215368555809",
+   "instagram": "https://www.instagram.com/reel/DgTAuXlvMRX/",
+   "youtube": "https://www.youtube.com/shorts/6WsY0eUi8FU"
   }
  }
 ]
