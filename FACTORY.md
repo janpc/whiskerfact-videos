@@ -71,6 +71,15 @@ All public-facing content is in **English**. **The video engine is Remotion (`re
 2. **Question chain:** every scene answers the open question and opens the next one (but, so, until). No lists of loose facts. Keep the second-best twist for the last third.
 3. **Cut** every sentence that neither answers nor opens anything.
 4. **Invisible loop:** never announce the ending ("which brings us back to the question", "which is exactly why people ask") and never say goodbye ("enjoy your weekend"). The last sentence stays half-said and the hook completes it.
+#### Script self-check (30/11/2026; run it when writing the storyboard and again before paying for the voice; rewrite until every answer is yes)
+1. **Three hooks:** write three candidates and keep the one with the most concrete contrast or surprise. A hook that would fit many videos fails («X vs Y: who wins?», «Why is X like that?»).
+2. **No spoiler:** in quiz and myth, neither the first sentence, the cover title nor the frame 0 image reveals or hints at the answer (bad: «What made Mars rusty red?» when rust is option B).
+3. **Link test:** between each two scenes you can say but, so, until or because. «Then there's…», «The upside?», «Also» or «Another» mean it is still a list. In `versus`, each round ends leaving a reason to watch the next one.
+4. **No filler:** no «Here's why», «Let's see» or recap of what was just said. Delete each sentence in turn: if nothing is lost, leave it out.
+5. **Sums done:** every difference between dates, ratio or multiple is calculated and written in the verification section.
+6. **Stranger read:** reading only the narration, someone who knows nothing about the topic follows it, and the last sentence joins the first without sounding like an ending.
+- Write the three hooks and the result of the check in the storyboard (section «Revisión del guion»).
+
 - Record `variants.script_rules: "impact-v1"` in the log. Several things change at once: do not use these reels to refresh an experiment baseline without saying so in the review.
 
 - **Length (profile chosen by the `length` test, 15/11/2026):** read today's option in `growth/experiments.json` (`length`, assigned by the week plan; no entry means the control `standard`). **Retention comes first** in both profiles: the shortest script that tells the whole story wins.

@@ -1,4 +1,4 @@
-# Guion visual: «Your phone vs Apollo 11's computer: who really wins?» (3/12/2026)
+# Guion visual: «Could your phone lose to Apollo 11's computer?» (3/12/2026)
 
 Formato `versus`, categoría tecnología, longitud estándar (control), rol `variant` del experimento B3-time-slots, hora 00:30 del día siguiente de Madrid (18:30 NY). Reglas de impacto `impact-v1`. Escrito por el plan semanal del 30/11/2026; no ha gastado créditos.
 
@@ -6,7 +6,7 @@ Formato `versus`, categoría tecnología, longitud estándar (control), rol `var
 **Dato más fuerte (abre el vídeo):** el fotograma 0 muestra la pelea: el ordenador del Apolo frente al móvil, con «4 KB vs 8 GB» en código.
 
 ## 1. Guion (≈176 palabras; ≈68 s; tope 210)
-1. Your phone vs Apollo 11's computer: who really wins?
+1. Could your phone lose to Apollo 11's computer?
 2. Round one: memory. The Apollo Guidance Computer had about four kilobytes of working memory.
 3. A typical phone today has eight gigabytes. That's about two million times more. Phone wins.
 4. Round two: speed. Apollo's clock ticked about two million times a second.
@@ -19,7 +19,7 @@ Formato `versus`, categoría tecnología, longitud estándar (control), rol `var
 10. Weaving the software took months, and once it was woven, no crash could ever erase it.
 11. Final score: two to one for your phone.
 12. Two million times the memory, and it still hasn't left your pocket. So tell me:
-→ (bucle) «…So tell me: / Your phone vs Apollo 11's computer: who really wins?»
+→ (bucle) «…So tell me: / Could your phone lose to Apollo 11's computer?»
 
 **Puente de bucle:** sin punto final tras «tell me:». Cierre: `loop (mind_blown)`.
 
@@ -37,7 +37,7 @@ Zona segura: y 740-1370, nada a la derecha de x ≈ 880, ni abajo a la izquierda
 
 | # | Tiempo | Narración | Qué aparece | Ilustración | Tamaño | Movimiento |
 |---|---|---|---|---|---|---|
-| HOOK | 0.0-3.5 s | Your phone vs Apollo 11's computer: who really wins? | Portada, rayos del color de tecnología. Izquierda la consola del Apolo, derecha el móvil, un «VS» (código) en medio; «4 KB» y «8 GB» en pastillas. Título: PHONE vs / APOLLO? | `apollo_w49:agc_console; wifi_objects:phone` | L (≈380 px) + M (≈300 px) | El VS entra con golpe a 0,2 s |
+| HOOK | 0.0-3.5 s | Could your phone lose to Apollo 11's computer? | Portada, rayos del color de tecnología. Izquierda la consola del Apolo, derecha el móvil, un «VS» (código) en medio; «4 KB» y «8 GB» en pastillas. Título: PHONE vs / APOLLO? | `apollo_w49:agc_console; wifi_objects:phone` | L (≈380 px) + M (≈300 px) | El VS entra con golpe a 0,2 s |
 | 2 | 3.5-9.0 s | Round one: memory. The Apollo Guidance Computer had about four kilobytes of working memory. | Rótulo ROUND 1 (código). La consola del Apolo con un vaso medidor casi vacío al lado (barra en código) y «4 KB». | `apollo_w49:agc_console` | L | La barra sube un poco |
 | 3 | 9.0-14.6 s | A typical phone today has eight gigabytes. That's about two million times more. Phone wins. | El móvil a la derecha con una barra que se sale de la pantalla (código, hasta arriba) y «×2,000,000». Marcador 0-1 arriba. | `wifi_objects:phone` | M | La barra dispara hacia arriba; punto al marcador |
 | 4 | 14.6-19.2 s | Round two: speed. Apollo's clock ticked about two million times a second. | ROUND 2. El reloj de cuarzo antiguo (oscilador) junto a la consola; pulsos (código) a ritmo lento. | `apollo_w49:agc_console; wifi_objects:clock` | M ×2 | Pulsos lentos |

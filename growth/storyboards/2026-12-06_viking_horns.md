@@ -7,7 +7,7 @@ Formato `myth`, categoría historia, longitud estándar (control), rol `variant`
 
 ## 1. Guion (≈175 palabras; ≈67 s; tope 210)
 1. Vikings wore horned helmets. Myth or fact?
-2. Myth. And the horns came from an opera, about nine hundred years after the Vikings.
+2. Myth. And the horns came from an opera, centuries after the Vikings.
 3. Only two nearly complete Viking-age helmets have ever been found. Neither has horns.
 4. The best known, from Gjermundbu in Norway, is a rounded iron cap with a guard around the eyes.
 5. Iron was costly, so most Vikings probably fought in simple caps, or no helmet at all.
@@ -24,7 +24,7 @@ Formato `myth`, categoría historia, longitud estándar (control), rol `variant`
 ## 2. Verificación (verosimilitud 30/11)
 - **Gjermundbu (Noruega, hallado en 1943, siglo X): gorro redondo de hierro con protector de ojos (gafas), sin cuernos:** Museo de Historia Cultural de Oslo, History Hit («What types of helmets did Vikings wear?»), sciencenorway.no.
 - **«Only two nearly complete»:** el casco de Yarm (Inglaterra) se identificó en 2020 como de época vikinga (Universidad de Durham); antes se decía «solo uno». Comprobar las dos fuentes el día; si no coinciden, decir «Almost no Viking helmets survive, and none has horns».
-- **Wagner, *Der Ring des Nibelungen* en Bayreuth en 1876; Carl Emil Doepler diseñó el vestuario con cuernos y alas:** Smithsonian Magazine, National Geographic («facts vs fiction»), lex.dk («MYTE: Havde vikingernes hjelme horn?»). «About nine hundred years after»: la época vikinga termina hacia 1066; 1876 − ≈1000 ≈ 900. Comprobar.
+- **Wagner, *Der Ring des Nibelungen* en Bayreuth en 1876; Carl Emil Doepler diseñó el vestuario con cuernos y alas:** Smithsonian Magazine, National Geographic («facts vs fiction»), lex.dk («MYTE: Havde vikingernes hjelme horn?»). «Centuries after»: la época vikinga termina hacia 1066 y la ópera es de 1876 (810 años).
 - **Veksø (Dinamarca), hallados en 1942 en una turbera, bronce, ≈900 a. C.:** Museo Nacional de Dinamarca; estudio de 2024 (Vandkilde et al., *Praehistorische Zeitschrift*) con datación ≈900 a. C. Lo del «farmer cutting peat» hay que confirmarlo (las fuentes dicen «peat cutting»); si no, «peat cutters».
 - «Probably made for ceremonies» (Museo Nacional de Dinamarca). «Probably» en lo de los gorros sencillos: no hay suficientes hallazgos para afirmarlo.
 
@@ -34,7 +34,7 @@ Zona segura: y 740-1370, nada a la derecha de x ≈ 880, ni abajo a la izquierda
 | # | Tiempo | Narración | Qué aparece | Ilustración | Tamaño | Movimiento |
 |---|---|---|---|---|---|---|
 | HOOK | 0.0-3.0 s | Vikings wore horned helmets. Myth or fact? | Portada, rayos del color de historia. El casco con cuernos de disfraz, enorme; un «?» (código) entra a 0,2 s. Título: VIKING / horns? | `viking_w49:horned_helmet` | L (≈440 px) | Leve balanceo; «?» a 0,2 s |
-| 2 | 3.0-7.8 s | Myth. And the horns came from an opera, about nine hundred years after the Vikings. | Sello MYTH tras 1 s; el escenario de ópera con el telón que se abre. | `viking_w49:opera_stage` | L | El telón se abre (máscara en código) |
+| 2 | 3.0-7.8 s | Myth. And the horns came from an opera, centuries after the Vikings. | Sello MYTH tras 1 s; el escenario de ópera con el telón que se abre. | `viking_w49:opera_stage` | L | El telón se abre (máscara en código) |
 | 3 | 7.8-12.6 s | Only two nearly complete Viking-age helmets have ever been found. Neither has horns. | Dos vitrinas (código) con el casco de Gjermundbu repetido en pequeño; «2» grande en amarillo. | `viking_w49:gjermundbu_helmet` ×2 | M ×2 | El «2» cae con golpe |
 | 4 | 12.6-17.6 s | The best known, from Gjermundbu in Norway, is a rounded iron cap with a guard around the eyes. | El casco de Gjermundbu enorme, de tres cuartos. Rótulo «Norway, 10th century». | `viking_w49:gjermundbu_helmet` | L (≈500 px) | Giro suave ≤8° |
 | 5 | 17.6-21.8 s | Iron was costly, so most Vikings probably fought in simple caps, or no helmet at all. | El joven antiguo con escudo redondo y hacha, sin casco, y un gorro de cuero al lado. | `ancient_youth:front; viking_w49:round_shield; viking_w49:leather_cap` | Personaje M + objetos S | Escudo entra de lado |
