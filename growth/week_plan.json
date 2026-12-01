@@ -251,7 +251,7 @@
  },
  {
   "date": "2026-12-06",
-  "topic": "Vikings wore horned helmets. Myth or fact?",
+  "topic": "A Danish bog was hiding two horned helmets. Viking ones?",
   "category": "history",
   "format": "myth",
   "characters": [
@@ -289,7 +289,7 @@
    "peat_bog",
    "bronze_horned_helmet"
   ],
-  "notes": "Strongest fact: only two nearly complete Viking-age helmets are known (Gjermundbu, Norway; Yarm, England, identified 2020) and neither has horns; the horns come from Carl Emil Doepler's costumes for Wagner's Ring at Bayreuth, 1876. Twist: horned helmets did exist in Scandinavia, the bronze Veksø helmets (found 1942 in a Danish bog, ~900 BC), ~1,700 years before the Vikings. Send filter: the party-costume myth comes from an opera. Category history: rotation after nature. Format myth: tie at 4 with explainer/quiz..., myth used longest ago (1/12). Sources: Smithsonian, National Geographic, History Hit, sciencenorway.no, National Museum of Denmark, Durham University (Yarm). Length standard (fixed control). Time slot: 00:30 of the next day (18:30 NY), variant of B3-time-slots.",
+  "notes": "Rewritten with the owner on 1/12: follow the storyboard. Verdict (myth) first in sentence 8; before it, never show or say bronze, the age, or that Vikings had no horns (helmet only as a dark silhouette, cover included). Veksø helmets found 1942, dated about 900 BC from birch tar (Vandkilde et al. 2024); Wagner costumes 1876. Do not generate a new helmet illustration without asking her. Length standard (fixed control). Time slot: 00:30 of the next day (18:30 NY), variant of B3-time-slots.",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",
