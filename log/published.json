@@ -1095,5 +1095,94 @@
    "instagram": "https://www.instagram.com/reel/DgTAuXlvMRX/",
    "youtube": "https://www.youtube.com/shorts/6WsY0eUi8FU"
   }
+ },
+ {
+  "date": "2026-12-01",
+  "category": "body",
+  "slug": "knuckle_cracking",
+  "title": "Cracking your knuckles gives you arthritis. Myth or fact?",
+  "hook": "Cracking your knuckles gives you arthritis. Myth or fact?",
+  "scheduled": "2026-12-01T23:30:00+01:00",
+  "buffer_post_ids": {
+   "tiktok": "6b0e111c28d82d57f6a25534",
+   "instagram": "6b0e111d2a8bcb254019c2e8",
+   "youtube": "6b0e111ed7825bcd3c6bb8ce"
+  },
+  "video": "videos/2026-12-01_knuckle_cracking.mp4",
+  "cover": "videos/2026-12-01_knuckle_cracking_cover.png",
+  "duration_s": 69.4,
+  "sources": [
+   "https://www.scientificamerican.com/article/crack-research/",
+   "https://en.wikipedia.org/wiki/Joint_cracking",
+   "https://www.livescience.com/9729-knuckle-cracking-ig-nobel-prize.html",
+   "https://improbable.com/2010/02/15/ig-nobel-acceptance-speech-knuckle-cracking/",
+   "https://www.jabfm.org/content/24/2/169",
+   "https://www.health.harvard.edu/blog/knuckle-cracking-annoying-and-harmful-or-just-annoying-2018051413797",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
+   "https://www.ualberta.ca/en/folio/2015/04/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html",
+   "https://www.cedars-sinai.org/stories-and-insights/expert-advice/ask-a-doc-is-knuckle-cracking-bad",
+   "https://en.wikipedia.org/wiki/Synovial_joint"
+  ],
+  "qa": {
+   "fails": 0,
+   "warns": 0
+  },
+  "variants": {
+   "time_slot": "23:30",
+   "hook_style": "question",
+   "caption_style": "teaser",
+   "format": "myth",
+   "personality": "light",
+   "cta": "🐱 Follow for more curious facts.",
+   "closing": "loop (cat_take)",
+   "tiktok_mode": "api",
+   "look": {
+    "skies": [
+     "dusk",
+     "sunset",
+     "day",
+     "night"
+    ],
+    "terrains": [
+     "pines",
+     "city",
+     "hills"
+    ],
+    "interiors": [
+     "clinic_teal",
+     "clinic_blue",
+     "stage"
+    ],
+    "custom": [
+     "flesh",
+     "bubbles"
+    ],
+    "wow": [
+     "burst",
+     "stamp",
+     "confetti"
+    ],
+    "card": true
+   },
+   "share_ask": "none",
+   "length": "standard",
+   "script_rules": "impact-v1",
+   "experiment": {
+    "batch": "B3-time-slots",
+    "test": "time_slots",
+    "option": "23:30",
+    "role": "variant"
+   },
+   "loop_join": "All because his mother and aunts kept warning him that cracking your knuckles gives you arthritis.",
+   "slop_check": "notas finales: gancho 7, legibilidad 8, movimiento 7, variedad 8, marca 8, sincronía 7. 'No' en la hoja: 0. Cambios: '×' sin glifo en Londrina -> 'x'; quitada la ventana de la clínica (tapaba el sello MYTH y el 2015) y la flecha ↓ suelta; solo la manopla izquierda se hincha (antes las dos); recolocados LEFT/RIGHT, pops y '?' que tapaban dibujos",
+   "music_style": "playful science ~104 BPM, pizzicato, snaps, marimba, upright bass, brushed kit, glockenspiel lift",
+   "quality_changes": [
+    "first_second_rule",
+    "share_rule",
+    "niche_hashtags"
+   ],
+   "engine": "remotion"
+  },
+  "note": "Ejecución nocturna automática. Plan semanal (myth, body) con storyboard. Guion 200 palabras; voz 77,6 s bruta -> 68,9 s; vídeo 69,4 s. Verificación: '60 años' -> 'fifty years' (la carta de Unger de 1998 dice 50; 60 es su discurso de 2009); mano derecha 'rarely'. Revisor independiente: ronda 1 con 5 puntos (Myth sin matiz, faltaba hinchazón/agarre, anatomía de la cápsula, 'pop' como algo zanjado, 'That's why' de los 20 min), ronda 2 con 1 punto (redacción del matiz), todo corregido. Añadida la línea de hinchazón y agarre (Castellanos 1990, vía deWeber 2011 y Harvard Health). 36.500+ = 2 x 365 x 50 (cálculo propio con datos verificados). Hoja de contactos: el storyboard pedía 9 escenas; hay 14 (se separaron mri/argue para no pasar de 8 s y se añadieron honest y swell)."
  }
 ]
