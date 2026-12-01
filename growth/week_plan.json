@@ -303,7 +303,7 @@
  },
  {
   "date": "2026-12-07",
-  "topic": "Which organ grows back after losing two-thirds? Pop quiz.",
+  "topic": "Surgeons can remove most of one organ. It returns. Which one? Pop quiz.",
   "category": "body",
   "format": "quiz",
   "characters": [],
@@ -315,33 +315,22 @@
    "liver_w49:liver_whole",
    "liver_w49:liver_cut",
    "liver_w49:heart_organ",
-   "liver_w49:heart_scar",
    "liver_w49:kidney",
    "liver_w49:surgical_tray",
    "liver_w49:medical_cooler",
    "liver_w49:greek_rock_chains",
    "liver_w49:eagle",
-   "liver_w49:greek_vase"
+   "liver_w49:lab_rat",
+   "liver_w49:mystery_cloth"
   ],
   "illustrations": [],
-  "missing": [
-   "liver_w49:liver_whole",
-   "liver_w49:liver_cut",
-   "liver_w49:heart_organ",
-   "liver_w49:heart_scar",
-   "liver_w49:kidney",
-   "liver_w49:surgical_tray",
-   "liver_w49:medical_cooler",
-   "liver_w49:greek_rock_chains",
-   "liver_w49:eagle",
-   "liver_w49:greek_vase"
-  ],
+  "missing": [],
   "large": [
+   "mystery_cloth",
    "liver_whole",
-   "liver_cut",
    "greek_rock_chains"
   ],
-  "notes": "Rendered in the night of Sunday 6 to Monday 7: the weekly plan of 7/12 must keep this entry unchanged. Strongest fact: surgeons can remove up to about two-thirds of a healthy liver and it grows back to near full size in months (living donors: both pieces grow); kidney only enlarges, heart scars. Catch: it regrows size, not shape. Bonus: Prometheus myth (historians argue whether the Greeks knew). Options A heart / B liver / C kidney. Sensitive-ish (surgery, donation): neutral tone, no blood, no cat_take. Category body: rotation after history. Format quiz: fewest reels (3), used longest ago (2/12). Sources: Cleveland Clinic, Johns Hopkins, NIDDK/NKF, AHA, Colorado State pathophysiology, PMC review on Prometheus. Length standard (fixed control). Time slot: 17:30 (11:30 NY), variant of B3-time-slots.",
+  "notes": "Rendered in the night of Sunday 6 to Monday 7: the weekly plan of 7/12 must keep this entry unchanged. Script rewritten and approved by the owner on 1/12 (storyboard marked aprobado): the liver is not said or shown before sentence 8. Strongest fact: most of one organ can be removed and its size returns; the missing piece never regrows. Send filter: it amazes that the body regrows size, not the missing piece. Options A heart / B liver / C kidney. Sensitive-ish (surgery, lab animals, donation): neutral tone, no blood, no cat_take. Category body: rotation after history. Format quiz: fewest reels (3), used longest ago (2/12). Sources: PMC3695844, PMC3976740, Colorado State pathophysiology, Johns Hopkins, Michigan Medicine, Mayo Clinic. Length standard (fixed control). Time slot: 17:30 (11:30 NY), variant of B3-time-slots.",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",

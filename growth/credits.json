@@ -1,298 +1,304 @@
 {
- "_about": "Libro de créditos de ElevenLabs (no hay herramienta para leer el saldo: se apunta cada gasto y la dueña corrige el saldo real cuando lo ve). Cada run: añade sus gastos aquí, recalcula 'estimated_balance' y avisa si queda menos de 'warn_below'.",
- "plan": "Creator",
- "monthly_allowance": 121000,
- "balance_checked": {
-  "value": 124871,
-  "date": "2026-11-23",
-  "note": "dicho por la dueña tras ampliar a Creator; renueva el 23/12; antes de las hojas B (918 v1 descartada + 918 v2 + 609 edición fallida)"
- },
- "estimated_balance": 108819,
- "warn_below": 8000,
- "image_budget_month": 4000,
- "costs_estimate": {
-  "voice_reel": 1100,
-  "music": 1284,
-  "image_text_only": 410,
-  "image_with_reference": 610,
-  "transcribe_fallback": 400,
-  "image_2k_one_reference": 918,
-  "image_2k_no_reference": 612,
-  "image_1k_no_reference": 406,
-  "image_4k_no_reference": 915,
-  "image_per_extra_reference_2k": 306
- },
- "spent": [
-  {
-   "date": "2026-10-31",
-   "slug": "library",
-   "what": "vampire_bat sheet 1 (gemini-3.1-flash-image + style ref)",
-   "credits": 609
+  "_about": "Libro de créditos de ElevenLabs (no hay herramienta para leer el saldo: se apunta cada gasto y la dueña corrige el saldo real cuando lo ve). Cada run: añade sus gastos aquí, recalcula 'estimated_balance' y avisa si queda menos de 'warn_below'.",
+  "plan": "Creator",
+  "monthly_allowance": 121000,
+  "balance_checked": {
+    "value": 124871,
+    "date": "2026-11-23",
+    "note": "dicho por la dueña tras ampliar a Creator; renueva el 23/12; antes de las hojas B (918 v1 descartada + 918 v2 + 609 edición fallida)"
   },
-  {
-   "date": "2026-11-03",
-   "slug": "wifi_bands",
-   "what": "voice (eleven_v4, Brad, 1 take)",
-   "credits": 1321,
-   "note": "NO PUBLICADO: la descarga del mp3 falló (el proxy del sandbox bloquea elevenlabsusercontent.com, 403). La toma sigue en el flow Q4RWsQia6pHRGabsab5B, generation KEE4vEWzcHGssnpEKcJ1 (91,5 s, guion voice/wifi_bands_script.txt): reutilizarla en vez de pagar otra."
+  "estimated_balance": 108210,
+  "warn_below": 8000,
+  "image_budget_month": 4000,
+  "costs_estimate": {
+    "voice_reel": 1100,
+    "music": 1284,
+    "image_text_only": 410,
+    "image_with_reference": 610,
+    "transcribe_fallback": 400,
+    "image_2k_one_reference": 918,
+    "image_2k_no_reference": 612,
+    "image_1k_no_reference": 406,
+    "image_4k_no_reference": 915,
+    "image_per_extra_reference_2k": 306
   },
-  {
-   "date": "2026-11-03",
-   "slug": "wifi_bands",
-   "what": "music (video-to-music, 1 generation)",
-   "credits": 1284,
-   "note": "generation 6cwFwa7U54uhLNPmCec2, flow Q4RWsQia6pHRGabsab5B. Cuesta ~1284, no 960: actualizar costs_estimate.music"
-  },
-  {
-   "date": "2026-11-06",
-   "slug": "earth_tunnel",
-   "what": "voice (eleven_v4, Brad, 1 take)",
-   "credits": 1345,
-   "note": "NO PUBLICADO: la descarga del mp3 falló otra vez (el proxy del sandbox responde 403 a elevenlabsusercontent.com; el estado de la generación solo da URLs de ese dominio, ninguna de storage.googleapis.com). La toma (92,9 s, guion voice/earth_tunnel_script.txt, datos ya verificados en voice/earth_tunnel_claims.md) sigue en el flow Q4RWsQia6pHRGabsab5B, node FukV4lUQXXjwrjKqlHxH, generation tcPGB7n8qvXXJEubtIio: reutilizarla en vez de pagar otra."
-  },
-  {
-   "date": "2026-11-06",
-   "slug": "earth_tunnel",
-   "what": "music (video-to-music, 1 generation)",
-   "credits": 1293,
-   "note": "generation FVG1gwnIQsmhvchy6vR1, flow Q4RWsQia6pHRGabsab5B, node MLvy6xBONsQcDPUGjgK7"
-  },
-  {
-   "date": "2026-11-08",
-   "slug": "cat_night_vision",
-   "what": "voice (eleven_v4, Brad, 1 take)",
-   "credits": 1125,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node oc3R16fRoXd2kQG51tm4, session 8akmSFo768Lrh7fyKJ9t, generation ItzFGOAfNvaQtzBRh7T6"
-  },
-  {
-   "date": "2026-11-08",
-   "slug": "cat_night_vision",
-   "what": "music (video-to-music, 1 generation)",
-   "credits": 1099,
-   "note": "generation JmLog5HCPFLCxPUr7pNb, flow Q4RWsQia6pHRGabsab5B, node RKD7BIfS4HBQBu3GTPSo"
-  },
-  {
-   "date": "2026-11-11",
-   "slug": "mammoth_quiz",
-   "what": "voice (eleven_v4, Brad, 1 take)",
-   "credits": 1125,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node XCnDlevxuTb4TRlAOOyT, session Q8QraO3o9jx0AtrGxLDU, generation ey423BiENhca1vwBOb33"
-  },
-  {
-   "date": "2026-11-11",
-   "slug": "mammoth_quiz",
-   "what": "music (video-to-music, 1 generation)",
-   "credits": 1176,
-   "note": "generation 2vmcVqlyimkgStYFtXF2, flow Q4RWsQia6pHRGabsab5B, node EA9TepYZ64Gw037cyTaQ"
-  },
-  {
-   "date": "2026-11-13",
-   "slug": "bone_vs_steel",
-   "what": "voice (eleven_v4, Brad, 1 take)",
-   "credits": 1178,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node gWqYUMBsVTibirlu7r4A, session jSCnAPLT5hf0soxqa6Wb, generation ITtpo8GmcHshDNkObPIj"
-  },
-  {
-   "date": "2026-11-13",
-   "slug": "bone_vs_steel",
-   "what": "music (video-to-music, 1 generation)",
-   "credits": 1198,
-   "note": "generation eNszQScJg9f2HPrn0Yzc, flow Q4RWsQia6pHRGabsab5B, node Qxl4fJKfg5Q9bfWRu3GC"
-  },
-  {
-   "date": "2026-11-16",
-   "slug": "moon_earth_view",
-   "what": "voice (eleven_v4, Brad, 1 take)",
-   "credits": 807,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node HXjfsevceDjXJbBEWtXk, session OzbHamuLW0rTDKGJnAVx, generation 5gszYLsLVg9WJ6nnKcrR"
-  },
-  {
-   "date": "2026-11-16",
-   "slug": "moon_earth_view",
-   "what": "music (video-to-music, 1 generation)",
-   "credits": 843,
-   "note": "generation 7rzerYMSyvz8ylHqjgeA, flow Q4RWsQia6pHRGabsab5B, node lFulDrkOAup6jjKzVIHC"
-  },
-  {
-   "date": "2026-11-18",
-   "slug": "overnight_charging",
-   "what": "voice (eleven_v4, Brad, 1 take)",
-   "credits": 880,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node sCwXWMftZpgGZMjcD9Da, session yclQYiX0IQKgi4nwMtUt, generation KRAeiEcHM4H98k4e7Kep"
-  },
-  {
-   "date": "2026-11-18",
-   "slug": "overnight_charging",
-   "what": "music (video-to-music, 1 generation)",
-   "credits": 822,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node IZrO1MoBOTi4i2R5pDc7, session hs2wVU4l6UFEql32fUwc, generation KrpN3DjX4vVLgRVN5dY4"
-  },
-  {
-   "date": "2026-11-21",
-   "slug": "first_thanksgiving",
-   "what": "voice (eleven_v4, Brad, 1 take)",
-   "credits": 1100,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node EEM14xRde8QxjQYJCotj, session sBC0xKiB8vua0oaDaW2P, generation TG4vyjmd0APvBO5dnise"
-  },
-  {
-   "date": "2026-11-21",
-   "slug": "first_thanksgiving",
-   "what": "music (video-to-music, 1 generation)",
-   "credits": 1115,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node SNX0CqyE1cLZrGqnQbGj, session CoETZejUeUcGLXh3rkvi, generation 0HS5FG362yBuOUCToDVZ"
-  },
-  {
-   "date": "2026-11-23",
-   "slug": "lightning_vs_sun",
-   "what": "voice (eleven_v4, Brad, 1 take)",
-   "credits": 846,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node FiA76YxTMdqWgclVfYPO, session ftTrx64dilw4TJ9zckvW, generation U0SYDCeKYXNe1NdVIFHs (63,8 s)"
-  },
-  {
-   "date": "2026-11-23",
-   "slug": "lightning_vs_sun",
-   "what": "music (video-to-music, 1 generation)",
-   "credits": 836,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node nYPuPIvWaFhA7lcqqfGV, session qEX0k77zc6vjeKwq04se, generation XTfcYxThPnMVhOMSARru"
-  },
-  {
-   "date": "2026-11-23",
-   "slug": "library",
-   "what": "2 hojas 4x4 a 2K en bloque (nose_w48 y week_w48; gemini-3.1-flash-image, 1 referencia collage cada una)",
-   "credits": 1836,
-   "note": "flow VtGRWmIPbUvuCGPkfEpr, generations btLzR0o9XTfAqGf0Kzjg y L4VzgqmJ4HEgSHZAwqlE. Coste medido: 2K sin referencia 612; cada referencia suma 306 (a 1K suma 203): usar UN collage de referencias por hoja (918). Saldo real dicho por la dueña antes de generar: 7.234."
-  },
-  {
-   "date": "2026-11-23",
-   "slug": "library",
-   "what": "prueba hoja A v2 (1K, solo referencia de estilo, gemini-3.1-flash-image)",
-   "credits": 609,
-   "note": "flow VtGRWmIPbUvuCGPkfEpr, generation tkxkbPqyHZlp5s6Mqqhz"
-  },
-  {
-   "date": "2026-11-23",
-   "slug": "library",
-   "what": "hoja A v3 a 2K (solo referencia de estilo, gemini-3.1-flash-image)",
-   "credits": 918,
-   "note": "flow VtGRWmIPbUvuCGPkfEpr, generation LhLNav3FOU3KGlqeJ340. La dueña ya ha ampliado a Creator (23/11); renovación y saldo real pendientes de confirmar."
-  },
-  {
-   "date": "2026-11-23",
-   "slug": "week_w48",
-   "what": "hoja B week_w48 4x4 2K, 1 ref (gemini-3.1-flash-image)",
-   "credits": 918
-  },
-  {
-   "date": "2026-11-23",
-   "slug": "week_w48",
-   "what": "hoja B v2 desde el guion, 2K, 1 ref",
-   "credits": 918
-  },
-  {
-   "date": "2026-11-23",
-   "slug": "week_w48",
-   "what": "edición de la hoja entera (reloj y calendario) con gemini-3.1-flash-image: salió en 16:9 y rota; descartada. Gasto sin consultar.",
-   "credits": 609
-  },
-  {
-   "date": "2026-11-26",
-   "slug": "dog_nose",
-   "what": "voice (eleven_v4, Brad, 1 take)",
-   "credits": 1044,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node AmsS7wsz9X7XkvT4fosc, generation Sn77vYvvhkNza3eOwByZ, session kKN8waJyasgW770yhI01"
-  },
-  {
-   "date": "2026-11-26",
-   "slug": "dog_nose",
-   "what": "music (video-to-music, 1 generation)",
-   "credits": 1000,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node bKqg8NbADM7VCktI6vbB, generation 3o18RzxtQcKfTedGvtkc"
-  },
-  {
-   "date": "2026-11-28",
-   "slug": "week_7_days",
-   "what": "voice (eleven_v4, Brad, 1 take)",
-   "credits": 1147,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node ybxwBams6K1BM6wOmOHU, generation 5EL8nasR7ANwdaa8aVBr, session GZLz1TBE4AAAZyPP2Lv9"
-  },
-  {
-   "date": "2026-11-28",
-   "slug": "week_7_days",
-   "what": "music (video-to-music, 1 generation)",
-   "credits": 1200,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node lbULgT0B2M0CxjTfGDui, generation Pan9FHcCJvjOVULLEfJ8, session 3pLcNCMJV5Xnxt7igJQp"
-  },
-  {
-   "date": "2026-11-30",
-   "slug": "knuckle_cracking",
-   "what": "hoja knuckles_w49 (gemini-3.1-flash-image 2K + 1 ref)",
-   "credits": 918,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node GTvw6pyRy42A6dbhmFqw, generation fibzJxz9sCaLER6ZLUwT"
-  },
-  {
-   "date": "2026-11-30",
-   "slug": "mars_red",
-   "what": "hoja mars_w49 (gemini-3.1-flash-image 2K + 1 ref)",
-   "credits": 918,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node 0FtMxFkqOB7TyU5msAge, generation bDVx44nQElSgzzFF5gCi"
-  },
-  {
-   "date": "2026-11-30",
-   "slug": "apollo_vs_phone",
-   "what": "hoja apollo_w49 (gemini-3.1-flash-image 2K + 1 ref)",
-   "credits": 918,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node GyWQADPr6fVRPpSEaA4q, generation U8XarFFfu2V1Y0GKGRQC"
-  },
-  {
-   "date": "2026-11-30",
-   "slug": "ant_size",
-   "what": "hoja antsize_w49 (gemini-3.1-flash-image 2K + 1 ref)",
-   "credits": 918,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node JWTALCGh1KafE5b4FbZJ, generation lVllRy2dWfD5PJdYBJhX"
-  },
-  {
-   "date": "2026-11-30",
-   "slug": "flamingo_pink",
-   "what": "hoja flamingo_w49 (gemini-3.1-flash-image 2K + 1 ref)",
-   "credits": 918,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node izCe3kQgTgbIXD4V5PDN, generation 7s2mKYl24S1Lfi4X9vR3"
-  },
-  {
-   "date": "2026-11-30",
-   "slug": "viking_horns",
-   "what": "hoja viking_w49 (gemini-3.1-flash-image 2K + 1 ref)",
-   "credits": 918,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node mMuq32bCMRe3XkluVWVs, generation ettW2Nt8CmlRTSIoUqKk"
-  },
-  {
-   "date": "2026-11-30",
-   "slug": "liver_regrow",
-   "what": "hoja liver_w49 (gemini-3.1-flash-image 2K + 1 ref)",
-   "credits": 918,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node oF6NPptiGp37DxxIuE0A, generation ZObWZoJiiq5J5BGdj1hK"
-  },
-  {
-   "date": "2026-12-01",
-   "slug": "knuckle_cracking",
-   "what": "voice (eleven_v4, Brad, 1 take)",
-   "credits": 1141,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node lbuBO6RppBpxipyLyEgk, session n736TXAZsfSnVMv7uB9L"
-  },
-  {
-   "date": "2026-12-01",
-   "slug": "knuckle_cracking",
-   "what": "music (video-to-music, 1 generation)",
-   "credits": 1040,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node jYEjiZlOoa7yHR5USf0m, generation IQxFcS10Z1i7sBqd88hr"
-  },
-  {
-   "date": "2026-12-01",
-   "slug": "viking_horns",
-   "what": "imagen suelta casco con ojos y pico (gemini-3.1-flash-image + 1 ref), aprobada por la dueña",
-   "credits": 609,
-   "note": "flow Q4RWsQia6pHRGabsab5B, node FT1G9RYWZd3D9T9zGRmy, generation fJYBGqXXXLVUPiw1WLSY"
-  }
- ],
- "renewal_day": 30,
- "renewal_note": "el plan se renueva el día 30 de cada mes (dicho por la dueña el 2/11/2026). El primer run en o después del día 30 pone estimated_balance a monthly_allowance (30000, sin contar posibles créditos acumulados) y pide el saldo real en el aviso."
+  "spent": [
+    {
+      "date": "2026-10-31",
+      "slug": "library",
+      "what": "vampire_bat sheet 1 (gemini-3.1-flash-image + style ref)",
+      "credits": 609
+    },
+    {
+      "date": "2026-11-03",
+      "slug": "wifi_bands",
+      "what": "voice (eleven_v4, Brad, 1 take)",
+      "credits": 1321,
+      "note": "NO PUBLICADO: la descarga del mp3 falló (el proxy del sandbox bloquea elevenlabsusercontent.com, 403). La toma sigue en el flow Q4RWsQia6pHRGabsab5B, generation KEE4vEWzcHGssnpEKcJ1 (91,5 s, guion voice/wifi_bands_script.txt): reutilizarla en vez de pagar otra."
+    },
+    {
+      "date": "2026-11-03",
+      "slug": "wifi_bands",
+      "what": "music (video-to-music, 1 generation)",
+      "credits": 1284,
+      "note": "generation 6cwFwa7U54uhLNPmCec2, flow Q4RWsQia6pHRGabsab5B. Cuesta ~1284, no 960: actualizar costs_estimate.music"
+    },
+    {
+      "date": "2026-11-06",
+      "slug": "earth_tunnel",
+      "what": "voice (eleven_v4, Brad, 1 take)",
+      "credits": 1345,
+      "note": "NO PUBLICADO: la descarga del mp3 falló otra vez (el proxy del sandbox responde 403 a elevenlabsusercontent.com; el estado de la generación solo da URLs de ese dominio, ninguna de storage.googleapis.com). La toma (92,9 s, guion voice/earth_tunnel_script.txt, datos ya verificados en voice/earth_tunnel_claims.md) sigue en el flow Q4RWsQia6pHRGabsab5B, node FukV4lUQXXjwrjKqlHxH, generation tcPGB7n8qvXXJEubtIio: reutilizarla en vez de pagar otra."
+    },
+    {
+      "date": "2026-11-06",
+      "slug": "earth_tunnel",
+      "what": "music (video-to-music, 1 generation)",
+      "credits": 1293,
+      "note": "generation FVG1gwnIQsmhvchy6vR1, flow Q4RWsQia6pHRGabsab5B, node MLvy6xBONsQcDPUGjgK7"
+    },
+    {
+      "date": "2026-11-08",
+      "slug": "cat_night_vision",
+      "what": "voice (eleven_v4, Brad, 1 take)",
+      "credits": 1125,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node oc3R16fRoXd2kQG51tm4, session 8akmSFo768Lrh7fyKJ9t, generation ItzFGOAfNvaQtzBRh7T6"
+    },
+    {
+      "date": "2026-11-08",
+      "slug": "cat_night_vision",
+      "what": "music (video-to-music, 1 generation)",
+      "credits": 1099,
+      "note": "generation JmLog5HCPFLCxPUr7pNb, flow Q4RWsQia6pHRGabsab5B, node RKD7BIfS4HBQBu3GTPSo"
+    },
+    {
+      "date": "2026-11-11",
+      "slug": "mammoth_quiz",
+      "what": "voice (eleven_v4, Brad, 1 take)",
+      "credits": 1125,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node XCnDlevxuTb4TRlAOOyT, session Q8QraO3o9jx0AtrGxLDU, generation ey423BiENhca1vwBOb33"
+    },
+    {
+      "date": "2026-11-11",
+      "slug": "mammoth_quiz",
+      "what": "music (video-to-music, 1 generation)",
+      "credits": 1176,
+      "note": "generation 2vmcVqlyimkgStYFtXF2, flow Q4RWsQia6pHRGabsab5B, node EA9TepYZ64Gw037cyTaQ"
+    },
+    {
+      "date": "2026-11-13",
+      "slug": "bone_vs_steel",
+      "what": "voice (eleven_v4, Brad, 1 take)",
+      "credits": 1178,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node gWqYUMBsVTibirlu7r4A, session jSCnAPLT5hf0soxqa6Wb, generation ITtpo8GmcHshDNkObPIj"
+    },
+    {
+      "date": "2026-11-13",
+      "slug": "bone_vs_steel",
+      "what": "music (video-to-music, 1 generation)",
+      "credits": 1198,
+      "note": "generation eNszQScJg9f2HPrn0Yzc, flow Q4RWsQia6pHRGabsab5B, node Qxl4fJKfg5Q9bfWRu3GC"
+    },
+    {
+      "date": "2026-11-16",
+      "slug": "moon_earth_view",
+      "what": "voice (eleven_v4, Brad, 1 take)",
+      "credits": 807,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node HXjfsevceDjXJbBEWtXk, session OzbHamuLW0rTDKGJnAVx, generation 5gszYLsLVg9WJ6nnKcrR"
+    },
+    {
+      "date": "2026-11-16",
+      "slug": "moon_earth_view",
+      "what": "music (video-to-music, 1 generation)",
+      "credits": 843,
+      "note": "generation 7rzerYMSyvz8ylHqjgeA, flow Q4RWsQia6pHRGabsab5B, node lFulDrkOAup6jjKzVIHC"
+    },
+    {
+      "date": "2026-11-18",
+      "slug": "overnight_charging",
+      "what": "voice (eleven_v4, Brad, 1 take)",
+      "credits": 880,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node sCwXWMftZpgGZMjcD9Da, session yclQYiX0IQKgi4nwMtUt, generation KRAeiEcHM4H98k4e7Kep"
+    },
+    {
+      "date": "2026-11-18",
+      "slug": "overnight_charging",
+      "what": "music (video-to-music, 1 generation)",
+      "credits": 822,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node IZrO1MoBOTi4i2R5pDc7, session hs2wVU4l6UFEql32fUwc, generation KrpN3DjX4vVLgRVN5dY4"
+    },
+    {
+      "date": "2026-11-21",
+      "slug": "first_thanksgiving",
+      "what": "voice (eleven_v4, Brad, 1 take)",
+      "credits": 1100,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node EEM14xRde8QxjQYJCotj, session sBC0xKiB8vua0oaDaW2P, generation TG4vyjmd0APvBO5dnise"
+    },
+    {
+      "date": "2026-11-21",
+      "slug": "first_thanksgiving",
+      "what": "music (video-to-music, 1 generation)",
+      "credits": 1115,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node SNX0CqyE1cLZrGqnQbGj, session CoETZejUeUcGLXh3rkvi, generation 0HS5FG362yBuOUCToDVZ"
+    },
+    {
+      "date": "2026-11-23",
+      "slug": "lightning_vs_sun",
+      "what": "voice (eleven_v4, Brad, 1 take)",
+      "credits": 846,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node FiA76YxTMdqWgclVfYPO, session ftTrx64dilw4TJ9zckvW, generation U0SYDCeKYXNe1NdVIFHs (63,8 s)"
+    },
+    {
+      "date": "2026-11-23",
+      "slug": "lightning_vs_sun",
+      "what": "music (video-to-music, 1 generation)",
+      "credits": 836,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node nYPuPIvWaFhA7lcqqfGV, session qEX0k77zc6vjeKwq04se, generation XTfcYxThPnMVhOMSARru"
+    },
+    {
+      "date": "2026-11-23",
+      "slug": "library",
+      "what": "2 hojas 4x4 a 2K en bloque (nose_w48 y week_w48; gemini-3.1-flash-image, 1 referencia collage cada una)",
+      "credits": 1836,
+      "note": "flow VtGRWmIPbUvuCGPkfEpr, generations btLzR0o9XTfAqGf0Kzjg y L4VzgqmJ4HEgSHZAwqlE. Coste medido: 2K sin referencia 612; cada referencia suma 306 (a 1K suma 203): usar UN collage de referencias por hoja (918). Saldo real dicho por la dueña antes de generar: 7.234."
+    },
+    {
+      "date": "2026-11-23",
+      "slug": "library",
+      "what": "prueba hoja A v2 (1K, solo referencia de estilo, gemini-3.1-flash-image)",
+      "credits": 609,
+      "note": "flow VtGRWmIPbUvuCGPkfEpr, generation tkxkbPqyHZlp5s6Mqqhz"
+    },
+    {
+      "date": "2026-11-23",
+      "slug": "library",
+      "what": "hoja A v3 a 2K (solo referencia de estilo, gemini-3.1-flash-image)",
+      "credits": 918,
+      "note": "flow VtGRWmIPbUvuCGPkfEpr, generation LhLNav3FOU3KGlqeJ340. La dueña ya ha ampliado a Creator (23/11); renovación y saldo real pendientes de confirmar."
+    },
+    {
+      "date": "2026-11-23",
+      "slug": "week_w48",
+      "what": "hoja B week_w48 4x4 2K, 1 ref (gemini-3.1-flash-image)",
+      "credits": 918
+    },
+    {
+      "date": "2026-11-23",
+      "slug": "week_w48",
+      "what": "hoja B v2 desde el guion, 2K, 1 ref",
+      "credits": 918
+    },
+    {
+      "date": "2026-11-23",
+      "slug": "week_w48",
+      "what": "edición de la hoja entera (reloj y calendario) con gemini-3.1-flash-image: salió en 16:9 y rota; descartada. Gasto sin consultar.",
+      "credits": 609
+    },
+    {
+      "date": "2026-11-26",
+      "slug": "dog_nose",
+      "what": "voice (eleven_v4, Brad, 1 take)",
+      "credits": 1044,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node AmsS7wsz9X7XkvT4fosc, generation Sn77vYvvhkNza3eOwByZ, session kKN8waJyasgW770yhI01"
+    },
+    {
+      "date": "2026-11-26",
+      "slug": "dog_nose",
+      "what": "music (video-to-music, 1 generation)",
+      "credits": 1000,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node bKqg8NbADM7VCktI6vbB, generation 3o18RzxtQcKfTedGvtkc"
+    },
+    {
+      "date": "2026-11-28",
+      "slug": "week_7_days",
+      "what": "voice (eleven_v4, Brad, 1 take)",
+      "credits": 1147,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node ybxwBams6K1BM6wOmOHU, generation 5EL8nasR7ANwdaa8aVBr, session GZLz1TBE4AAAZyPP2Lv9"
+    },
+    {
+      "date": "2026-11-28",
+      "slug": "week_7_days",
+      "what": "music (video-to-music, 1 generation)",
+      "credits": 1200,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node lbULgT0B2M0CxjTfGDui, generation Pan9FHcCJvjOVULLEfJ8, session 3pLcNCMJV5Xnxt7igJQp"
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "knuckle_cracking",
+      "what": "hoja knuckles_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+      "credits": 918,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node GTvw6pyRy42A6dbhmFqw, generation fibzJxz9sCaLER6ZLUwT"
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "mars_red",
+      "what": "hoja mars_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+      "credits": 918,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node 0FtMxFkqOB7TyU5msAge, generation bDVx44nQElSgzzFF5gCi"
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "apollo_vs_phone",
+      "what": "hoja apollo_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+      "credits": 918,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node GyWQADPr6fVRPpSEaA4q, generation U8XarFFfu2V1Y0GKGRQC"
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "ant_size",
+      "what": "hoja antsize_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+      "credits": 918,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node JWTALCGh1KafE5b4FbZJ, generation lVllRy2dWfD5PJdYBJhX"
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "flamingo_pink",
+      "what": "hoja flamingo_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+      "credits": 918,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node izCe3kQgTgbIXD4V5PDN, generation 7s2mKYl24S1Lfi4X9vR3"
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "viking_horns",
+      "what": "hoja viking_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+      "credits": 918,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node mMuq32bCMRe3XkluVWVs, generation ettW2Nt8CmlRTSIoUqKk"
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "liver_regrow",
+      "what": "hoja liver_w49 (gemini-3.1-flash-image 2K + 1 ref)",
+      "credits": 918,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node oF6NPptiGp37DxxIuE0A, generation ZObWZoJiiq5J5BGdj1hK"
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "knuckle_cracking",
+      "what": "voice (eleven_v4, Brad, 1 take)",
+      "credits": 1141,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node lbuBO6RppBpxipyLyEgk, session n736TXAZsfSnVMv7uB9L"
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "knuckle_cracking",
+      "what": "music (video-to-music, 1 generation)",
+      "credits": 1040,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node jYEjiZlOoa7yHR5USf0m, generation IQxFcS10Z1i7sBqd88hr"
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "viking_horns",
+      "what": "imagen suelta casco con ojos y pico (gemini-3.1-flash-image + 1 ref), aprobada por la dueña",
+      "credits": 609,
+      "note": "flow Q4RWsQia6pHRGabsab5B, node FT1G9RYWZd3D9T9zGRmy, generation fJYBGqXXXLVUPiw1WLSY"
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "liver_regrow",
+      "what": "1 imagen con lab_rat y mystery_cloth (gemini-3.1-flash-image + ref)",
+      "credits": 609
+    }
+  ],
+  "renewal_day": 30,
+  "renewal_note": "el plan se renueva el día 30 de cada mes (dicho por la dueña el 2/11/2026). El primer run en o después del día 30 pone estimated_balance a monthly_allowance (30000, sin contar posibles créditos acumulados) y pide el saldo real en el aviso."
 }

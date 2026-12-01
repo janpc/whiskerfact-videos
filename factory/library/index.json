@@ -1072,9 +1072,12 @@
    "medical_cooler": "liver_w49/medical_cooler.png",
    "greek_rock_chains": "liver_w49/greek_rock_chains.png",
    "eagle": "liver_w49/eagle.png",
-   "greek_vase": "liver_w49/greek_vase.png"
+   "greek_vase": "liver_w49/greek_vase.png",
+   "lab_rat": "liver_w49/lab_rat.png",
+   "mystery_cloth": "liver_w49/mystery_cloth.png"
   },
   "tags": [
+   "animal",
    "body",
    "history",
    "illustration",
