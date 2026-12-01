@@ -103,15 +103,12 @@
  },
  {
   "date": "2026-12-03",
-  "topic": "Could your phone lose to Apollo 11's computer?",
+  "topic": "The code that reached the Moon was woven by hand.",
   "category": "tech",
-  "format": "versus",
-  "characters": [
-   "young_man"
-  ],
+  "format": "explainer",
+  "characters": [],
   "objects": [
    "wifi_objects:phone",
-   "wifi_objects:clock",
    "moon_items:lander",
    "moon_items:moon_surface",
    "week_w48:wall_calendar",
@@ -138,7 +135,7 @@
    "phone_chip",
    "rope_memory"
   ],
-  "notes": "3 rounds, same units: memory (AGC ~4 KB erasable vs typical phone 8 GB -> ~2 million x, phone), clock ticks per second (2.048 MHz vs ~3 GHz, phone), crewed Moon landings (6 vs 0, Apollo). Twist: Apollo software was core rope memory woven by hand, mostly by women (through the ring = 1, around = 0), and could not be erased. Final 2-1 phone. Send filter: 'two million times the memory and it still hasn't left your pocket'. Category tech: rotation after space. Format versus: used longest ago among the remaining (23/11). Sources: NASA history 'Computers in Spaceflight', MIT/Draper, Smithsonian NASM, a current phone spec sheet. Length standard (fixed control). Time slot: 00:30 of the next day (18:30 NY), variant of B3-time-slots.",
+  "notes": "Rewritten with the owner on 1/12: explainer, follow the storyboard. Hook: the Moon code was woven by hand; the answer (through a ring = 1, around = 0) only in sentence 9, never shown earlier. Core rope memory, mostly women workers; AGC ~4 KB erasable vs typical phone 8 GB; six crewed Moon landings. Sources: NASA history Computers in Spaceflight, MIT/Draper, Smithsonian NASM, a current phone spec sheet. Length standard (fixed control). Time slot: 00:30 of the next day (18:30 NY), variant of B3-time-slots.",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",

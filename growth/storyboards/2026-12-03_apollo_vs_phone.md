@@ -1,27 +1,25 @@
-# Guion visual: «Could your phone lose to Apollo 11's computer?» (3/12/2026)
+# Guion visual: «The code that reached the Moon was woven by hand.» (3/12/2026)
 
-Formato `versus`, categoría tecnología, longitud estándar (control), rol `variant` del experimento B3-time-slots, hora 00:30 del día siguiente de Madrid (18:30 NY). Reglas de impacto `impact-v1`. Escrito por el plan semanal del 30/11/2026; no ha gastado créditos.
+Formato `explainer` (antes `versus`; cambiado el 1/12 con la dueña), categoría tecnología, longitud estándar (control), rol `variant` del experimento B3-time-slots, hora 00:30 del día siguiente de Madrid (18:30 NY). Reglas de impacto `impact-v1`, «sorpresa primero» y «respuesta al final».
 
-**Por qué se enviaría:** todo el mundo lleva el teléfono en la mano; «tu móvil tiene dos millones de veces más memoria y aun así no ha ido a la Luna», más la memoria tejida a mano por mujeres, es de esos datos que se reenvían.
-**Dato más fuerte (abre el vídeo):** el fotograma 0 muestra la pelea: el ordenador del Apolo frente al móvil, con «4 KB vs 8 GB» en código.
+## 1. Guion (≈165 palabras; ≈63 s; tope 210) — aprobado por ella el 1/12
+1. The code that reached the Moon was woven by hand.
+2. So how on Earth do you weave a computer program?
+3. In a Massachusetts factory, workers, mostly women, sat with spools of copper wire and tiny magnetic rings.
+4. They threaded that wire ring after ring, following the program step by step.
+5. Finishing it took months. So why go to all that trouble?
+6. Because once woven, the program was physically locked in. No crash could ever erase it, and no update could change it.
+7. A program you could actually hold in your hands. That mattered, because Apollo's computer was tiny. It had about four kilobytes of working memory, around two million times less than a typical phone.
+8. Yet that little machine, with its woven code, helped land astronauts on the Moon six times, starting with Apollo 11 in July 1969.
+9. And the secret was the path of each wire. Through a ring meant one. Around it meant zero.
+10. So those weavers couldn't afford a single slip, because
+→ (bucle) «…couldn't afford a single slip, because / the code that reached the Moon was woven by hand.»
 
-## 1. Guion (≈176 palabras; ≈68 s; tope 210)
-1. Could your phone lose to Apollo 11's computer?
-2. Round one: memory. The Apollo Guidance Computer had about four kilobytes of working memory.
-3. A typical phone today has eight gigabytes. That's about two million times more. Phone wins.
-4. Round two: speed. Apollo's clock ticked about two million times a second.
-5. A phone's ticks about three billion times a second, on several cores at once. Phone again.
-6. Round three: trips to the Moon. Apollo's computer helped land astronauts there six times, starting with Apollo 11 in July 1969.
-7. Your phone? Zero. Apollo takes this one.
-8. Now the twist: Apollo's programs weren't saved on a chip. They were woven by hand.
-9. Workers, mostly women, threaded copper wire through or around tiny magnetic rings. Through meant one. Around meant zero.
-9b. Engineers even nicknamed it LOL memory: little old lady memory.
-10. Weaving the software took months, and once it was woven, no crash could ever erase it.
-11. Final score: two to one for your phone.
-12. Two million times the memory, and it still hasn't left your pocket. So tell me:
-→ (bucle) «…So tell me: / Could your phone lose to Apollo 11's computer?»
+**Puente de bucle:** sin punto final. Cierre: `loop`.
 
-**Puente de bucle:** sin punto final tras «tell me:». Cierre: `loop (mind_blown)`.
+## Revisión del guion (1/12)
+- Ganchos: «Could your phone lose to Apollo 11's computer?» y «Your phone has two million times Apollo's memory» (formato duelo, no le convencía); **«The code that reached the Moon was woven by hand»** (10 palabras, elegido).
+- Sorpresa en la primera frase: sí. Respuesta (a través = 1, alrededor = 0) solo en la frase 9: sí; antes no se muestran los dos anillos.
 
 ## 2. Verificación (verosimilitud 30/11)
 - **AGC: 2.048 palabras de memoria borrable (≈4 KB) y 36.864 de fija (≈72 KB); reloj de 2,048 MHz; ≈32 kg:** NASA (history.nasa.gov, «Computers in Spaceflight»), MIT Instrumentation Lab / Draper, Smithsonian National Air and Space Museum. Decir «about four kilobytes of working memory» (la borrable).
@@ -29,32 +27,29 @@ Formato `versus`, categoría tecnología, longitud estándar (control), rol `var
 - **«Ticked about two million times a second»:** reloj de 2,048 MHz (NASA, MIT). Matiz: el reloj no es igual a instrucciones por segundo; el guion habla solo de «ticks», correcto.
 - **Seis alunizajes tripulados con el AGC:** Apolo 11, 12, 14, 15, 16 y 17 (NASA).
 - **Memoria de núcleos tejida a mano («core rope»), sobre todo mujeres, en Raytheon; a través = 1, alrededor = 0; meses de trabajo; no se podía borrar:** MIT News / Smithsonian Magazine / NASA. Comprobar que «through = 1, around = 0» está en las dos fuentes.
-- **Apodo «LOL memory» («little old lady»):** Smithsonian Magazine / MIT (pendiente de dos fuentes; si no, quitar la frase 9b).
-- **«Phone wins»: el `versus` compara lo mismo con lo mismo:** memoria en bytes, velocidad en tics por segundo y viajes a la Luna en número.
+- **Fábrica en Massachusetts (Raytheon, Waltham):** comprobar en dos fuentes; si no, «In a factory».
+- **«No crash could ever erase it, and no update could change it»; «following the program step by step»:** comprobar en las mismas fuentes.
 
 ## 3. Escenas
-Zona segura: y 740-1370, nada a la derecha de x ≈ 880, ni abajo a la izquierda. Pantalla partida en las rondas: Apolo a la izquierda, móvil a la derecha (x < 880).
+Zona segura: y 740-1370, nada a la derecha de x ≈ 880, ni abajo a la izquierda.
 
-| # | Tiempo | Narración | Qué aparece | Ilustración | Tamaño | Movimiento |
-|---|---|---|---|---|---|---|
-| HOOK | 0.0-3.5 s | Could your phone lose to Apollo 11's computer? | Portada, rayos del color de tecnología. Izquierda la consola del Apolo, derecha el móvil, un «VS» (código) en medio; «4 KB» y «8 GB» en pastillas. Título: PHONE vs / APOLLO? | `apollo_w49:agc_console; wifi_objects:phone` | L (≈380 px) + M (≈300 px) | El VS entra con golpe a 0,2 s |
-| 2 | 3.5-9.0 s | Round one: memory. The Apollo Guidance Computer had about four kilobytes of working memory. | Rótulo ROUND 1 (código). La consola del Apolo con un vaso medidor casi vacío al lado (barra en código) y «4 KB». | `apollo_w49:agc_console` | L | La barra sube un poco |
-| 3 | 9.0-14.6 s | A typical phone today has eight gigabytes. That's about two million times more. Phone wins. | El móvil a la derecha con una barra que se sale de la pantalla (código, hasta arriba) y «×2,000,000». Marcador 0-1 arriba. | `wifi_objects:phone` | M | La barra dispara hacia arriba; punto al marcador |
-| 4 | 14.6-19.2 s | Round two: speed. Apollo's clock ticked about two million times a second. | ROUND 2. El reloj de cuarzo antiguo (oscilador) junto a la consola; pulsos (código) a ritmo lento. | `apollo_w49:agc_console; wifi_objects:clock` | M ×2 | Pulsos lentos |
-| 5 | 19.2-24.8 s | A phone's ticks about three billion times a second, on several cores at once. Phone again. | El chip del móvil grande con varios núcleos que se encienden; pulsos rapidísimos. Marcador 0-2. | `apollo_w49:phone_chip` | L (≈420 px) | Los núcleos se encienden de uno en uno |
-| 6 | 24.8-30.0 s | Round three: trips to the Moon. Apollo's computer helped land astronauts there six times. | ROUND 3. El módulo lunar en la Luna; seis marcas de alunizaje (código) aparecen una a una. | `moon_items:lander; moon_items:moon_surface` | L | Las seis marcas con un tic cada una |
-| 7 | 30.0-33.0 s | Your phone? Zero. Apollo takes this one. | El joven se encoge de hombros con el móvil a su lado y un «0» grande encima. Marcador 1-2. | `young_man:shrug; wifi_objects:phone` | Personaje M + S | Punto al marcador con golpe |
-| 8 | 33.0-37.6 s | Now the twist: Apollo's programs weren't saved on a chip. They were woven by hand. | El carrete de hilo de cobre y la aguja junto a la placa de memoria tejida, grande. | `apollo_w49:rope_memory; apollo_w49:copper_spool` | L + M | Zoom logarítmico a la placa |
-| 9 | 37.6-44.4 s | Workers, mostly women, threaded copper wire through or around tiny magnetic rings. Through meant one. Around meant zero. | Diagrama: anillo con el hilo que pasa por dentro («1») y anillo con el hilo por fuera («0»). | `apollo_w49:core_ring_through; apollo_w49:core_ring_around` | M ×2 (≈320 px) | El hilo se dibuja con la voz; «1» y «0» en amarillo |
-| 9b | 44.4-47.6 s | Engineers even nicknamed it LOL memory: little old lady memory. | Rótulo «LOL» grande (código) sobre la placa tejida, con el carrete al lado. | `apollo_w49:rope_memory; apollo_w49:copper_spool` | M + S | «LOL» entra letra a letra |
-| 10 | 47.6-53.2 s | Weaving the software took months, and once it was woven, no crash could ever erase it. | La placa de memoria tejida con un candado (código) y un calendario de páginas que pasan. | `apollo_w49:rope_memory; week_w48:wall_calendar` | L + S | Las páginas pasan rápido; el candado cierra con clic |
-| 11 | 50.0-53.0 s | Final score: two to one for your phone. | Marcador final grande 2-1 (código), consola y móvil pequeños a los lados. | `apollo_w49:agc_console; wifi_objects:phone` | M ×2 | El 2-1 cae con golpe |
-| 12 puente | 53.0-58.0 s | Two million times the memory, and it still hasn't left your pocket. So tell me: | El bolsillo de vaquero con el móvil asomando; en «tell me» vuelve la portada idéntica al fotograma 0. | `apollo_w49:jeans_pocket; wifi_objects:phone` → portada | M → idéntico al gancho | Último fotograma = primero |
+| # | Narración (frase) | Qué aparece | Ilustración | Movimiento |
+|---|---|---|---|---|
+| HOOK | 1 | Portada con rayos de tecnología, memoria tejida enorme, título WOVEN / CODE | `apollo_w49:rope_memory` | El hilo brilla a 0,2 s |
+| 2 | 2 | Consola del Apolo con un «?» (código) | `apollo_w49:agc_console` | El «?» entra con golpe |
+| 3 | 3 | Carrete de cobre grande; rótulo MASSACHUSETTS | `apollo_w49:copper_spool` | El hilo se desenrolla |
+| 4 | 4 | Memoria tejida de cerca, sin enseñar los dos caminos | `apollo_w49:rope_memory` | Zoom lento |
+| 5 | 5 | Calendario que pasa páginas | `week_w48:wall_calendar; apollo_w49:rope_memory` | Páginas rápidas |
+| 6 | 6 | Memoria tejida con candado (código) | `apollo_w49:rope_memory` | Clic del candado |
+| 7 | 7 | Consola y móvil; «4 KB» frente a «8 GB» | `apollo_w49:agc_console; wifi_objects:phone` | La barra del móvil se dispara |
+| 8 | 8 | Módulo lunar en la Luna y seis marcas | `moon_items:lander; moon_items:moon_surface` | Un tic por marca |
+| 9 | 9 | Dos anillos: por dentro «1», por fuera «0» | `apollo_w49:core_ring_through; apollo_w49:core_ring_around` | El hilo se dibuja con la voz |
+| 10 puente | 10 | Carrete y vuelta a la portada, idéntica al fotograma 0 | `apollo_w49:copper_spool` → portada | Último fotograma = primero |
 
 ## 4. Inventario
 - **Nuevo, hoja `apollo_w49`:** `agc_console`, `phone_chip`, `rope_memory`, `copper_spool`, `core_ring_through`, `core_ring_around`, `jeans_pocket`. 7 celdas.
-- **De la biblioteca:** `wifi_objects:phone`, `wifi_objects:clock`, `moon_items:lander`, `moon_items:moon_surface`, `young_man:shrug`, `week_w48:wall_calendar`.
-- **En código:** VS, barras, marcador, pulsos, marcas de alunizaje, candado, «1/0».
+- **De la biblioteca:** `wifi_objects:phone`, `moon_items:lander`, `moon_items:moon_surface`, `week_w48:wall_calendar`.
+- **En código:** «?», candado, barras, marcas de alunizaje, hilo, «1/0».
 - **Grandes (BIG):** `agc_console`, `rope_memory`.
 
 ## 5. Hoja para el script
