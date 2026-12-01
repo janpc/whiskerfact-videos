@@ -1,1 +1,1 @@
-export * from './week_7_days';
+export * from './knuckle_cracking';
