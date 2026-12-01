@@ -149,16 +149,17 @@
  },
  {
   "date": "2026-12-04",
-  "topic": "What if you were ant-sized and fell off a skyscraper?",
+  "topic": "A skyscraper fall might not hurt you. Rain could.",
   "category": "science",
   "format": "what_if",
   "characters": [
-   "young_man",
-   "mouse"
+   "young_man"
   ],
   "objects": [
+   "lightning_items:raindrop",
    "battery_items:thermometer",
-   "bone_steel_items:balance",
+   "thanksgiving_items:pumpkin_pie",
+   "bone_steel_items:weight_block",
    "antsize_w49:skyscraper",
    "antsize_w49:dandelion_seed",
    "antsize_w49:ant",
@@ -182,7 +183,7 @@
    "mine_shaft",
    "water_drop"
   ],
-  "notes": "Grounded what_if, light and not scary. Strongest fact: at ant size a fall is harmless (air resistance vs weight; Haldane 1926: a mouse dropped down a mine shaft walks away if the ground is soft) but water becomes a trap (surface tension), you lose heat fast and must eat constantly (a mouse eats ~1/4 of its weight a day, Haldane), and you'd be relatively much stronger (strength ~ cross-section). Square-cube law, 'one reason there are no giant ants'. Send filter: the paradox 'survive the fall, trapped by a raindrop'. Category science: rotation after tech. Format what_if (26/11 last). Sources: Haldane 'On Being the Right Size' + a second source per effect on the day. Length standard (fixed control). Time slot: 14:00 (8:00 NY), variant of B3-time-slots.",
+  "notes": "Rewritten with the owner on 1/12: follow the storyboard. Ant size is first said in sentence 8; nothing before may hint at shrinking (no ants, mice, tiny people or giant objects, cover included). Effects: gentle fall (air resistance), heat loss and constant eating, relative strength, water as a trap (surface tension). Verify each with two sources on the day (Haldane 'On Being the Right Size' plus a second). Length standard (fixed control). Time slot: 14:00 (8:00 NY), variant of B3-time-slots.",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",
