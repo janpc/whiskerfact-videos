@@ -197,7 +197,7 @@
  },
  {
   "date": "2026-12-05",
-  "topic": "Why are flamingos born grey?",
+  "topic": "Flamingos are born with a secret: they're not pink.",
   "category": "nature",
   "format": "explainer",
   "characters": [],
@@ -237,7 +237,7 @@
    "parent_feeding_chick",
    "salt_lake"
   ],
-  "notes": "Strongest fact: flamingo chicks are grey; pink comes from carotenoids in algae and brine shrimp; zoo flamingos faded without them (pigment now added to food); both parents feed the chick red crop milk and turn pale doing it. Send filter: 'their pink is on their menu' + red milk. Impact rule 1: specific question, not 'why are flamingos pink'. Category nature: rotation after science. Format explainer: all formats tie at 4, explainer used longest ago (28/11). Sources: Britannica, Smithsonian National Zoo, Smithsonian Magazine, SeaWorld, Discover Wildlife. Length standard (fixed control). Time slot: 23:30 (17:30 NY), variant of B3-time-slots.",
+  "notes": "Rewritten with the owner on 1/12: follow the storyboard. Food is first mentioned or shown in sentence 9; nothing before may hint at it (cover included). Clues: grey chicks, adults can lose colour, zoo flamingos faded, flocks differ (verify), red crop milk and pale parents. Reveal: algae and brine shrimp with carotenoids. Sources: Britannica, Smithsonian National Zoo, Smithsonian Magazine, SeaWorld, Discover Wildlife. Length standard (fixed control). Time slot: 23:30 (17:30 NY), variant of B3-time-slots.",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",
