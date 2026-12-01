@@ -11,6 +11,7 @@ Each reel uses one format. They share the brand rules (colours, hook from frame 
 | **quiz** | "Which is older, sharks or trees? Pop quiz." (question first, label after; rule 21/11/2026, see FACTORY.md step 4 loop ending 5b) | question with 3 options (A, B, C) on screen → "Comment your answer before I tell you" plus a 2-second ticking clock → reveal with stamp → why → closing |
 
 ## Rules
+- Hooks in every format follow «Surprise first» (FACTORY.md step 4): the example hooks in the table show the shape only; a well-known claim or generic question is not enough.
 - The `myth` format needs a myth that is really widely believed (demand check), plus a source that addresses the myth directly.
 - `versus` must compare like with like, using the same units.
 - `quiz` options must all be plausible, and the wrong options must be verifiably wrong.
