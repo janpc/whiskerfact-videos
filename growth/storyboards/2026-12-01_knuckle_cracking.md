@@ -66,3 +66,10 @@ Zona segura: ilustraciones en y 740-1370, **nada a la derecha de x ≈ 880**, ni
  ]
 }
 ```
+
+## Revisión del guion (ejecución del 1/12/2026)
+- **Tres ganchos:** «Cracking your knuckles gives you arthritis. Myth or fact?» (elegido: es el mito tal cual lo oye todo el mundo y enlaza con el puente) · «One doctor cracked one hand for fifty years. Why?» (revela el experimento antes de tiempo) · «Will knuckle cracking ruin your hands?» (genérico).
+- **Sin spoiler:** la portada y el fotograma 0 no dicen si es mito o hecho (sello MYTH en la escena 2). Sí.
+- **Enlaces:** Myth → one doctor → after fifty years → but one man isn't proof → one study did… though → so what is that pop → pull apart → and that gas… so → even won → all because… that. Sí.
+- **Sin relleno / cuentas:** 50 años (carta de 1998; 60 solo en el discurso de 2009) · 2 × 365 × 50 = 36.500 sesiones como mínimo. Sí.
+- **Cambios frente al guion del plan:** «sixty» → «fifty»; «almost never» → «Rarely»; añadida la hinchazón y el agarre (revisor); la cápsula y el origen del «pop» con matiz; 200 palabras.
