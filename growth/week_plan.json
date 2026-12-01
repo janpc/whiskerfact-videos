@@ -47,7 +47,7 @@
  },
  {
   "date": "2026-12-02",
-  "topic": "What painted an entire planet red? Pop quiz.",
+  "topic": "Mars isn't really red. You've been fooled. So what painted it? Pop quiz.",
   "category": "space",
   "format": "quiz",
   "characters": [
@@ -89,7 +89,7 @@
    "wet_mars",
    "drill_hole"
   ],
-  "notes": "Strongest fact: Mars is literally covered in rust, and a 2025 study (Valantinas et al., Nature Communications; Brown + Bern) found the best match is ferrihydrite, a rust that forms with cool water, not dry hematite. Options A lava / B rust / C sunlight. Bonus: the red is skin deep; drilled powder is grey (Curiosity). Send filter: 'Mars is rusty and the rust needed water'. From growth/topics.md (space, 'Why is Mars red?', 7). Category space: rotation after body. Format quiz: fewest reels, used longest ago (21/11). Quiz rule 5b: question first, label after. Sources: NASA/JPL 25/2/2025, Brown University news, Astronomy.com, NASA Mars facts. Length standard (fixed control). Time slot: 17:30 (11:30 NY), variant of B3-time-slots.",
+  "notes": "Hook rewritten with the owner on 1/12: follow the storyboard; the answer (B) only in the final third. Fact: Mars is covered in rust, and a 2025 study (Valantinas et al., Nature Communications; Brown + Bern) found the best match is ferrihydrite, a rust that forms with cool water, not dry hematite. Options A lava / B rust / C sunlight. Bonus: the red is skin deep; drilled powder is grey (Curiosity). Send filter: 'Mars is rusty and the rust needed water'. From growth/topics.md (space, 'Why is Mars red?', 7). Category space: rotation after body. Format quiz: fewest reels, used longest ago (21/11). Quiz rule 5b: question first, label after. Sources: NASA/JPL 25/2/2025, Brown University news, Astronomy.com, NASA Mars facts. Length standard (fixed control). Time slot: 17:30 (11:30 NY), variant of B3-time-slots.",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",
