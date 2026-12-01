@@ -7,7 +7,7 @@
   "date": "2026-11-23",
   "note": "dicho por la dueña tras ampliar a Creator; renueva el 23/12; antes de las hojas B (918 v1 descartada + 918 v2 + 609 edición fallida)"
  },
- "estimated_balance": 109428,
+ "estimated_balance": 108819,
  "warn_below": 8000,
  "image_budget_month": 4000,
  "costs_estimate": {
@@ -284,6 +284,13 @@
    "what": "music (video-to-music, 1 generation)",
    "credits": 1040,
    "note": "flow Q4RWsQia6pHRGabsab5B, node jYEjiZlOoa7yHR5USf0m, generation IQxFcS10Z1i7sBqd88hr"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "viking_horns",
+   "what": "imagen suelta casco con ojos y pico (gemini-3.1-flash-image + 1 ref), aprobada por la dueña",
+   "credits": 609,
+   "note": "flow Q4RWsQia6pHRGabsab5B, node FT1G9RYWZd3D9T9zGRmy, generation fJYBGqXXXLVUPiw1WLSY"
   }
  ],
  "renewal_day": 30,
