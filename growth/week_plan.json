@@ -289,7 +289,7 @@
    "peat_bog",
    "bronze_horned_helmet"
   ],
-  "notes": "Rewritten with the owner on 1/12: follow the storyboard. Verdict (myth) first in sentence 8; before it, never show or say bronze, the age, or that Vikings had no horns (helmet only as a dark silhouette, cover included). Veksø helmets found 1942, dated about 900 BC from birch tar (Vandkilde et al. 2024); Wagner costumes 1876. Do not generate a new helmet illustration without asking her. Length standard (fixed control). Time slot: 00:30 of the next day (18:30 NY), variant of B3-time-slots.",
+  "notes": "Rewritten with the owner on 1/12: follow the storyboard. Verdict (myth) first in sentence 8; before it, never show or say bronze, the age, or that Vikings had no horns (helmet only as a dark silhouette, cover included). Veksø helmets found 1942, dated about 900 BC from birch tar (Vandkilde et al. 2024); Wagner costumes 1876. The helmet illustration was regenerated on 1/12 with eyes and beak (already in the library); in sentence 4 show it in dark grey so the details read but not the bronze colour. Length standard (fixed control). Time slot: 00:30 of the next day (18:30 NY), variant of B3-time-slots.",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",

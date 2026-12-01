@@ -40,7 +40,7 @@ Zona segura: y 740-1370, nada a la derecha de x ≈ 880, ni abajo a la izquierda
 | HOOK | 1 | Portada con rayos de historia: turbera, silueta oscura del casco y «?». Título: VIKING / HORNS? | `viking_w49:peat_bog; viking_w49:bronze_horned_helmet` (silueta) | «?» a 0,2 s |
 | 2 | 2 | La silueta sube desde la turba; «1942» | `viking_w49:peat_bog; viking_w49:bronze_horned_helmet` (silueta) | Sube con peso |
 | 3 | 3 | Joven antiguo y barco; tarjetas MYTH / FACT sin marcar | `ancient_youth:front; viking_w49:longship` | Entran con la voz |
-| 4 | 4 | Silueta ampliada con dos puntos que brillan como ojos (código) | `viking_w49:bronze_horned_helmet` (silueta) | Zoom lento |
+| 4 | 4 | Primer plano del casco en gris oscuro, sin color pero con ojos y pico bien visibles (código) | `viking_w49:bronze_horned_helmet` (gris) | Zoom lento hacia ojos y pico |
 | 5 | 5 | Silueta con «?» | `viking_w49:bronze_horned_helmet` (silueta) | El «?» late |
 | 6 | 6 | Silueta con una lupa (código) sobre un cuerno | `viking_w49:bronze_horned_helmet` (silueta) | La lupa se desliza |
 | 7 | 7 | Contador de años que retrocede (código) | código | Contador rápido |
@@ -53,7 +53,7 @@ Zona segura: y 740-1370, nada a la derecha de x ≈ 880, ni abajo a la izquierda
 - **De la biblioteca:** `ancient_youth:front`.
 - **En código:** silueta, «?», brillos, lupa, contador, línea del tiempo, sello, tarjetas.
 - **Grandes (BIG):** `opera_stage`, `peat_bog`, `bronze_horned_helmet`.
-- La ilustración del casco de bronce no tiene ojos ni pico: no generar otra sin consultarlo con la dueña.
+- `bronze_horned_helmet` se regeneró el 1/12 (aprobado por ella) con ojos y pico; ya está en la biblioteca, no generar otra.
 
 ## 5. Hoja para el script
 
