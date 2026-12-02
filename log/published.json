@@ -1191,5 +1191,93 @@
    "youtube": "sent https://www.youtube.com/watch?v=QzvpmvX1fBI",
    "by": "red de seguridad del run nocturno 2/12"
   }
+ },
+ {
+  "date": "2026-12-02",
+  "category": "space",
+  "slug": "mars_red",
+  "title": "Mars isn't really red. So what painted it?",
+  "hook": "Mars isn't really red. Not all the way through. So what painted it? Pop quiz.",
+  "scheduled": "2026-12-02T17:30:00+01:00",
+  "buffer_post_ids": {
+   "tiktok": "6b0f6419f77e1a4f4a96181b",
+   "instagram": "6b0f641af77e1a4f4a961876",
+   "youtube": "6b0f641bf77e1a4f4a9618ee"
+  },
+  "video": "videos/2026-12-02_mars_red.mp4",
+  "cover": "videos/2026-12-02_mars_red_cover.png",
+  "duration_s": 63.7,
+  "sources": [
+   "https://www.brown.edu/news/2025-02-25/why-mars-red",
+   "https://www.jpl.nasa.gov/news/nasa-new-study-on-why-mars-is-red-supports-potentially-habitable-past/",
+   "https://www.eurekalert.org/news-releases/1074414",
+   "https://ideas.repec.org/a/nat/natcom/v16y2025i1d10.1038_s41467-025-56970-z.html",
+   "https://www.sciencedaily.com/releases/2025/02/250225122035.htm",
+   "https://www.space.com/19932-mars-color-gray-curiosity-rover.html",
+   "https://csmonitor.com/Science/2013/0221/Mars-is-red-on-the-outside-gray-on-the-inside-rover-discovers",
+   "https://www.jpl.nasa.gov/news/martian-dust-storm-grows-global-curiosity-captures-photos-of-thickening-haze/",
+   "https://science.nasa.gov/solar-system/scientists-track-perfect-storm-on-mars",
+   "https://thereader.mitpress.mit.edu/sky-gazing-on-mars",
+   "https://stardate.org/?p=105580",
+   "https://www.discovermagazine.com/the-sciences/what-color-is-the-red-planet-really"
+  ],
+  "qa": {
+   "fails": 0,
+   "warns": 0
+  },
+  "variants": {
+   "time_slot": "17:30",
+   "hook_style": "statement",
+   "caption_style": "teaser",
+   "format": "quiz",
+   "personality": "light",
+   "cta": "💾 Save this for your next trivia night.",
+   "closing": "loop",
+   "tiktok_mode": "api",
+   "look": {
+    "skies": [
+     "butterscotch_mars",
+     "night_dust",
+     "storm_orange",
+     "deep_space"
+    ],
+    "terrains": [
+     "mars_dunes"
+    ],
+    "interiors": [
+     "lab_lavender"
+    ],
+    "custom": [
+     "rock_strata",
+     "water_bubbles",
+     "quiz_cards"
+    ],
+    "wow": [
+     "stamp",
+     "drop_splash",
+     "dust_ring"
+    ],
+    "card": true
+   },
+   "share_ask": "none",
+   "length": "standard",
+   "script_rules": "impact-v1",
+   "experiment": {
+    "batch": "B3-time-slots",
+    "test": "time_slots",
+    "option": "17:30",
+    "role": "variant"
+   },
+   "loop_join": "So next time someone calls it the Red Planet, tell them Mars isn't really red. Not all the way through.",
+   "slop_check": "notas finales: gancho 7, legibilidad 7, movimiento 7, variedad 8, marca 8, sincronía 7. 'No' en la hoja: 0. Cambios: tarjetas A/B/C más grandes (ocupaban solo la mitad superior de la tarjeta), reloj reducido (sprite de 162 px ampliado 2,6x), quitada la línea del taladro que no tocaba el brazo del rover; recolocados rótulos que tapaban la roca, el matraz y la cruz",
+   "music_style": "playful space-mystery ~100 BPM, analog synth arps, plucked synth bass, brushed percussion, glockenspiel",
+   "quality_changes": [
+    "first_second_rule",
+    "share_rule",
+    "niche_hashtags"
+   ],
+   "engine": "remotion"
+  },
+  "note": "Ejecución nocturna automática. Plan semanal (quiz, space) con storyboard; guion «aprobado» por la dueña el 1/12. Guion 172 palabras (standard). Cambios forzados por la verificación: 'butterscotch' -> 'orange' (solo una fuente usaba la palabra; el cielo es naranja por el polvo, no por las tormentas: frase separada); 'needed ... to form: cool water' -> 'points to something surprising: cool water'. Revisor independiente: ronda 1 con 3 puntos (gancho 'You've been fooled' exagerado -> 'Not all the way through'; 'the red sits on top' generalizaba un solo agujero gris -> 'So much of that red is just a coating'; ferrihidrita como hecho -> 'Most likely'), ronda 2 sin puntos. Primera frase 'Mars isn't really red.' conservada; respuesta en la frase 9 (palabra 144/172). Pausa de 1,5 s insertada tras 'tell you.' para el reloj del quiz. Voz descargada sin problemas de elevenlabsusercontent.com. QA: check.mjs 0 fallos / 6 avisos (pegados intencionados), final_check 0/0, bucle 0,50. Tarea de comprobación (CHECK.md): ver campo check o red de seguridad."
  }
 ]
