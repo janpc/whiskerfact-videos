@@ -124,7 +124,7 @@ export const Content: React.FC<{id: string; t: number; T: number}> = ({id, t, T}
       <Item lib={MW} name="mars_big" x={650} y={1070} h={400} rot={T * 2} />
     </>;
     case 'options': return <>
-      <Title k={k(0.05)} text="Pop quiz!" color={INK} y={340} />
+      <Big text="Pop quiz!" y={320} size={120} t={t} at={0.05} col={TEXT} />
       {OPTS.map(([L, lib, name, lab], i) => <OptCard key={L} x={220 + i * 265} y={810} letter={L} lib={lib} name={name} label={lab} s={1.04} a={k([0.25, 2.2, 3.65][i])} />)}
       <RedRays x={750} y={821} R={96} a={k(3.65)} />
     </>;
@@ -139,7 +139,7 @@ export const Content: React.FC<{id: string; t: number; T: number}> = ({id, t, T}
     }
     case 'drill': {
       return <>
-        <Big text="2013" y={260} size={170} t={t} at={0.15} col={INK} />
+        <Big text="2013" y={260} size={170} t={t} at={0.15} col={TEXT} />
         <Stand lib={MW} name="mars_rover" x={290} h={380} a={k(0.4)} />
         <Item lib={MW} name="drill_hole" x={650} y={740} h={440} a={k(4.5)} />
         <Label text="grey inside" y={985} col={TEXT} a={k(4.8)} x={660} />
@@ -187,10 +187,10 @@ export const Content: React.FC<{id: string; t: number; T: number}> = ({id, t, T}
     case 'lab': {
       const sw = Math.sin(T * 3) * 4 * k(4.1);
       return <>
-        <Big text="2025" y={260} size={170} t={t} at={0.25} col={INK} />
+        <Big text="2025" y={260} size={170} t={t} at={0.25} col={TEXT} />
         <Stand lib={SCI} name="think" x={230} h={400} a={k(0.5)} />
-        <Label text="Brown" y={490} col={INK} a={k(1.6)} x={700} />
-        <Label text="+ Bern" y={565} col={INK} a={k(3.7)} x={700} />
+        <Label text="Brown" y={490} col={TEXT} a={k(1.6)} x={700} />
+        <Label text="+ Bern" y={565} col={TEXT} a={k(3.7)} x={700} />
         <Svg><rect x={420} y={1100} width={440} height={30} rx={8} fill="rgb(120,96,80)" stroke={INK} strokeWidth={6} /><rect x={450} y={1130} width={24} height={210} fill="rgb(90,70,60)" /><rect x={806} y={1130} width={24} height={210} fill="rgb(90,70,60)" /></Svg>
         <Item lib={MW} name="lab_flask" x={640} y={1100 - 170} h={340} a={k(4.0)} rot={sw} />
         <Label text="fake Mars dust" y={670} col={TEXT} a={k(5.0)} x={640} />
@@ -220,10 +220,10 @@ export const Content: React.FC<{id: string; t: number; T: number}> = ({id, t, T}
         <RedRays x={720} y={506} R={57} a={1 - 0.65 * pick} />
         <Stamp text="RUST!" x={485} y={665} t={t} at={1.8} size={90} />
         <Item lib={MW} name="rusty_nail" x={300} y={1010} h={290} a={k(2.0)} />
-        <Label text="ferrihydrite" y={1185} col={INK} a={k(3.8)} x={300} />
+        <Label text="ferrihydrite" y={1185} col={TEXT} a={k(3.8)} x={300} />
         <Item lib={MW} name="hematite_rock" x={660} y={1040} h={180} a={k(5.2)} />
         <Cross x={830} y={930} a={pop(5.6)} r={50} />
-        <Label text="dry hematite" y={1185} col={INK} a={k(5.3)} x={700} />
+        <Label text="dry hematite" y={1185} col={TEXT} a={k(5.3)} x={700} />
       </>;
     }
     default: {
