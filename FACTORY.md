@@ -151,11 +151,11 @@ Follow **`remotion/README.md`** for every technical step: export the materials, 
 - **Ground:** characters and street objects stand with `Stand` (contact shadow), never floating. No walk cycles, no still pose sliding. A bust goes in `Medallion`.
 - **Calm animation:** few clear moves, held poses, soft easing; never jitter or constant bouncing.
 - **The cat** appears only in the hook, the last scene before the loop and the loop (at most 1 scene in 3, never on card scenes). Pose changes are a hard cut with a small hop, never a cross-fade.
-- **Layout:** nothing past x=900 below y=900 (app buttons), nothing in the top 220 px or below y=1540; labels of 3 words or fewer, on screen at least 1.5 s, dark on cream cards and readable on a phone; no text covered by a drawing. On-screen text follows the same precision rules as the script. Do not repeat in a label what the subtitles already say.
+- **Layout:** nothing past x=900 below y=900 (app buttons), nothing in the top 220 px or below y=1540; labels of 3 words or fewer, on screen at least 1.5 s, readable on a phone; **never dark-filled text** (owner, 2/12/2026: dark fill with a dark outline, or dark text with no background, does not read): titles and big numbers are light (white or yellow) with a dark outline, labels use a light colour so they get the dark pill, on cream cards too; no text covered by a drawing. On-screen text follows the same precision rules as the script. Do not repeat in a label what the subtitles already say.
 - **Loop ending, no outro:** the last 6 frames equal the first one (`Reel.tsx` does it), and the last scene flows visually into the cover (same rays and main illustration).
 
 ## 6b. Music composed for this reel (ElevenLabs)
-- Export the materials (without a music file the exporter writes a synthetic backup bed) and render a silent cut: `npx remotion render src/index.ts Reel out/silent.mp4 --muted --concurrency=2` (+ browser options).
+- Export the materials (without a music file the exporter writes a synthetic backup bed) and render a silent cut: `npx remotion render src/index.ts Reel out/silent.mp4 --muted --concurrency=1` (+ browser options). **Always `--concurrency=1`** (2/12/2026: concurrency 2 produced corrupted single frames that flash on screen).
 - Commit it as `videos/music_src/<slug>_silent.mp4`, push, and attach it to flow `Q4RWsQia6pHRGabsab5B` with `creative_attach_reference_file` (raw GitHub URL with the commit hash).
 - Run `creative_generate_in_flow` with `node_type: "video-to-music"`, `model_id: "eleven_video_to_music_v1"`, `generations_count: 1`, `connect_from` the attached node, and a 2-3 sentence **sound** prompt: genre and mood for the category and topic (see `MUSIC.md` if present), instruments, tempo, how the energy moves, "instrumental, sparse mid-range so a narrator sits on top". Never repeat the call (about 960-1,300 credits).
 - Download to `factory/voice/<slug>_music.mp3`, run the exporter again and render the final video. If music fails, publish with the backup bed and say so in the notification.
@@ -164,7 +164,7 @@ Follow **`remotion/README.md`** for every technical step: export the materials, 
 ## 6c. Quality checks (mandatory)
 - Before rendering: `npx tsc --noEmit -p .` and `node check.mjs --step 0.5 --overlay out/check` (buttons, edges, overlaps, grounding, loop, short-lived text). **Any FAIL blocks publishing.** Look at every WARN.
 - Contact sheet (`node sheet.mjs`) and a few full-size frames: **look at them yourself** for what the script cannot see: low text contrast (it is not measured automatically), odd mouths, a drawing that shows the wrong thing, soft or ugly sprites, dull or repeated scenes. Then apply 6e.
-- After the render: `node final_check.mjs <mp4> --length <standard|short>` (size, duration, loudness, peaks, black frames, loop). **Any FAIL blocks publishing.**
+- After the render: `node final_check.mjs <mp4> --length <standard|short>` (size, duration, loudness, peaks, black frames, loop) and `python3 glitch_check.py <mp4>` (corrupted single frames that flash, added 2/12/2026 at the owner's request). **Any FAIL blocks publishing**; for a glitch FAIL, render again with `--concurrency=1`.
 - Log `"qa": {"fails": 0, "warns": N}` and add "QA ✅" (or the warnings, in short) to the notification.
 
 ## 6e. Anti-slop (17/11/2026): que no parezca IA en serie
