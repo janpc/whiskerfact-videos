@@ -7,7 +7,7 @@
   "date": "2026-11-23",
   "note": "dicho por la dueña tras ampliar a Creator; renueva el 23/12; antes de las hojas B (918 v1 descartada + 918 v2 + 609 edición fallida)"
  },
- "estimated_balance": 105356,
+ "estimated_balance": 104377,
  "warn_below": 8000,
  "image_budget_month": 4000,
  "costs_estimate": {
@@ -318,6 +318,13 @@
    "what": "voice (eleven_v4, Brad, 1 take)",
    "credits": 977,
    "note": "flow Q4RWsQia6pHRGabsab5B, node MQaS8IgXmZ8soARUSRy1, session 6PB0Alt7j06r1iZHNdJC"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "apollo_vs_phone",
+   "what": "music (video-to-music, 1 generation)",
+   "credits": 979,
+   "note": "flow Q4RWsQia6pHRGabsab5B, node dEpDuby3z35DNrhWNMlR, session liOwZTeR976rruBTEOun"
   }
  ],
  "renewal_day": 30,
