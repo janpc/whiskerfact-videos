@@ -230,6 +230,17 @@ Desde el 24/11/2026 se publica con **Buffer** (plan gratis), no con Metricool. S
   - prompt: "Clone janpc/whiskerfact-videos (attach it with push access if needed), read CHECK.md and follow it for the reel '<title>' (slug <slug>), Buffer post ids TikTok <id>, Instagram <id>, YouTube <id> (mode <tiktok_mode>), scheduled at <ISO time Europe/Madrid>. Never publish or edit posts."
 - **Safety net:** at the start of every nightly run, look in the log for any published entry from the last 3 days without a `check` field and with its time already passed. Run CHECK.md for it inline and include the result in tonight's notification.
 
+## 8c. Pinned-comment alert (owner, 2/12/2026; automatic, never by hand)
+Buffer's free plan cannot post a first comment, so the owner pastes and pins it herself. The run must create her alert in the same moment it creates the posts.
+- Write the comment: one question with two possible answers tied to the reel (for example "Did you already know X? Yes or no 👇"). It is **not** a share ask (the one-share rule stays). It never goes in the narration, so the loop ending is kept. Save it in the log entry as `pinned_comment`.
+- Right after the three posts are created (same time as step 8b), create a one-shot scheduled task with `create_trigger`:
+  - `run_once_at`: the publish time + 5 minutes
+  - `name`: "Comentario fijado <slug>"
+  - `notifications`: `{"push": true}`
+  - `initiation`: `"human_schedule"`
+  - prompt: "Send one push notification in Spanish: the reel '<title>' is already published. Give the exact comment to paste and pin on Instagram, TikTok and YouTube: '<pinned_comment>'. Do nothing else."
+- The comment is posted by the owner, so never promise it as done. If the trigger cannot be created, say so in tonight's notification and include the comment text there.
+
 ## 9. Log and clean-up
 - Complete the entry written in step 8 in `log/published.json` (append it now if it is somehow missing):
   - the date, category, slug, title, hook, sources (URLs), the three Buffer post ids (`buffer_post_ids`) and the scheduled time
