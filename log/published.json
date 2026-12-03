@@ -1372,6 +1372,13 @@
    ],
    "engine": "remotion"
   },
-  "note": "Ejecución nocturna automática. Plan semanal (explainer, tech) con guion visual aprobado. Guion 171 palabras (standard). Cambios forzados por la verificación: 'spools of copper wire' -> 'spools of wire' (sin fuente fiable para 'copper'); frase 7: el revisor independiente señaló que el código tejido no estaba en los 4 KB de memoria de trabajo sino en ~72 KB de memoria fija -> 'Its whole program fit in about seventy-two kilobytes, with just four kilobytes of working memory, around two million times less than a typical phone.' Primera frase, revelación (frase 9) y puente intactos. Pasos 8b/8c: no se pudieron crear las tareas programadas desde la ejecución nocturna (requieren aprobación de la dueña); la comprobación la hará la red de seguridad de la próxima noche y el comentario fijado va en la notificación."
+  "note": "Ejecución nocturna automática. Plan semanal (explainer, tech) con guion visual aprobado. Guion 171 palabras (standard). Cambios forzados por la verificación: 'spools of copper wire' -> 'spools of wire' (sin fuente fiable para 'copper'); frase 7: el revisor independiente señaló que el código tejido no estaba en los 4 KB de memoria de trabajo sino en ~72 KB de memoria fija -> 'Its whole program fit in about seventy-two kilobytes, with just four kilobytes of working memory, around two million times less than a typical phone.' Primera frase, revelación (frase 9) y puente intactos. Pasos 8b/8c: no se pudieron crear las tareas programadas desde la ejecución nocturna (requieren aprobación de la dueña); la comprobación la hará la red de seguridad de la próxima noche y el comentario fijado va en la notificación.",
+  "check": {
+   "at": "2026-12-04T01:05:00+01:00",
+   "tiktok": "sent https://tiktok.com/@mrwhiskerfact/video/7715224354308574503",
+   "instagram": "sent https://www.instagram.com/reel/DggURGkBwXb/",
+   "youtube": "sent https://www.youtube.com/shorts/k4yJfGMQjg0",
+   "note": "safety net in the 4/12 nightly run"
+  }
  }
 ]
