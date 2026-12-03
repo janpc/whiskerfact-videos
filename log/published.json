@@ -1372,6 +1372,6 @@
    ],
    "engine": "remotion"
   },
-  "note": "Ejecución nocturna automática. Plan semanal (explainer, tech) con guion visual aprobado. Guion 171 palabras (standard). Cambios forzados por la verificación: 'spools of copper wire' -> 'spools of wire' (sin fuente fiable para 'copper'); frase 7: el revisor independiente señaló que el código tejido no estaba en los 4 KB de memoria de trabajo sino en ~72 KB de memoria fija -> 'Its whole program fit in about seventy-two kilobytes, with just four kilobytes of working memory, around two million times less than a typical phone.' Primera frase, revelación (frase 9) y puente intactos."
+  "note": "Ejecución nocturna automática. Plan semanal (explainer, tech) con guion visual aprobado. Guion 171 palabras (standard). Cambios forzados por la verificación: 'spools of copper wire' -> 'spools of wire' (sin fuente fiable para 'copper'); frase 7: el revisor independiente señaló que el código tejido no estaba en los 4 KB de memoria de trabajo sino en ~72 KB de memoria fija -> 'Its whole program fit in about seventy-two kilobytes, with just four kilobytes of working memory, around two million times less than a typical phone.' Primera frase, revelación (frase 9) y puente intactos. Pasos 8b/8c: no se pudieron crear las tareas programadas desde la ejecución nocturna (requieren aprobación de la dueña); la comprobación la hará la red de seguridad de la próxima noche y el comentario fijado va en la notificación."
  }
 ]
