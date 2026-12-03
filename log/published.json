@@ -1286,5 +1286,92 @@
    "youtube": "sent https://www.youtube.com/watch?v=fT-t30UY3GM",
    "note": "safety net in the 3/12 nightly run"
   }
+ },
+ {
+  "date": "2026-12-03",
+  "category": "tech",
+  "slug": "apollo_vs_phone",
+  "title": "The code that reached the Moon was woven by hand",
+  "hook": "The code that reached the Moon was woven by hand.",
+  "scheduled": "2026-12-04T00:30:00+01:00",
+  "buffer_post_ids": {
+   "tiktok": "6b10b17e5a3ee983ae2a679a",
+   "instagram": "6b10b17f31d76fbe66aede9a",
+   "youtube": "6b10b17f6842936700b3c921"
+  },
+  "video": "videos/2026-12-03_apollo_vs_phone.mp4",
+  "cover": "videos/2026-12-03_apollo_vs_phone_cover.png",
+  "duration_s": 65.4,
+  "sources": [
+   "https://www.righto.com/2019/07/software-woven-into-wire-core-rope-and.html",
+   "https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-5.html",
+   "https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch2-6.html",
+   "https://airandspace.si.edu/stories/editorial/rope-mother-margaret-hamilton",
+   "https://spectrum.ieee.org/software-as-hardware-apollos-rope-memory",
+   "https://www.sciencenews.org/article/core-memory-weavers-navajo-apollo-raytheon-computer-nasa",
+   "https://counterpointresearch.com/jp/insights/Global-Smartphone-Average-DRAM-Hits-Record-8.4GB-in-2025",
+   "https://www.mactech.com/2026/02/26/apples-average-smartphone-dram-reached-almost-10gb-in-december-2025-marking-an-annual-increase-of-2-2gb/",
+   "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo.html",
+   "https://www.planetary.org/space-missions/apollo"
+  ],
+  "qa": {
+   "fails": 0,
+   "warns": 0
+  },
+  "pinned_comment": "Did you know the Apollo code was woven by hand? Yes or no 👇",
+  "variants": {
+   "time_slot": "00:30",
+   "hook_style": "statement",
+   "caption_style": "teaser",
+   "format": "explainer",
+   "personality": "light",
+   "cta": "🐱 Follow for more curious facts.",
+   "closing": "loop",
+   "tiktok_mode": "api",
+   "look": {
+    "skies": [
+     "mission_grid",
+     "deep_space",
+     "peach_glow",
+     "violet_pixels"
+    ],
+    "interiors": [
+     "factory_windows"
+    ],
+    "custom": [
+     "weave_waves",
+     "steel_rivets",
+     "copper_glow",
+     "moon_window"
+    ],
+    "wow": [
+     "glint",
+     "lock_click",
+     "bar_shoot",
+     "lander_touchdown",
+     "wire_draw"
+    ],
+    "card": true
+   },
+   "share_ask": "none",
+   "length": "standard",
+   "script_rules": "impact-v1",
+   "experiment": {
+    "batch": "B3-time-slots",
+    "test": "time_slots",
+    "option": "00:30",
+    "role": "variant"
+   },
+   "loop_join": "So those weavers couldn't afford a single slip, because the code that reached the Moon was woven by hand.",
+   "slop_check": "notas finales: gancho 7, legibilidad 7, movimiento 7, variedad 8, marca 8, sincronía 7. 'No' en la hoja: 0. Cambios: quitado el contador de meses encima del calendario (tapaba el dibujo y sugería un número no verificado), «×2 MILLION» cambiado a «2 MILLION / times more» (la fuente no tiene «×»), candado separado de la memoria tejida, módulo lunar aterrizando sobre una ventana de superficie lunar como fondo, hilo de «the path» más grueso",
+   "music_style": "retro 1960s space-age tech mystery ~100 BPM, analog synth pulses, muted guitar, brushed drums, Rhodes",
+   "quality_changes": [
+    "first_second_rule",
+    "share_rule",
+    "niche_hashtags"
+   ],
+   "engine": "remotion"
+  },
+  "note": "Ejecución nocturna automática. Plan semanal (explainer, tech) con guion visual aprobado. Guion 171 palabras (standard). Cambios forzados por la verificación: 'spools of copper wire' -> 'spools of wire' (sin fuente fiable para 'copper'); frase 7: el revisor independiente señaló que el código tejido no estaba en los 4 KB de memoria de trabajo sino en ~72 KB de memoria fija -> 'Its whole program fit in about seventy-two kilobytes, with just four kilobytes of working memory, around two million times less than a typical phone.' Primera frase, revelación (frase 9) y puente intactos."
  }
 ]
