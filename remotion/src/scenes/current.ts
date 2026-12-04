@@ -1,1 +1,1 @@
-export * from './apollo_vs_phone';
+export * from './ant_size';
