@@ -7,7 +7,7 @@
   "date": "2026-11-23",
   "note": "dicho por la dueña tras ampliar a Creator; renueva el 23/12; antes de las hojas B (918 v1 descartada + 918 v2 + 609 edición fallida)"
  },
- "estimated_balance": 102507,
+ "estimated_balance": 101598,
  "warn_below": 8000,
  "image_budget_month": 4000,
  "costs_estimate": {
@@ -338,6 +338,13 @@
    "what": "music (video-to-music, 1 generation)",
    "credits": 934,
    "note": "flow Q4RWsQia6pHRGabsab5B, node jvaFn2MUdE2zx3aAuL7i, session 9uPgd3QRsQM6X68cyoEb, generation rXzy4qANaT2eSysknwno"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "flamingo_pink",
+   "what": "voice (eleven_v4, Brad, 1 take)",
+   "credits": 909,
+   "note": "flow Q4RWsQia6pHRGabsab5B, node DK7sYh4IffsSfMvb6xUg, session og1GVimkZiayv5509TpR"
   }
  ],
  "renewal_day": 30,
