@@ -1477,5 +1477,101 @@
    "youtube": "sent https://www.youtube.com/shorts/kZXIhNBemzw",
    "note": "safety net in the 5/12 nightly run"
   }
+ },
+ {
+  "date": "2026-12-05",
+  "category": "nature",
+  "slug": "flamingo_pink",
+  "title": "Flamingos are born with a secret: their feathers aren't pink.",
+  "hook": "Flamingos are born with a secret: their feathers aren't pink.",
+  "scheduled": "2026-12-05T23:30:00+01:00",
+  "buffer_post_ids": {
+   "tiktok": "6b1358c5791eaf0af236c719",
+   "instagram": "6b1358c6a9e9f3efc0e6ee18",
+   "youtube": "6b1358c7a9e9f3efc0e6ee62"
+  },
+  "video": "videos/2026-12-05_flamingo_pink.mp4",
+  "cover": "videos/2026-12-05_flamingo_pink_cover.png",
+  "duration_s": 61.9,
+  "sources": [
+   "https://www.britannica.com/story/why-are-flamingos-pink",
+   "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+   "https://www.smithsonianmag.com/blogs/national-zoo-conservation-biology-institute/2026/07/17/practical-tips-for-anyone-currently-raising-nine-flamingo-chicks-at-the-same-time/",
+   "https://seaworld.org/animals/all-about/flamingos/characteristics/",
+   "https://animals.sandiegozoo.org/node/68",
+   "https://www.discoverwildlife.com/animal-facts/birds/why-are-flamingos-pink",
+   "https://www.smithsonianmag.com/science-nature/for-some-species-you-really-are-what-you-eat-40747423/",
+   "https://www.webexhibits.org/causesofcolor/7D.html",
+   "https://www.zoocentral.dk/uploads/4/9/7/5/49755431/flamingo_-_aza___eaza.pdf",
+   "https://www.sciencefocus.com/nature/why-are-flamingos-pink/",
+   "https://www.chm.bris.ac.uk/motm/carotene/beta-carotene.htm",
+   "https://www.britannica.com/science/carotene"
+  ],
+  "qa": {
+   "fails": 0,
+   "warns": 0
+  },
+  "pinned_comment": "Did you know flamingos are born grey? Yes or no 👇",
+  "variants": {
+   "time_slot": "23:30",
+   "hook_style": "statement",
+   "caption_style": "teaser",
+   "format": "explainer",
+   "personality": "light",
+   "cta": "🐱 Follow for more curious facts.",
+   "closing": "loop",
+   "tiktok_mode": "api",
+   "look": {
+    "skies": [
+     "day",
+     "sunset",
+     "dawn"
+    ],
+    "terrains": [
+     "hills",
+     "dunes"
+    ],
+    "interiors": [
+     "zoo_fence"
+    ],
+    "custom": [
+     "salt_flat_pink",
+     "violet_glow",
+     "mud_colony",
+     "lake_ripples",
+     "teal_card",
+     "orange_glow",
+     "teal_glow"
+    ],
+    "wow": [
+     "chick_hatch_cut",
+     "pale_swap_hop",
+     "color_bar_drain",
+     "pink_wipe",
+     "feather_fall"
+    ],
+    "card": true
+   },
+   "share_ask": "none",
+   "length": "standard",
+   "script_rules": "impact-v1",
+   "experiment": {
+    "batch": "B3-time-slots",
+    "test": "time_slots",
+    "option": "23:30",
+    "role": "variant"
+   },
+   "loop_join": "So every grey chick has to eat its way to pink, because flamingos are born with a secret: their feathers aren't pink.",
+   "slop_check": "notas finales: gancho 7, legibilidad 8, movimiento 7, variedad 8, marca 8, sincronía 7. 'No' en la hoja: 0. Cambios: escena de la leche con dibujo desde el fotograma 0.25 s (antes 1,5 s solo texto); pluma del bucle sin tocar al polluelo ni la zona de botones; rótulos 'crop milk' y 'drains away' fuera de los flamencos",
+   "music_style": "synthetic backup bed (ElevenLabs music call failed)",
+   "quality_changes": [
+    "first_second_rule",
+    "share_rule",
+    "niche_hashtags"
+   ],
+   "engine": "remotion"
+  },
+  "check": null,
+  "note": "Ejecución nocturna automática. Plan semanal (explainer, nature) con storyboard; guion «aprobado» por la dueña el 1/12. Cambios forzados por la verificación: frase 1 'they're not pink' -> 'their feathers aren't pink' (revisor: pico y patas rosas la primera semana, San Diego Zoo); frase 2 'for its first couple of years' -> 'stays greyish for a year or more' (fuentes: 1-2, 2-3 y 3 años); frase 4 'fade to almost white' -> 'turn pale' (ninguna fuente dice casi blanco para zoos); frase 5 'barely blush' -> 'look paler'; frase 9 'Its body stores it' -> 'Its body turns them into pink pigment' (revisor: los carotenoides se transforman). Revisor independiente: ronda 1 con 2 puntos, ronda 2 sin puntos. Revelación en la frase 9 (palabra 112/164). Voz: toma bruta 62,5 s; con tighten.py estándar quedaba por debajo de 61 s, así que solo se limitaron las pausas a 0,45 s (tempo 1,0) y se añadió 1 s de pausa antes de 'The answer was on the menu' (golpe de la revelación): voz 61,4 s, vídeo 61,9 s. Ilustración parent_feeding_chick no usada: la hoja la generó mal (la pluma tapa al polluelo, sin gota roja); la escena usa flamingo_adult + flamingo_chick + gota roja en código. Música: la llamada video-to-music devolvió un error del conector y no arrancó ninguna generación (0 créditos); no se repitió; se publica con la base sintética de reserva. Red de seguridad: ant_size comprobado (enviado en las 3 redes)."
  }
 ]
