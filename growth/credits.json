@@ -345,6 +345,13 @@
    "what": "voice (eleven_v4, Brad, 1 take)",
    "credits": 909,
    "note": "flow Q4RWsQia6pHRGabsab5B, node DK7sYh4IffsSfMvb6xUg, session og1GVimkZiayv5509TpR"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "flamingo_pink",
+   "what": "music (video-to-music) — call returned connector error 'agents_list_triage_tickets maps to deprecated OpenAPI operation'; not repeated; unknown whether a generation started",
+   "credits": 0,
+   "note": "flow Q4RWsQia6pHRGabsab5B, reference node 8OHzaFKPYSeTlgiovRcW (silent cut). If the flow shows a video-to-music node from 5/12, subtract ~960 credits. Reel published with the synthetic backup bed."
   }
  ],
  "renewal_day": 30,

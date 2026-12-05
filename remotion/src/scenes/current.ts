@@ -1,1 +1,1 @@
-export * from './ant_size';
+export * from './flamingo_pink';
