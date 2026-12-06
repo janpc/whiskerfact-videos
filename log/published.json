@@ -1579,5 +1579,96 @@
    "note": "safety net in the 6/12 nightly run"
   },
   "note": "Ejecución nocturna automática. Plan semanal (explainer, nature) con storyboard; guion «aprobado» por la dueña el 1/12. Cambios forzados por la verificación: frase 1 'they're not pink' -> 'their feathers aren't pink' (revisor: pico y patas rosas la primera semana, San Diego Zoo); frase 2 'for its first couple of years' -> 'stays greyish for a year or more' (fuentes: 1-2, 2-3 y 3 años); frase 4 'fade to almost white' -> 'turn pale' (ninguna fuente dice casi blanco para zoos); frase 5 'barely blush' -> 'look paler'; frase 9 'Its body stores it' -> 'Its body turns them into pink pigment' (revisor: los carotenoides se transforman). Revisor independiente: ronda 1 con 2 puntos, ronda 2 sin puntos. Revelación en la frase 9 (palabra 112/164). Voz: toma bruta 62,5 s; con tighten.py estándar quedaba por debajo de 61 s, así que solo se limitaron las pausas a 0,45 s (tempo 1,0) y se añadió 1 s de pausa antes de 'The answer was on the menu' (golpe de la revelación): voz 61,4 s, vídeo 61,9 s. Ilustración parent_feeding_chick no usada: la hoja la generó mal (la pluma tapa al polluelo, sin gota roja); la escena usa flamingo_adult + flamingo_chick + gota roja en código. Música: la llamada video-to-music devolvió un error del conector y no arrancó ninguna generación (0 créditos); no se repitió; se publica con la base sintética de reserva. Red de seguridad: ant_size comprobado (enviado en las 3 redes). Pasos 8b/8c: no se pudieron crear las tareas programadas desde la ejecución nocturna (requieren aprobación de la dueña); la comprobación la hará la red de seguridad de la próxima noche y el comentario fijado va en la notificación."
+ },
+ {
+  "date": "2026-12-06",
+  "category": "history",
+  "slug": "viking_horns",
+  "title": "A Danish bog was hiding two horned helmets. Viking ones?",
+  "hook": "A Danish bog was hiding two horned helmets. Viking ones?",
+  "sources": [
+   "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-viksoe-helmets/",
+   "https://www.smithsonianmag.com/smart-news/iconic-viking-horned-helmets-actually-3000-years-old-180979339/",
+   "https://www.livescience.com/horned-viking-helmets-from-different-civilization",
+   "https://en.wikipedia.org/wiki/Veks%C3%B8_Helmets",
+   "https://www.history.com/news/did-vikings-really-wear-horned-helmets",
+   "https://lex.dk/MYTE_Havde_vikingernes_hjelme_horn%3F",
+   "https://en.wikipedia.org/wiki/Carl_Emil_Doepler",
+   "https://www.dhm.de/archiv/ausstellungen/walhall/nib1.htm",
+   "https://zmescience.com/science/did-vikings-ever-wear-horned-helmets-not-really-but-heres-why-people-think-they-did",
+   "https://www.snopes.com/articles/459569/vikings-horns-helmets",
+   "https://www.britannica.com/print/article/2094615"
+  ],
+  "buffer_post_ids": {
+   "tiktok": "6b14a943b4760ec00e2c0ecf",
+   "instagram": "6b14a9441c202fc1dc392fa1",
+   "youtube": "6b14a9451c202fc1dc39310f"
+  },
+  "scheduled": "2026-12-07T00:30:00+01:00",
+  "duration_s": 69.5,
+  "pinned_comment": "Did you think Vikings wore horned helmets? Yes or no 👇",
+  "qa": {
+   "fails": 0,
+   "warns": 8
+  },
+  "variants": {
+   "time_slot": "00:30",
+   "hook_style": "statement",
+   "caption_style": "teaser",
+   "format": "myth",
+   "personality": "light",
+   "cta": "💾 Save this for your next trivia night.",
+   "closing": "loop",
+   "tiktok_mode": "api",
+   "look": {
+    "custom": [
+     "grey_peat_bog",
+     "earth_strata",
+     "sea_shore",
+     "museum_spot",
+     "rock_wall_carvings",
+     "teal_card",
+     "night_counter",
+     "bronze_glow",
+     "starry_violet",
+     "opera_theatre"
+    ],
+    "skies": [
+     "dusk"
+    ],
+    "terrains": [
+     "pines"
+    ],
+    "wow": [
+     "helmet_silhouette",
+     "grey_closeup_zoom",
+     "magnifier_tar",
+     "year_spinner",
+     "bronze_reveal",
+     "myth_stamp",
+     "curtain_open"
+    ],
+    "card": true
+   },
+   "share_ask": "none",
+   "length": "standard",
+   "script_rules": "impact-v1",
+   "experiment": {
+    "batch": "B3-time-slots",
+    "test": "time_slots",
+    "option": "00:30",
+    "role": "variant"
+   },
+   "loop_join": "And all that time, deep underground, a Danish bog was hiding two horned helmets.",
+   "slop_check": "notas finales: gancho 7, legibilidad 8, movimiento 7, variedad 8, marca 8, sincronía 7. 'No' en la hoja: 0. Cambios: orilla de arena bajo el joven (flotaba en el mar), escenario de ópera con rótulo arriba y cascos en fila debajo, destello a pantalla completa de la revelación cambiado por un brillo local (glitch_check lo marcaba)",
+   "music_style": "ElevenLabs video-to-music: Nordic folk documentary (frame drum, lyre, cello drone)",
+   "quality_changes": [
+    "first_second_rule",
+    "share_rule",
+    "niche_hashtags"
+   ],
+   "engine": "remotion"
+  },
+  "note": "Ejecución nocturna automática. Plan semanal (myth, history) con storyboard; guion «aprobado» por la dueña el 1/12. Guion 184 palabras (standard). Cambios forzados por la verificación: frase 2 'people cutting peat there struck metal' -> 'a man cutting peat there felt his spade hit something hard: broken pieces that turned out to be two helmets' (ninguna fuente dice metal; revisor: salieron fragmentos, no cascos enteros); frase 3 'Vikings wore horns?' -> 'Vikings wore horned helmets?'; frase 4 'big staring eyes and a hooked beak' -> 'the eyes and beak of a bird of prey'; frase 5 'made for' -> 'used in ceremonies'; frase 6 'a trace of birch tar inside one horn' -> 'a plug of birch tar on one horn' (fuentes: 'on one of the horns') y 'their decorations' -> 'their style and decorations'; frase 7 'its age can be measured' -> 'carbon dating can measure its age'; frase 8 'before the first Vikings' -> 'before the Viking Age began' (900 a. C. -> 793 d. C. = 1.692 años); frase 9 (revisor) 'An opera helped... Wagner's costume designer... Norse heroes' -> 'Opera helped... the costume designer for Wagner's Ring cycle... Norse gods and heroes'. Revisor independiente: ronda 1 con 2 puntos, ronda 2 sin puntos. Primera frase, revelación (frase 8, palabra 132/184) y puente intactos. Voz: toma bruta 77,8 s -> 68,8 s con tighten.py; alineación de '1942' y '1876' corregida a mano con la energía de la señal. Música de ElevenLabs (69,5 s). Red de seguridad: flamingo_pink comprobado (enviado en las 3 redes). Pasos 8b/8c: tareas programadas, ver notificación."
  }
 ]
