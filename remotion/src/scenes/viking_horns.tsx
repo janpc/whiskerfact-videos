@@ -250,11 +250,11 @@ export const Content: React.FC<{id: string; t: number; T: number}> = ({id, t, T}
       </>;
     }
     case 'answer': {
-      const flash = clamp(1 - (t - 0.05) / 0.25) * (t >= 0.05 ? 1 : 0);
+      const flash = clamp(1 - (t - 0.05) / 0.6) * (t >= 0.05 ? 1 : 0);
       const bar = eio((t - 2.0) / 1.6);
       return <>
         <Helmet x={485} y={800} h={320} mode={t < 0.05 ? 'sil' : 'color'} />
-        <div style={{position: 'absolute', inset: 0, background: '#fff', opacity: 0.8 * flash}} />
+        <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(circle 330px at 485px 800px, rgba(255,246,210,0.95), transparent)', opacity: flash}} />
         <div style={{position: 'absolute', inset: 0, opacity: 1 - clamp((t - 6.95) / 0.25)}}><Big text="900 BC" y={300} size={150} t={t} at={0.33} col={ACC} /></div>
         <Label text="Bronze Age" y={980} col={TEXT} a={k(2.2)} x={485} />
         <Svg a={k(2.0)}><line x1={160} y1={1140} x2={160 + 650 * bar} y2={1140} stroke={TEXT} strokeWidth={14} strokeLinecap="round" />
