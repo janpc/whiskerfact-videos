@@ -7,7 +7,7 @@
   "date": "2026-11-23",
   "note": "dicho por la dueña tras ampliar a Creator; renueva el 23/12; antes de las hojas B (918 v1 descartada + 918 v2 + 609 edición fallida)"
  },
- "estimated_balance": 100562,
+ "estimated_balance": 99521,
  "warn_below": 8000,
  "image_budget_month": 4000,
  "costs_estimate": {
@@ -359,6 +359,13 @@
    "what": "voice (eleven_v4, Brad, 1 take)",
    "credits": 1036,
    "note": "flow Q4RWsQia6pHRGabsab5B, node fCMZiBoxX5JKCLO2P3eA, session d71f1wqFcIufdEbLCTy3"
+  },
+  {
+   "date": "2026-12-06",
+   "slug": "viking_horns",
+   "what": "music (video-to-music, 1 generation)",
+   "credits": 1041,
+   "note": "flow Q4RWsQia6pHRGabsab5B, node GJkzMCmFNJgFnUk3XaLi, session ek59Go6oT5QQUm7VbDVW, generation gtOLTUoPxBclZvDnbJ1t"
   }
  ],
  "renewal_day": 30,
