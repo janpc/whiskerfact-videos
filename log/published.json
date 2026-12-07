@@ -1772,6 +1772,13 @@
    ],
    "engine": "remotion"
   },
-  "note": "Ejecución nocturna automática. Plan semanal (quiz, body) con storyboard; guion «aprobado» el 1/12. Cambios: longitud (155 palabras del storyboard < 160 mínimo) s4 'piece itself', s10 'to a patient'; revisor independiente (3 puntos): s3 'surgeons took out' -> 'researchers removed', s7 'What the body tracks is size' -> 'What seems to count is size', s10 'grow back to full size' -> 'grow to full size'; relleno de longitud: s3 'nearly all of that lost weight', s4 'all that new weight', s5 'From the part that stayed behind ... first swelled up, then started dividing', s7 'slows and then stops'. 168 palabras; revelación palabra 119/168 (71 %). Primera frase, revelación y puente intactos. Voz: toma bruta 66,3 s; con tighten.py estándar (tempo 1,07) quedaba en 58,4 s (< 61 s, fallaría el control final), así que se aplicó tighten con VOICE_TEMPO 1,0 (solo pausas): 62,5 s. Música de ElevenLabs. Pasos 8b/8c: create_trigger rechazado en la ejecución nocturna (requiere aprobación de la dueña); la comprobación la hará la red de seguridad de la próxima noche y el comentario fijado va en la notificación. Red de seguridad: viking_horns comprobado (enviado en las 3 redes)."
+  "note": "Ejecución nocturna automática. Plan semanal (quiz, body) con storyboard; guion «aprobado» el 1/12. Cambios: longitud (155 palabras del storyboard < 160 mínimo) s4 'piece itself', s10 'to a patient'; revisor independiente (3 puntos): s3 'surgeons took out' -> 'researchers removed', s7 'What the body tracks is size' -> 'What seems to count is size', s10 'grow back to full size' -> 'grow to full size'; relleno de longitud: s3 'nearly all of that lost weight', s4 'all that new weight', s5 'From the part that stayed behind ... first swelled up, then started dividing', s7 'slows and then stops'. 168 palabras; revelación palabra 119/168 (71 %). Primera frase, revelación y puente intactos. Voz: toma bruta 66,3 s; con tighten.py estándar (tempo 1,07) quedaba en 58,4 s (< 61 s, fallaría el control final), así que se aplicó tighten con VOICE_TEMPO 1,0 (solo pausas): 62,5 s. Música de ElevenLabs. Pasos 8b/8c: create_trigger rechazado en la ejecución nocturna (requiere aprobación de la dueña); la comprobación la hará la red de seguridad de la próxima noche y el comentario fijado va en la notificación. Red de seguridad: viking_horns comprobado (enviado en las 3 redes).",
+  "check": {
+   "at": "2026-12-08T00:40:00+01:00",
+   "tiktok": "sent https://tiktok.com/@mrwhiskerfact/video/7716600602456886567",
+   "instagram": "sent https://www.instagram.com/reel/Dgp3ROLBJaK/",
+   "youtube": "sent https://www.youtube.com/shorts/dCw4tabGMO8",
+   "note": "safety net in the 8/12 nightly run"
+  }
  }
 ]
