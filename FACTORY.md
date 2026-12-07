@@ -99,6 +99,13 @@ All public-facing content is in **English**. **The video engine is Remotion (`re
 10. **Stranger read and length:** reading only the narration, someone new to the topic follows it; standard profile at least 160 words (under 61 s fails the final check).
 - Write the three hooks, the «No desvelar» line, the three bridges and the result in the storyboard (section «Revisión del guion»).
 
+#### Four extra checks (approved by the owner on 7/12/2026; next batch only)
+**Scope:** storyboards written from 8/12/2026 on. Storyboards that already exist are NOT rewritten or failed for these, so the «surprise first» batch (2-7/12) and what is already planned stay as they are. Record `"quality_changes": ["hook_checks_0712"]` in `variants` for reels whose storyboard was written with them.
+1. **Topic in 1-2 seconds:** from the first sentence alone the viewer knows what the video is about. The answer stays hidden (impact rules 1 and 2 still prevail).
+2. **Talk to the viewer:** use «you / your» in the hook when it fits naturally. Never force it, and never weaken the surprise to get it in.
+3. **New turn at 8-12 s:** the link test (self-check 4) still applies, and one «but» turn that opens a new question lands between seconds 8 and 12.
+4. **Frame 0 like the first sentence:** look at frame 0 alone, without sound. The image by itself must make someone stop and show the topic, without giving away the answer.
+
 - Record `variants.script_rules: "impact-v1"` in the log. Several things change at once: do not use these reels to refresh an experiment baseline without saying so in the review.
 
 - **Length (profile chosen by the `length` test, 15/11/2026):** read today's option in `growth/experiments.json` (`length`, assigned by the week plan; no entry means the control `standard`). **Retention comes first** in both profiles: the shortest script that tells the whole story wins.
