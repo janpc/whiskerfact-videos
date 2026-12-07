@@ -71,9 +71,14 @@
    "2026-12-04",
    "2026-12-05",
    "2026-12-06",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-12"
   ],
-  "note": "12 reels (4 slots x 3), over two weeks. This week (7): 23:30 on 1 and 5 Dec, 17:30 on 2 and 7 Dec, 00:30 on 3 and 6 Dec, 14:00 on 4 Dec. Remaining 5 for the plan of 2026-12-07 (reels 8-12 Dec): 14:00 x2, 17:30, 23:30, 00:30, spread over different weekdays than this week. No reel at 20:30 while the batch runs. Verdict after the 12th reel has 7-day figures (review of 2026-12-21).",
+  "note": "12 reels (4 slots x 3), over two weeks. This week (7): 23:30 on 1 and 5 Dec, 17:30 on 2 and 7 Dec, 00:30 on 3 and 6 Dec, 14:00 on 4 Dec. Remaining 5 for the plan of 2026-12-07 (reels 8-12 Dec): 14:00 x2, 17:30, 23:30, 00:30, spread over different weekdays than this week. No reel at 20:30 while the batch runs. Verdict after the 12th reel has 7-day figures (review of 2026-12-21). Plan of 2026-12-07: 14:00 on Tue 8 and Sat 12 Dec, 23:30 on Wed 9, 17:30 on Thu 10, 00:30 on Fri 11 (out 12 Dec 00:30). Each slot now has 3 reels on 3 different weekdays. Batch complete (12/12); verdict after the 12 Dec reel has 7-day figures (review of 2026-12-21).",
   "per_option": 3,
   "assignment": {
    "2026-12-01": "23:30",
@@ -82,7 +87,12 @@
    "2026-12-04": "14:00",
    "2026-12-05": "23:30",
    "2026-12-06": "00:30",
-   "2026-12-07": "17:30"
+   "2026-12-07": "17:30",
+   "2026-12-08": "14:00",
+   "2026-12-09": "23:30",
+   "2026-12-10": "17:30",
+   "2026-12-11": "00:30",
+   "2026-12-12": "14:00"
   },
   "promoted_to_batch": "2026-12-07 (B2-length closed as failure)",
   "reads": [
@@ -199,7 +209,12 @@
     },
     "note": "Early reads only. Every slot so far is 60-85% below the 20:30 baseline on IG views (155-402 vs 1,001) while skip rate is at or below the baseline in 3 of 4 (25.3-41.8). Caveat for the verdict: Instagram views fell for almost every reel since 26 Nov whatever the hour (dog_nose 187 at 20:30; the two unlogged reels 135-143; only week_7_days broke 1,000), so a baseline built on 3 Nov-28 Nov reels may make every slot look like a failure. YouTube: 1,226-1,284 views for 23:30, 17:30 and 14:00 but only 79 for the 00:30 apollo_vs_phone, which however has the best IG views (402) and skip (25.3, lowest ever)."
    }
-  ]
+  ],
+  "base_after_batch": {
+   "2026-12-13": "20:30",
+   "2026-12-14": "20:30",
+   "note": "Weekly plan 2026-12-07: the 12 slots are filled on 12/12, so 13 and 14 Dec are role base at the 20:30 control. They do not count for B3, but they give fresh 20:30 reference points in the same weeks as the variants (the account-wide Instagram drop since ~26/11 makes the older 20:30 baseline less comparable). The review decides whether to use them."
+  }
  },
  "queue": [
   {

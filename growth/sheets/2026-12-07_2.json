@@ -1,0 +1,201 @@
+{
+ "sheet": "2026-12-07_2",
+ "cells": [
+  {
+   "name": "paperclip",
+   "desc": "one plain silver metal paperclip lying flat",
+   "set": "heart_w50",
+   "tags": [
+    "nature",
+    "animal",
+    "heart",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "boston_street",
+   "size": "BIG",
+   "desc": "an 1830s city street scene: red-brick townhouses with white window frames, cobblestones, a gas lamp post and a horse-drawn cart far away, no people, no shop signs, no text",
+   "set": "ok_w50",
+   "tags": [
+    "history",
+    "language",
+    "1800s",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "printing_press",
+   "size": "BIG",
+   "desc": "an early 1800s iron hand printing press with a big pull lever and a flat bed holding one blank sheet of paper, no text on the paper",
+   "set": "ok_w50",
+   "tags": [
+    "history",
+    "language",
+    "1800s",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "top_hat",
+   "desc": "a tall black 1800s top hat with a dark band",
+   "set": "ok_w50",
+   "tags": [
+    "history",
+    "language",
+    "1800s",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "campaign_flag",
+   "desc": "an old 1800s red, white and blue cloth campaign banner on a wooden pole, with stars and a large blank cream space in the middle, no letters",
+   "set": "ok_w50",
+   "tags": [
+    "history",
+    "language",
+    "1800s",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "telegraph_key",
+   "desc": "an old brass telegraph key (Morse key) on a small wooden base with two wire terminals",
+   "set": "ok_w50",
+   "tags": [
+    "history",
+    "language",
+    "1800s",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "quill_inkwell",
+   "desc": "a white feather quill pen standing in a small glass inkwell with black ink",
+   "set": "ok_w50",
+   "tags": [
+    "history",
+    "language",
+    "1800s",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "arctic_suit",
+   "size": "BIG",
+   "desc": "an empty thick 1950s military arctic survival suit standing upright on its own like a stiff puffy overall, olive green, with mittens and boots attached and a big fur-lined hood that is open and empty at the top, no person inside, no text",
+   "set": "headheat_w50",
+   "tags": [
+    "body",
+    "cold",
+    "winter",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "field_manual",
+   "desc": "a closed old military field manual booklet with a plain olive-green cover and a darker stripe, no letters",
+   "set": "headheat_w50",
+   "tags": [
+    "body",
+    "cold",
+    "winter",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "winter_hat",
+   "desc": "a red knitted wool winter beanie hat with a white pompom",
+   "set": "headheat_w50",
+   "tags": [
+    "body",
+    "cold",
+    "winter",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "ice_water_tank",
+   "desc": "a laboratory tank of icy blue water with floating ice cubes, a metal frame and a small ladder on the side, no person",
+   "set": "headheat_w50",
+   "tags": [
+    "body",
+    "cold",
+    "winter",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "airlock_hatch",
+   "size": "BIG",
+   "desc": "a round white spacecraft airlock hatch door with a thick rim, a central wheel handle and a small round window, set in a grey metal wall panel, no text",
+   "set": "smell_w50",
+   "tags": [
+    "space",
+    "smell",
+    "astronaut",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "seared_steak",
+   "desc": "a thick seared beef steak with dark grill stripes and a little wisp of steam, on a small grey cast-iron pan",
+   "set": "smell_w50",
+   "tags": [
+    "space",
+    "smell",
+    "astronaut",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "rose",
+   "desc": "one red rose with a green stem and two leaves",
+   "set": "smell_w50",
+   "tags": [
+    "space",
+    "smell",
+    "astronaut",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "welding_torch",
+   "desc": "a metal welding torch with a hose, its tip giving off a small bright blue-white flame and a few orange sparks",
+   "set": "smell_w50",
+   "tags": [
+    "space",
+    "smell",
+    "astronaut",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "perfume_bottle",
+   "desc": "a small clear glass laboratory perfume bottle with a black spray cap, filled with pale grey liquid, no label",
+   "set": "smell_w50",
+   "tags": [
+    "space",
+    "smell",
+    "astronaut",
+    "object",
+    "illustration"
+   ]
+  }
+ ]
+}

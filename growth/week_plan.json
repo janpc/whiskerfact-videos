@@ -1,307 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "topic": "Cracking your knuckles gives you arthritis. Myth or fact?",
-  "category": "body",
-  "format": "myth",
-  "characters": [
-   "child_boy"
-  ],
-  "objects": [
-   "mammoth_quiz_items:hourglass",
-   "moon_items:stopwatch",
-   "knuckles_w49:joint_bubble",
-   "knuckles_w49:finger_joint_cutaway",
-   "knuckles_w49:mittens_pair",
-   "knuckles_w49:doctor_coat",
-   "knuckles_w49:clipboard",
-   "knuckles_w49:mri_scanner",
-   "knuckles_w49:golden_trophy"
-  ],
-  "illustrations": [],
-  "missing": [
-   "knuckles_w49:joint_bubble",
-   "knuckles_w49:finger_joint_cutaway",
-   "knuckles_w49:mittens_pair",
-   "knuckles_w49:doctor_coat",
-   "knuckles_w49:clipboard",
-   "knuckles_w49:mri_scanner",
-   "knuckles_w49:golden_trophy"
-  ],
-  "large": [
-   "joint_bubble",
-   "finger_joint_cutaway",
-   "mri_scanner"
-  ],
-  "notes": "Strongest fact: one doctor (Donald Unger) cracked only his left hand's knuckles for ~60 years and neither hand got arthritis (Ig Nobel 2009); larger studies (deWeber 2011, Castellanos 1990) found no link, though one found more hand swelling. The pop = a gas bubble forming in the joint fluid (MRI, Kawchuk 2015, PLOS ONE). Send filter: everyone has been told 'you'll get arthritis'. Hook (myth: claim first, label after; control question style). Category body: rotation after history (28/11). Format myth: tie at 3 with quiz/versus/what_if, used longest ago (18/11). Closing: loop only (Ig Nobel as final twist). Sources to check on the day: Unger 1998 (Arthritis & Rheumatism), Scientific American, Harvard Health, deWeber 2011, Kawchuk 2015, Versus Arthritis. Length standard (fixed control). Time slot: 23:30 (17:30 NY), variant of B3-time-slots.",
-  "experiment": {
-   "batch": "B3-time-slots",
-   "test": "time_slots",
-   "option": "23:30",
-   "role": "variant"
-  },
-  "storyboard": "growth/storyboards/2026-12-01_knuckle_cracking.md",
-  "script_rules": "impact-v1",
-  "scheduled": "2026-12-01T23:30:00+01:00",
-  "length": "standard"
- },
- {
-  "date": "2026-12-02",
-  "topic": "Mars isn't really red. You've been fooled. So what painted it? Pop quiz.",
-  "category": "space",
-  "format": "quiz",
-  "characters": [
-   "scientist"
-  ],
-  "objects": [
-   "moon_items:sun",
-   "wifi_objects:clock",
-   "mars_w49:mars_big",
-   "mars_w49:lava_volcano",
-   "mars_w49:rusty_nail",
-   "mars_w49:red_dust_pile",
-   "mars_w49:dust_storm",
-   "mars_w49:butterscotch_sky",
-   "mars_w49:hematite_rock",
-   "mars_w49:lab_flask",
-   "mars_w49:wet_mars",
-   "mars_w49:mars_rover",
-   "mars_w49:drill_hole"
-  ],
-  "illustrations": [],
-  "missing": [
-   "mars_w49:mars_big",
-   "mars_w49:lava_volcano",
-   "mars_w49:rusty_nail",
-   "mars_w49:red_dust_pile",
-   "mars_w49:dust_storm",
-   "mars_w49:butterscotch_sky",
-   "mars_w49:hematite_rock",
-   "mars_w49:lab_flask",
-   "mars_w49:wet_mars",
-   "mars_w49:mars_rover",
-   "mars_w49:drill_hole"
-  ],
-  "large": [
-   "mars_big",
-   "dust_storm",
-   "butterscotch_sky",
-   "wet_mars",
-   "drill_hole"
-  ],
-  "notes": "Hook rewritten with the owner on 1/12: follow the storyboard; the answer (B) only in the final third. Fact: Mars is covered in rust, and a 2025 study (Valantinas et al., Nature Communications; Brown + Bern) found the best match is ferrihydrite, a rust that forms with cool water, not dry hematite. Options A lava / B rust / C sunlight. Bonus: the red is skin deep; drilled powder is grey (Curiosity). Send filter: 'Mars is rusty and the rust needed water'. From growth/topics.md (space, 'Why is Mars red?', 7). Category space: rotation after body. Format quiz: fewest reels, used longest ago (21/11). Quiz rule 5b: question first, label after. Sources: NASA/JPL 25/2/2025, Brown University news, Astronomy.com, NASA Mars facts. Length standard (fixed control). Time slot: 17:30 (11:30 NY), variant of B3-time-slots.",
-  "experiment": {
-   "batch": "B3-time-slots",
-   "test": "time_slots",
-   "option": "17:30",
-   "role": "variant"
-  },
-  "storyboard": "growth/storyboards/2026-12-02_mars_red.md",
-  "script_rules": "impact-v1",
-  "scheduled": "2026-12-02T17:30:00+01:00",
-  "length": "standard"
- },
- {
-  "date": "2026-12-03",
-  "topic": "The code that reached the Moon was woven by hand.",
-  "category": "tech",
-  "format": "explainer",
-  "characters": [],
-  "objects": [
-   "wifi_objects:phone",
-   "moon_items:lander",
-   "moon_items:moon_surface",
-   "week_w48:wall_calendar",
-   "apollo_w49:agc_console",
-   "apollo_w49:phone_chip",
-   "apollo_w49:rope_memory",
-   "apollo_w49:copper_spool",
-   "apollo_w49:core_ring_through",
-   "apollo_w49:core_ring_around",
-   "apollo_w49:jeans_pocket"
-  ],
-  "illustrations": [],
-  "missing": [
-   "apollo_w49:agc_console",
-   "apollo_w49:phone_chip",
-   "apollo_w49:rope_memory",
-   "apollo_w49:copper_spool",
-   "apollo_w49:core_ring_through",
-   "apollo_w49:core_ring_around",
-   "apollo_w49:jeans_pocket"
-  ],
-  "large": [
-   "agc_console",
-   "phone_chip",
-   "rope_memory"
-  ],
-  "notes": "Rewritten with the owner on 1/12: explainer, follow the storyboard. Hook: the Moon code was woven by hand; the answer (through a ring = 1, around = 0) only in sentence 9, never shown earlier. Core rope memory, mostly women workers; AGC ~4 KB erasable vs typical phone 8 GB; six crewed Moon landings. Sources: NASA history Computers in Spaceflight, MIT/Draper, Smithsonian NASM, a current phone spec sheet. Length standard (fixed control). Time slot: 00:30 of the next day (18:30 NY), variant of B3-time-slots.",
-  "experiment": {
-   "batch": "B3-time-slots",
-   "test": "time_slots",
-   "option": "00:30",
-   "role": "variant"
-  },
-  "storyboard": "growth/storyboards/2026-12-03_apollo_vs_phone.md",
-  "script_rules": "impact-v1",
-  "scheduled": "2026-12-04T00:30:00+01:00",
-  "length": "standard"
- },
- {
-  "date": "2026-12-04",
-  "topic": "A skyscraper fall might not hurt you. Rain could.",
-  "category": "science",
-  "format": "what_if",
-  "characters": [
-   "young_man"
-  ],
-  "objects": [
-   "lightning_items:raindrop",
-   "battery_items:thermometer",
-   "thanksgiving_items:pumpkin_pie",
-   "bone_steel_items:weight_block",
-   "antsize_w49:skyscraper",
-   "antsize_w49:dandelion_seed",
-   "antsize_w49:ant",
-   "antsize_w49:mine_shaft",
-   "antsize_w49:water_drop",
-   "antsize_w49:crumb_pile",
-   "antsize_w49:sugar_cube"
-  ],
-  "illustrations": [],
-  "missing": [
-   "antsize_w49:skyscraper",
-   "antsize_w49:dandelion_seed",
-   "antsize_w49:ant",
-   "antsize_w49:mine_shaft",
-   "antsize_w49:water_drop",
-   "antsize_w49:crumb_pile",
-   "antsize_w49:sugar_cube"
-  ],
-  "large": [
-   "skyscraper",
-   "mine_shaft",
-   "water_drop"
-  ],
-  "notes": "Rewritten with the owner on 1/12: follow the storyboard. Ant size is first said in sentence 8; nothing before may hint at shrinking (no ants, mice, tiny people or giant objects, cover included). Effects: gentle fall (air resistance), heat loss and constant eating, relative strength, water as a trap (surface tension). Verify each with two sources on the day (Haldane 'On Being the Right Size' plus a second). Length standard (fixed control). Time slot: 14:00 (8:00 NY), variant of B3-time-slots.",
-  "experiment": {
-   "batch": "B3-time-slots",
-   "test": "time_slots",
-   "option": "14:00",
-   "role": "variant"
-  },
-  "storyboard": "growth/storyboards/2026-12-04_ant_size.md",
-  "script_rules": "impact-v1",
-  "scheduled": "2026-12-04T14:00:00+01:00",
-  "length": "standard"
- },
- {
-  "date": "2026-12-05",
-  "topic": "Flamingos are born with a secret: they're not pink.",
-  "category": "nature",
-  "format": "explainer",
-  "characters": [],
-  "objects": [
-   "flamingo_w49:flamingo_adult",
-   "flamingo_w49:flamingo_chick",
-   "flamingo_w49:flamingo_feeding",
-   "flamingo_w49:flamingo_pale",
-   "flamingo_w49:parent_feeding_chick",
-   "flamingo_w49:salt_lake",
-   "flamingo_w49:mud_nest_egg",
-   "flamingo_w49:brine_shrimp",
-   "flamingo_w49:algae_drop",
-   "flamingo_w49:carrots",
-   "flamingo_w49:zoo_food_bowl",
-   "flamingo_w49:pink_feather"
-  ],
-  "illustrations": [],
-  "missing": [
-   "flamingo_w49:flamingo_adult",
-   "flamingo_w49:flamingo_chick",
-   "flamingo_w49:flamingo_feeding",
-   "flamingo_w49:flamingo_pale",
-   "flamingo_w49:parent_feeding_chick",
-   "flamingo_w49:salt_lake",
-   "flamingo_w49:mud_nest_egg",
-   "flamingo_w49:brine_shrimp",
-   "flamingo_w49:algae_drop",
-   "flamingo_w49:carrots",
-   "flamingo_w49:zoo_food_bowl",
-   "flamingo_w49:pink_feather"
-  ],
-  "large": [
-   "flamingo_adult",
-   "flamingo_feeding",
-   "flamingo_pale",
-   "parent_feeding_chick",
-   "salt_lake"
-  ],
-  "notes": "Rewritten with the owner on 1/12: follow the storyboard. Food is first mentioned or shown in sentence 9; nothing before may hint at it (cover included). Clues: grey chicks, adults can lose colour, zoo flamingos faded, flocks differ (verify), red crop milk and pale parents. Reveal: algae and brine shrimp with carotenoids. Sources: Britannica, Smithsonian National Zoo, Smithsonian Magazine, SeaWorld, Discover Wildlife. Length standard (fixed control). Time slot: 23:30 (17:30 NY), variant of B3-time-slots.",
-  "experiment": {
-   "batch": "B3-time-slots",
-   "test": "time_slots",
-   "option": "23:30",
-   "role": "variant"
-  },
-  "storyboard": "growth/storyboards/2026-12-05_flamingo_pink.md",
-  "script_rules": "impact-v1",
-  "scheduled": "2026-12-05T23:30:00+01:00",
-  "length": "standard"
- },
- {
-  "date": "2026-12-06",
-  "topic": "A Danish bog was hiding two horned helmets. Viking ones?",
-  "category": "history",
-  "format": "myth",
-  "characters": [
-   "ancient_youth"
-  ],
-  "objects": [
-   "viking_w49:horned_helmet",
-   "viking_w49:gjermundbu_helmet",
-   "viking_w49:opera_stage",
-   "viking_w49:costume_sketch",
-   "viking_w49:winged_helmet",
-   "viking_w49:peat_bog",
-   "viking_w49:bronze_horned_helmet",
-   "viking_w49:longship",
-   "viking_w49:round_shield",
-   "viking_w49:leather_cap"
-  ],
-  "illustrations": [],
-  "missing": [
-   "viking_w49:horned_helmet",
-   "viking_w49:gjermundbu_helmet",
-   "viking_w49:opera_stage",
-   "viking_w49:costume_sketch",
-   "viking_w49:winged_helmet",
-   "viking_w49:peat_bog",
-   "viking_w49:bronze_horned_helmet",
-   "viking_w49:longship",
-   "viking_w49:round_shield",
-   "viking_w49:leather_cap"
-  ],
-  "large": [
-   "horned_helmet",
-   "gjermundbu_helmet",
-   "opera_stage",
-   "peat_bog",
-   "bronze_horned_helmet"
-  ],
-  "notes": "Rewritten with the owner on 1/12: follow the storyboard. Verdict (myth) first in sentence 8; before it, never show or say bronze, the age, or that Vikings had no horns (helmet only as a dark silhouette, cover included). Veksø helmets found 1942, dated about 900 BC from birch tar (Vandkilde et al. 2024); Wagner costumes 1876. The helmet illustration was regenerated on 1/12 with eyes and beak (already in the library); in sentence 4 show it in dark grey so the details read but not the bronze colour. Length standard (fixed control). Time slot: 00:30 of the next day (18:30 NY), variant of B3-time-slots.",
-  "experiment": {
-   "batch": "B3-time-slots",
-   "test": "time_slots",
-   "option": "00:30",
-   "role": "variant"
-  },
-  "storyboard": "growth/storyboards/2026-12-06_viking_horns.md",
-  "script_rules": "impact-v1",
-  "scheduled": "2026-12-07T00:30:00+01:00",
-  "length": "standard"
- },
- {
   "date": "2026-12-07",
   "topic": "Surgeons can remove most of one organ. It returns. Which one? Pop quiz.",
   "category": "body",
@@ -340,6 +38,289 @@
   "storyboard": "growth/storyboards/2026-12-07_liver_regrow.md",
   "script_rules": "impact-v1",
   "scheduled": "2026-12-07T17:30:00+01:00",
+  "length": "standard"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "The Sun is 400 times wider than the Moon.",
+  "category": "space",
+  "format": "versus",
+  "characters": [],
+  "objects": [
+   "lightning_items:sun_disc",
+   "lightning_items:thermometer",
+   "moon_items:moon_near",
+   "moon_items:moon_far",
+   "bone_steel_items:balance",
+   "large_w47:sun_cutaway",
+   "earth_tunnel_items:earth",
+   "moonsun_w50:total_eclipse",
+   "moonsun_w50:ring_of_fire",
+   "moonsun_w50:measuring_tape"
+  ],
+  "illustrations": [],
+  "missing": [
+   "moonsun_w50:total_eclipse",
+   "moonsun_w50:ring_of_fire",
+   "moonsun_w50:measuring_tape"
+  ],
+  "large": [
+   "total_eclipse",
+   "ring_of_fire"
+  ],
+  "notes": "Strongest fact: the Sun is ~400 times wider than the Moon and ~400 times farther away, so they match in the sky; the Moon drifts ~3.8 cm/yr, so total eclipses will end in hundreds of millions of years. Send filter: every total eclipse is a lucky, temporary accident. Hook shape: paradox (liver 7/12 was a concrete fact). Answer (distance) only in sentence 8 (67% of words). Category space: rotation after body (7/12). Format versus: tie at 3 with explainer, versus used longest ago (23/11); not predictable (rounds: Sun, Sun, tie). Sources: NASA Space Place, Scientific American, Eos, NASA fact sheets. Length standard (decided). Time slot 14:00 (8:00 NY), variant of B3-time-slots (14:00 on a Tuesday; last week's 14:00 was a Friday).",
+  "experiment": {
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "14:00",
+   "role": "variant"
+  },
+  "storyboard": "growth/storyboards/2026-12-08_moon_sun_match.md",
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-08T14:00:00+01:00",
+  "length": "standard"
+ },
+ {
+  "date": "2026-12-09",
+  "topic": "In 1947, engineers pulled a real moth from a computer.",
+  "category": "tech",
+  "format": "explainer",
+  "characters": [
+   "scientist"
+  ],
+  "objects": [
+   "wifi_objects:laptop",
+   "bone_steel_items:magnifier",
+   "thanksgiving_items:old_letter",
+   "bug_w50:mark_ii_computer",
+   "bug_w50:relay_switch",
+   "bug_w50:moth",
+   "bug_w50:taped_logbook",
+   "bug_w50:early_lightbulb"
+  ],
+  "illustrations": [],
+  "missing": [
+   "bug_w50:mark_ii_computer",
+   "bug_w50:relay_switch",
+   "bug_w50:moth",
+   "bug_w50:taped_logbook",
+   "bug_w50:early_lightbulb"
+  ],
+  "large": [
+   "mark_ii_computer",
+   "taped_logbook"
+  ],
+  "notes": "Strongest fact: on 9/9/1947 a moth was found in relay 70 of the Harvard Mark II and taped into the logbook ('First actual case of bug being found'); the twist: 'bug' was already engineers' slang (Edison, 1878), so the note was a joke. Send filter: breaks the famous origin story. Hook shape: concrete unexpected fact. Answer in sentence 10 (73%). Category tech: rotation after space. Format explainer: fewest (3) after versus on 8/12. Sources: Smithsonian NMAH (nmah_334663), Computer History Museum, JSTOR Daily, NHHC. Time slot 23:30 (17:30 NY), variant of B3-time-slots (Wednesday).",
+  "experiment": {
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "23:30",
+   "role": "variant"
+  },
+  "storyboard": "growth/storyboards/2026-12-09_computer_bug.md",
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-09T23:30:00+01:00",
+  "length": "standard"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "In space, a candle flame isn't a teardrop. It's a ball.",
+  "category": "science",
+  "format": "what_if",
+  "characters": [],
+  "objects": [
+   "cat_eye_night_items:candle",
+   "lightning_items:thermometer",
+   "flame_w50:space_candle",
+   "flame_w50:space_station",
+   "flame_w50:combustion_chamber",
+   "flame_w50:fuel_droplet",
+   "flame_w50:birthday_cake"
+  ],
+  "illustrations": [],
+  "missing": [
+   "flame_w50:space_candle",
+   "flame_w50:space_station",
+   "flame_w50:combustion_chamber",
+   "flame_w50:fuel_droplet",
+   "flame_w50:birthday_cake"
+  ],
+  "large": [
+   "space_candle",
+   "space_station"
+  ],
+  "notes": "Strongest fact: in microgravity a candle flame is a dim blue ball (less soot, oxygen only by diffusion), and NASA's FLEX experiment (2012) found invisible 'cool flames'. Answer (gravity/buoyancy shapes flames on Earth) in sentence 9 (69%). Send filter: round blue fire and invisible flames amaze. Hook shape: break what everyone assumes. Category science: rotation after tech. Format what_if: tie at 4, used longest ago (4/12); only effects NASA measured. Sources: NASA SVS 'Great Balls of Fire', NASA 'Cool Flames First for ISS', NASA microgravity combustion. Time slot 17:30 (11:30 NY), variant of B3-time-slots (Thursday).",
+  "experiment": {
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "17:30",
+   "role": "variant"
+  },
+  "storyboard": "growth/storyboards/2026-12-10_space_flame.md",
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-10T17:30:00+01:00",
+  "length": "standard"
+ },
+ {
+  "date": "2026-12-11",
+  "topic": "A mouse's heart beats about 600 times a minute.",
+  "category": "nature",
+  "format": "versus",
+  "characters": [
+   "mouse"
+  ],
+  "objects": [
+   "liver_w49:heart_organ",
+   "moon_items:stopwatch",
+   "flame_w50:birthday_cake",
+   "heart_w50:elephant",
+   "heart_w50:blue_whale",
+   "heart_w50:bathroom_scale",
+   "heart_w50:paperclip"
+  ],
+  "illustrations": [],
+  "missing": [
+   "heart_w50:elephant",
+   "heart_w50:blue_whale",
+   "heart_w50:bathroom_scale",
+   "heart_w50:paperclip"
+  ],
+  "large": [
+   "elephant",
+   "blue_whale"
+  ],
+  "notes": "Strongest fact: a mouse's heart beats ~600/min, an elephant's ~30; the elephant lives 30x longer but gets only ~1.5x the heartbeats (≈950 M vs ≈630 M). Answer in sentence 10 (72%). Send filter: a surprise you can check with one sum. Hook shape: concrete fact (10/12 is 'break assumption', 12/12 'secret'). Category nature: rotation after science. Format versus: tie at 4 with explainer, versus used longer ago (8/12 vs 9/12); rounds give different winners. Sources: Levine 1997 (JACC), Goldbogen 2019 (PNAS, Stanford), Smithsonian/San Diego Zoo. Time slot 00:30 of 12/12 (18:30 NY on 11/12), variant of B3-time-slots (Friday night).",
+  "experiment": {
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "00:30",
+   "role": "variant"
+  },
+  "storyboard": "growth/storyboards/2026-12-11_heartbeats.md",
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-12T00:30:00+01:00",
+  "length": "standard"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "OK has a secret: it started as a newspaper joke.",
+  "category": "history",
+  "format": "explainer",
+  "characters": [],
+  "objects": [
+   "nose_w48:newspaper",
+   "wifi_objects:phone",
+   "thanksgiving_items:old_letter",
+   "ok_w50:boston_street",
+   "ok_w50:printing_press",
+   "ok_w50:top_hat",
+   "ok_w50:campaign_flag",
+   "ok_w50:telegraph_key",
+   "ok_w50:quill_inkwell"
+  ],
+  "illustrations": [],
+  "missing": [
+   "ok_w50:boston_street",
+   "ok_w50:printing_press",
+   "ok_w50:top_hat",
+   "ok_w50:campaign_flag",
+   "ok_w50:telegraph_key",
+   "ok_w50:quill_inkwell"
+  ],
+  "large": [
+   "boston_street",
+   "printing_press"
+  ],
+  "notes": "Strongest fact: 'O.K.' first appeared in the Boston Morning Post on 23/3/1839 as a joke abbreviation of 'oll korrect' (all correct, misspelled on purpose); the 1840 'Old Kinderhook' campaign spread it. Answer in sentence 10 (79%). Send filter: the word for 'correct' is spelled wrong. Settled history, neutral tone. Hook shape: secret about a familiar thing. Category history: rotation after nature. Format explainer: fewest (4) after versus on 11/12, used longest ago. Sources: Merriam-Webster, History.com, Allan Metcalf (Oxford UP 2011). Time slot 14:00 (8:00 NY), variant of B3-time-slots (Saturday; completes the 12 reels).",
+  "experiment": {
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "14:00",
+   "role": "variant"
+  },
+  "storyboard": "growth/storyboards/2026-12-12_ok_word.md",
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-12T14:00:00+01:00",
+  "length": "standard"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Arctic soldiers lost most of their heat through their heads.",
+  "category": "body",
+  "format": "myth",
+  "characters": [
+   "young_man"
+  ],
+  "objects": [
+   "lightning_items:thermometer",
+   "headheat_w50:arctic_suit",
+   "headheat_w50:field_manual",
+   "headheat_w50:winter_hat",
+   "headheat_w50:ice_water_tank"
+  ],
+  "illustrations": [],
+  "missing": [
+   "headheat_w50:arctic_suit",
+   "headheat_w50:field_manual",
+   "headheat_w50:winter_hat",
+   "headheat_w50:ice_water_tank"
+  ],
+  "large": [
+   "arctic_suit"
+  ],
+  "notes": "Strongest fact: the 'most heat escapes through your head' rule traces to 1950s US military tests in Arctic survival suits where the head was the only uncovered part; the head is ~10% of the skin and loses heat like other bare skin (BMJ 2008; Pretorius 2006). Verdict MYTH in sentence 9 (78%). Send filter: everyone has been told to cover their head; seasonal (December). No health advice. Hook shape: discovery with an open question. Category body: rotation after history. Format myth: all at 5, myth used longest ago (6/12). Sources: Vreeman & Carroll BMJ 2008, Pretorius et al. 2006, Live Science, Cleveland Clinic. Role base: B3-time-slots has its 12 reels, so this reel goes at the 20:30 control and refreshes the 20:30 reference under current conditions (useful given the account-wide drop since 26/11).",
+  "experiment": {
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "20:30",
+   "role": "base"
+  },
+  "storyboard": "growth/storyboards/2026-12-13_head_heat.md",
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-13T20:30:00+01:00",
+  "length": "standard"
+ },
+ {
+  "date": "2026-12-14",
+  "topic": "Astronauts come back from spacewalks smelling something strange.",
+  "category": "space",
+  "format": "quiz",
+  "characters": [
+   "astronaut"
+  ],
+  "objects": [
+   "moon_items:sample_jar",
+   "moon_items:moon_rock",
+   "moon_items:moon_surface",
+   "wifi_objects:clock",
+   "flame_w50:space_station",
+   "smell_w50:airlock_hatch",
+   "smell_w50:seared_steak",
+   "smell_w50:rose",
+   "smell_w50:welding_torch",
+   "smell_w50:perfume_bottle"
+  ],
+  "illustrations": [],
+  "missing": [
+   "smell_w50:airlock_hatch",
+   "smell_w50:seared_steak",
+   "smell_w50:rose",
+   "smell_w50:welding_torch",
+   "smell_w50:perfume_bottle"
+  ],
+  "large": [
+   "airlock_hatch"
+  ],
+  "notes": "Rendered in the night of Sunday 13 to Monday 14: the weekly plan of 14/12 must keep this entry unchanged. Strongest fact: after spacewalks astronauts smell seared steak, hot metal and welding fumes on suits and tools in the airlock; Apollo moondust smelled like spent gunpowder. Options A roses / B seared steak / C nothing at all; answer B in sentence 9 (82%). Rule 5b: claim first, 'Pop quiz' after. Hook shape: concrete fact (13/12 is discovery). Category space: rotation after body. Format quiz: all at 5-6, quiz used longest ago after myth (7/12). Sources: Space.com, Smithsonian Magazine, NASA Science 'The mysterious smell of moondust', NBC/Live Science. Role base, 20:30 control (beyond the batch).",
+  "experiment": {
+   "batch": "B3-time-slots",
+   "test": "time_slots",
+   "option": "20:30",
+   "role": "base"
+  },
+  "storyboard": "growth/storyboards/2026-12-14_space_smell.md",
+  "script_rules": "impact-v1",
+  "scheduled": "2026-12-14T20:30:00+01:00",
   "length": "standard"
  }
 ]

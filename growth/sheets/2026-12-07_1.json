@@ -1,0 +1,208 @@
+{
+ "sheet": "2026-12-07_1",
+ "cells": [
+  {
+   "name": "total_eclipse",
+   "size": "BIG",
+   "desc": "a total solar eclipse: a perfectly round black Moon disc exactly covering the Sun, with a soft pale white-gold glowing halo (corona) streaming around it, on a small square of deep navy night sky",
+   "set": "moonsun_w50",
+   "tags": [
+    "space",
+    "sun",
+    "moon",
+    "eclipse",
+    "illustration",
+    "object"
+   ]
+  },
+  {
+   "name": "ring_of_fire",
+   "size": "BIG",
+   "desc": "an annular solar eclipse: a dark Moon disc slightly smaller than the Sun, leaving a thin bright orange-yellow ring of sunlight all around it, on a small square of dark blue sky",
+   "set": "moonsun_w50",
+   "tags": [
+    "space",
+    "sun",
+    "moon",
+    "eclipse",
+    "illustration",
+    "object"
+   ]
+  },
+  {
+   "name": "measuring_tape",
+   "desc": "a yellow retractable measuring tape with a short length of tape pulled out, plain tick marks only, no numbers",
+   "set": "moonsun_w50",
+   "tags": [
+    "space",
+    "sun",
+    "moon",
+    "eclipse",
+    "illustration",
+    "object"
+   ]
+  },
+  {
+   "name": "mark_ii_computer",
+   "size": "BIG",
+   "desc": "a 1940s room-sized electromechanical computer: a long wall of tall grey metal cabinets with rows of small relays and bundles of wires behind glass panels, seen from the front, no people, no text",
+   "set": "bug_w50",
+   "tags": [
+    "tech",
+    "history",
+    "computer",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "relay_switch",
+   "desc": "one old electromechanical relay switch seen close up: a small copper coil with a metal arm and two silver contact points, on a little black base",
+   "set": "bug_w50",
+   "tags": [
+    "tech",
+    "history",
+    "computer",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "moth",
+   "desc": "an animal, allowed on this sheet (no people): one small grey-brown moth with wings spread flat, seen from above",
+   "set": "bug_w50",
+   "tags": [
+    "tech",
+    "history",
+    "computer",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "taped_logbook",
+   "size": "BIG",
+   "desc": "an old open notebook (logbook) with cream lined pages covered in tiny unreadable handwriting squiggles, and one small grey moth stuck flat on the right page under a strip of clear tape",
+   "set": "bug_w50",
+   "tags": [
+    "tech",
+    "history",
+    "computer",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "early_lightbulb",
+   "desc": "an early 1870s-style glass light bulb with a thin glowing carbon filament loop and a plain brass screw base",
+   "set": "bug_w50",
+   "tags": [
+    "tech",
+    "history",
+    "computer",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "space_candle",
+   "size": "BIG",
+   "desc": "a short white candle whose flame is a perfectly round soft blue glowing ball around the wick, no yellow tip, as candles burn in space",
+   "set": "flame_w50",
+   "tags": [
+    "science",
+    "fire",
+    "space",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "space_station",
+   "size": "BIG",
+   "desc": "the International Space Station seen from a distance: long truss with big dark-blue solar panel wings and white modules in the middle, no flags, no text",
+   "set": "flame_w50",
+   "tags": [
+    "science",
+    "fire",
+    "space",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "combustion_chamber",
+   "desc": "a sealed grey metal laboratory box with a round glass window on the front and a few cables, a science experiment chamber",
+   "set": "flame_w50",
+   "tags": [
+    "science",
+    "fire",
+    "space",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "fuel_droplet",
+   "desc": "a single clear liquid droplet floating, surrounded by a very faint pale blue glowing outline, almost invisible",
+   "set": "flame_w50",
+   "tags": [
+    "science",
+    "fire",
+    "space",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "birthday_cake",
+   "desc": "a round birthday cake with pink icing and five lit candles with normal yellow teardrop flames",
+   "set": "flame_w50",
+   "tags": [
+    "science",
+    "fire",
+    "space",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "elephant",
+   "size": "BIG",
+   "desc": "an animal, allowed on this sheet (no people): a large grey African elephant standing calmly, full body, side view facing left, ears relaxed, trunk hanging down",
+   "set": "heart_w50",
+   "tags": [
+    "nature",
+    "animal",
+    "heart",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "blue_whale",
+   "size": "BIG",
+   "desc": "an animal, allowed on this sheet (no people): a long blue-grey blue whale swimming downwards at a gentle angle, full body, side view, no water background",
+   "set": "heart_w50",
+   "tags": [
+    "nature",
+    "animal",
+    "heart",
+    "object",
+    "illustration"
+   ]
+  },
+  {
+   "name": "bathroom_scale",
+   "desc": "a simple flat bathroom weighing scale with a round dial window and a needle, no numbers",
+   "set": "heart_w50",
+   "tags": [
+    "nature",
+    "animal",
+    "heart",
+    "object",
+    "illustration"
+   ]
+  }
+ ]
+}
