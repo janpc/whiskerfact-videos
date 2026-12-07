@@ -1085,5 +1085,70 @@
    "organ"
   ],
   "source": "elevenlabs"
+ },
+ "moonsun_w50": {
+  "poses": {
+   "total_eclipse": "moonsun_w50/total_eclipse.png",
+   "ring_of_fire": "moonsun_w50/ring_of_fire.png",
+   "measuring_tape": "moonsun_w50/measuring_tape.png"
+  },
+  "tags": [
+   "eclipse",
+   "illustration",
+   "moon",
+   "object",
+   "space",
+   "sun"
+  ],
+  "source": "elevenlabs"
+ },
+ "bug_w50": {
+  "poses": {
+   "mark_ii_computer": "bug_w50/mark_ii_computer.png",
+   "relay_switch": "bug_w50/relay_switch.png",
+   "moth": "bug_w50/moth.png",
+   "taped_logbook": "bug_w50/taped_logbook.png",
+   "early_lightbulb": "bug_w50/early_lightbulb.png"
+  },
+  "tags": [
+   "computer",
+   "history",
+   "illustration",
+   "object",
+   "tech"
+  ],
+  "source": "elevenlabs"
+ },
+ "flame_w50": {
+  "poses": {
+   "space_candle": "flame_w50/space_candle.png",
+   "space_station": "flame_w50/space_station.png",
+   "combustion_chamber": "flame_w50/combustion_chamber.png",
+   "fuel_droplet": "flame_w50/fuel_droplet.png",
+   "birthday_cake": "flame_w50/birthday_cake.png"
+  },
+  "tags": [
+   "fire",
+   "illustration",
+   "object",
+   "science",
+   "space"
+  ],
+  "source": "elevenlabs"
+ },
+ "heart_w50": {
+  "poses": {
+   "elephant": "heart_w50/elephant.png",
+   "blue_whale": "heart_w50/blue_whale.png",
+   "bathroom_scale": "heart_w50/bathroom_scale.png"
+  },
+  "tags": [
+   "animal",
+   "heart",
+   "illustration",
+   "nature",
+   "object"
+  ],
+  "source": "elevenlabs"
  }
 }
