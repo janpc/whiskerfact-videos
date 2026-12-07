@@ -1670,5 +1670,97 @@
    "engine": "remotion"
   },
   "note": "Ejecución nocturna automática. Plan semanal (myth, history) con storyboard; guion «aprobado» por la dueña el 1/12. Guion 184 palabras (standard). Cambios forzados por la verificación: frase 2 'people cutting peat there struck metal' -> 'a man cutting peat there felt his spade hit something hard: broken pieces that turned out to be two helmets' (ninguna fuente dice metal; revisor: salieron fragmentos, no cascos enteros); frase 3 'Vikings wore horns?' -> 'Vikings wore horned helmets?'; frase 4 'big staring eyes and a hooked beak' -> 'the eyes and beak of a bird of prey'; frase 5 'made for' -> 'used in ceremonies'; frase 6 'a trace of birch tar inside one horn' -> 'a plug of birch tar on one horn' (fuentes: 'on one of the horns') y 'their decorations' -> 'their style and decorations'; frase 7 'its age can be measured' -> 'carbon dating can measure its age'; frase 8 'before the first Vikings' -> 'before the Viking Age began' (900 a. C. -> 793 d. C. = 1.692 años); frase 9 (revisor) 'An opera helped... Wagner's costume designer... Norse heroes' -> 'Opera helped... the costume designer for Wagner's Ring cycle... Norse gods and heroes'. Revisor independiente: ronda 1 con 2 puntos, ronda 2 sin puntos. Primera frase, revelación (frase 8, palabra 132/184) y puente intactos. Voz: toma bruta 77,8 s -> 68,8 s con tighten.py; alineación de '1942' y '1876' corregida a mano con la energía de la señal. Música de ElevenLabs (69,5 s). Red de seguridad: flamingo_pink comprobado (enviado en las 3 redes). Pasos 8b/8c: no se pudieron crear las tareas programadas desde la ejecución nocturna (requieren aprobación de la dueña); la comprobación la hará la red de seguridad de la próxima noche y el comentario fijado va en la notificación. Limpieza: borrados los mp4 del 28/11 (enviados en las 3 redes)."
+ },
+ {
+  "date": "2026-12-07",
+  "category": "body",
+  "slug": "liver_regrow",
+  "title": "Surgeons can remove most of one organ. It returns. Which one?",
+  "hook": "Surgeons can remove most of one organ. It returns. Which one? Pop quiz.",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2701258",
+   "https://vivo.colostate.edu/hbooks/pathphys/digestion/liver/regen.html",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2712210",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3695844",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3906487",
+   "https://my.clevelandclinic.org/health/treatments/22930-hepatectomy-liver-resection",
+   "https://www.mdanderson.org/cancerwise/2023/11/liver-regeneration--how-the-liver-s-ability-to-recover-plays-into-liver-cancer-surgery.html",
+   "https://michiganmedicine.org/health-lab/how-does-living-liver-donation-work-6-things-know",
+   "https://www.mayoclinic.org/living-donor/art-20037234",
+   "https://bingweb.binghamton.edu/~jstarks/hesiod2.html",
+   "https://www.britannica.com/print/article/478684"
+  ],
+  "buffer_post_ids": {
+   "tiktok": "6b15f99be73672f5f7d37e36",
+   "instagram": "6b15f99be154bdb5d433e212",
+   "youtube": "6b15f99cae5ec0475a7cd34e"
+  },
+  "scheduled": "2026-12-07T17:30:00+01:00",
+  "duration_s": 63.1,
+  "pinned_comment": "Did you guess the right organ? Yes or no 👇",
+  "qa": {
+   "fails": 0,
+   "warns": 2
+  },
+  "variants": {
+   "time_slot": "17:30",
+   "hook_style": "statement",
+   "caption_style": "teaser",
+   "format": "quiz",
+   "personality": "light",
+   "cta": "👇 Tag someone who needs to know this.",
+   "closing": "loop",
+   "tiktok_mode": "api",
+   "look": {
+    "custom": [
+     "body_cover_rays",
+     "teal_card_tiles",
+     "lab_tiles",
+     "blueprint_grid",
+     "peach_spot",
+     "microscope_purple",
+     "yellow_spot",
+     "green_bar",
+     "crimson_spot",
+     "greek_day_to_night",
+     "hospital_blue_card"
+    ],
+    "skies": [],
+    "terrains": [],
+    "wow": [
+     "cloth_puff",
+     "shrink_regrow_day_counter",
+     "dotted_gap",
+     "cell_swell_split",
+     "shape_morph",
+     "size_bar_stop",
+     "cloth_lift_reveal",
+     "B_stamp",
+     "day_night_regrow",
+     "twin_growth"
+    ],
+    "card": true
+   },
+   "share_ask": "caption",
+   "length": "standard",
+   "script_rules": "impact-v1",
+   "experiment": {
+    "batch": "B3-time-slots",
+    "test": "time_slots",
+    "option": "17:30",
+    "role": "variant"
+   },
+   "loop_join": "So when a life depends on it, surgeons can remove most of one organ.",
+   "slop_check": "notas finales: gancho 7, legibilidad 7, movimiento 7, variedad 8, marca 7, sincronía 7. 'No' en la hoja: 0. Cambios: roca de Prometeo recortada con esquinas redondeadas y borde (parecía un cuadro pegado), hígado oculto bajo el paño en el primer fotograma de la revelación, células en rejilla (se solapaban al dividirse)",
+   "music_style": "ElevenLabs video-to-music: pizzicato/marimba documentary, mythic choir pad after the reveal",
+   "voice_tempo": 1.0,
+   "quality_changes": [
+    "first_second_rule",
+    "share_rule",
+    "niche_hashtags"
+   ],
+   "engine": "remotion"
+  },
+  "note": "Ejecución nocturna automática. Plan semanal (quiz, body) con storyboard; guion «aprobado» el 1/12. Cambios: longitud (155 palabras del storyboard < 160 mínimo) s4 'piece itself', s10 'to a patient'; revisor independiente (3 puntos): s3 'surgeons took out' -> 'researchers removed', s7 'What the body tracks is size' -> 'What seems to count is size', s10 'grow back to full size' -> 'grow to full size'; relleno de longitud: s3 'nearly all of that lost weight', s4 'all that new weight', s5 'From the part that stayed behind ... first swelled up, then started dividing', s7 'slows and then stops'. 168 palabras; revelación palabra 119/168 (71 %). Primera frase, revelación y puente intactos. Voz: toma bruta 66,3 s; con tighten.py estándar (tempo 1,07) quedaba en 58,4 s (< 61 s, fallaría el control final), así que se aplicó tighten con VOICE_TEMPO 1,0 (solo pausas): 62,5 s. Música de ElevenLabs. Pasos 8b/8c: tareas programadas pendientes (ver notificación)."
  }
 ]
