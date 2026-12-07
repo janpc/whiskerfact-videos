@@ -59,16 +59,12 @@
    "moonsun_w50:measuring_tape"
   ],
   "illustrations": [],
-  "missing": [
-   "moonsun_w50:total_eclipse",
-   "moonsun_w50:ring_of_fire",
-   "moonsun_w50:measuring_tape"
-  ],
+  "missing": [],
   "large": [
    "total_eclipse",
    "ring_of_fire"
   ],
-  "notes": "Strongest fact: the Sun is ~400 times wider than the Moon and ~400 times farther away, so they match in the sky; the Moon drifts ~3.8 cm/yr, so total eclipses will end in hundreds of millions of years. Send filter: every total eclipse is a lucky, temporary accident. Hook shape: paradox (liver 7/12 was a concrete fact). Answer (distance) only in sentence 8 (67% of words). Category space: rotation after body (7/12). Format versus: tie at 3 with explainer, versus used longest ago (23/11); not predictable (rounds: Sun, Sun, tie). Sources: NASA Space Place, Scientific American, Eos, NASA fact sheets. Length standard (decided). Time slot 14:00 (8:00 NY), variant of B3-time-slots (14:00 on a Tuesday; last week's 14:00 was a Friday).",
+  "notes": "Strongest fact: the Sun is ~400 times wider than the Moon and ~400 times farther away, so they match in the sky; the Moon drifts ~3.8 cm/yr, so total eclipses will end in hundreds of millions of years. Send filter: every total eclipse is a lucky, temporary accident. Hook shape: paradox (liver 7/12 was a concrete fact). Answer (distance) only in sentence 8 (67% of words). Category space: rotation after body (7/12). Format versus: tie at 3 with explainer, versus used longest ago (23/11); not predictable (rounds: Sun, Sun, tie). Sources: NASA Space Place, Scientific American, Eos, NASA fact sheets. Length standard (decided). Time slot 14:00 (8:00 NY), variant of B3-time-slots (14:00 on a Tuesday; last week's 14:00 was a Friday). Illustrations generated 7/12 in the pooled sheets 2026-12-07_1/_2 (moonsun_w50:total_eclipse, moonsun_w50:ring_of_fire, moonsun_w50:measuring_tape).",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",
@@ -99,18 +95,12 @@
    "bug_w50:early_lightbulb"
   ],
   "illustrations": [],
-  "missing": [
-   "bug_w50:mark_ii_computer",
-   "bug_w50:relay_switch",
-   "bug_w50:moth",
-   "bug_w50:taped_logbook",
-   "bug_w50:early_lightbulb"
-  ],
+  "missing": [],
   "large": [
    "mark_ii_computer",
    "taped_logbook"
   ],
-  "notes": "Strongest fact: on 9/9/1947 a moth was found in relay 70 of the Harvard Mark II and taped into the logbook ('First actual case of bug being found'); the twist: 'bug' was already engineers' slang (Edison, 1878), so the note was a joke. Send filter: breaks the famous origin story. Hook shape: concrete unexpected fact. Answer in sentence 10 (73%). Category tech: rotation after space. Format explainer: fewest (3) after versus on 8/12. Sources: Smithsonian NMAH (nmah_334663), Computer History Museum, JSTOR Daily, NHHC. Time slot 23:30 (17:30 NY), variant of B3-time-slots (Wednesday).",
+  "notes": "Strongest fact: on 9/9/1947 a moth was found in relay 70 of the Harvard Mark II and taped into the logbook ('First actual case of bug being found'); the twist: 'bug' was already engineers' slang (Edison, 1878), so the note was a joke. Send filter: breaks the famous origin story. Hook shape: concrete unexpected fact. Answer in sentence 10 (73%). Category tech: rotation after space. Format explainer: fewest (3) after versus on 8/12. Sources: Smithsonian NMAH (nmah_334663), Computer History Museum, JSTOR Daily, NHHC. Time slot 23:30 (17:30 NY), variant of B3-time-slots (Wednesday). Illustrations generated 7/12 in the pooled sheets 2026-12-07_1/_2 (bug_w50:mark_ii_computer, bug_w50:relay_switch, bug_w50:moth, bug_w50:taped_logbook, bug_w50:early_lightbulb).",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",
@@ -138,18 +128,12 @@
    "flame_w50:birthday_cake"
   ],
   "illustrations": [],
-  "missing": [
-   "flame_w50:space_candle",
-   "flame_w50:space_station",
-   "flame_w50:combustion_chamber",
-   "flame_w50:fuel_droplet",
-   "flame_w50:birthday_cake"
-  ],
+  "missing": [],
   "large": [
    "space_candle",
    "space_station"
   ],
-  "notes": "Strongest fact: in microgravity a candle flame is a dim blue ball (less soot, oxygen only by diffusion), and NASA's FLEX experiment (2012) found invisible 'cool flames'. Answer (gravity/buoyancy shapes flames on Earth) in sentence 9 (69%). Send filter: round blue fire and invisible flames amaze. Hook shape: break what everyone assumes. Category science: rotation after tech. Format what_if: tie at 4, used longest ago (4/12); only effects NASA measured. Sources: NASA SVS 'Great Balls of Fire', NASA 'Cool Flames First for ISS', NASA microgravity combustion. Time slot 17:30 (11:30 NY), variant of B3-time-slots (Thursday).",
+  "notes": "Strongest fact: in microgravity a candle flame is a dim blue ball (less soot, oxygen only by diffusion), and NASA's FLEX experiment (2012) found invisible 'cool flames'. Answer (gravity/buoyancy shapes flames on Earth) in sentence 9 (69%). Send filter: round blue fire and invisible flames amaze. Hook shape: break what everyone assumes. Category science: rotation after tech. Format what_if: tie at 4, used longest ago (4/12); only effects NASA measured. Sources: NASA SVS 'Great Balls of Fire', NASA 'Cool Flames First for ISS', NASA microgravity combustion. Time slot 17:30 (11:30 NY), variant of B3-time-slots (Thursday). Illustrations generated 7/12 in the pooled sheets 2026-12-07_1/_2 (flame_w50:space_candle, flame_w50:space_station, flame_w50:combustion_chamber, flame_w50:fuel_droplet, flame_w50:birthday_cake).",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",
@@ -179,17 +163,12 @@
    "heart_w50:paperclip"
   ],
   "illustrations": [],
-  "missing": [
-   "heart_w50:elephant",
-   "heart_w50:blue_whale",
-   "heart_w50:bathroom_scale",
-   "heart_w50:paperclip"
-  ],
+  "missing": [],
   "large": [
    "elephant",
    "blue_whale"
   ],
-  "notes": "Strongest fact: a mouse's heart beats ~600/min, an elephant's ~30; the elephant lives 30x longer but gets only ~1.5x the heartbeats (≈950 M vs ≈630 M). Answer in sentence 10 (72%). Send filter: a surprise you can check with one sum. Hook shape: concrete fact (10/12 is 'break assumption', 12/12 'secret'). Category nature: rotation after science. Format versus: tie at 4 with explainer, versus used longer ago (8/12 vs 9/12); rounds give different winners. Sources: Levine 1997 (JACC), Goldbogen 2019 (PNAS, Stanford), Smithsonian/San Diego Zoo. Time slot 00:30 of 12/12 (18:30 NY on 11/12), variant of B3-time-slots (Friday night).",
+  "notes": "Strongest fact: a mouse's heart beats ~600/min, an elephant's ~30; the elephant lives 30x longer but gets only ~1.5x the heartbeats (≈950 M vs ≈630 M). Answer in sentence 10 (72%). Send filter: a surprise you can check with one sum. Hook shape: concrete fact (10/12 is 'break assumption', 12/12 'secret'). Category nature: rotation after science. Format versus: tie at 4 with explainer, versus used longer ago (8/12 vs 9/12); rounds give different winners. Sources: Levine 1997 (JACC), Goldbogen 2019 (PNAS, Stanford), Smithsonian/San Diego Zoo. Time slot 00:30 of 12/12 (18:30 NY on 11/12), variant of B3-time-slots (Friday night). Illustrations generated 7/12 in the pooled sheets 2026-12-07_1/_2 (heart_w50:elephant, heart_w50:blue_whale, heart_w50:bathroom_scale, heart_w50:paperclip).",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",
@@ -219,19 +198,12 @@
    "ok_w50:quill_inkwell"
   ],
   "illustrations": [],
-  "missing": [
-   "ok_w50:boston_street",
-   "ok_w50:printing_press",
-   "ok_w50:top_hat",
-   "ok_w50:campaign_flag",
-   "ok_w50:telegraph_key",
-   "ok_w50:quill_inkwell"
-  ],
+  "missing": [],
   "large": [
    "boston_street",
    "printing_press"
   ],
-  "notes": "Strongest fact: 'O.K.' first appeared in the Boston Morning Post on 23/3/1839 as a joke abbreviation of 'oll korrect' (all correct, misspelled on purpose); the 1840 'Old Kinderhook' campaign spread it. Answer in sentence 10 (79%). Send filter: the word for 'correct' is spelled wrong. Settled history, neutral tone. Hook shape: secret about a familiar thing. Category history: rotation after nature. Format explainer: fewest (4) after versus on 11/12, used longest ago. Sources: Merriam-Webster, History.com, Allan Metcalf (Oxford UP 2011). Time slot 14:00 (8:00 NY), variant of B3-time-slots (Saturday; completes the 12 reels).",
+  "notes": "Strongest fact: 'O.K.' first appeared in the Boston Morning Post on 23/3/1839 as a joke abbreviation of 'oll korrect' (all correct, misspelled on purpose); the 1840 'Old Kinderhook' campaign spread it. Answer in sentence 10 (79%). Send filter: the word for 'correct' is spelled wrong. Settled history, neutral tone. Hook shape: secret about a familiar thing. Category history: rotation after nature. Format explainer: fewest (4) after versus on 11/12, used longest ago. Sources: Merriam-Webster, History.com, Allan Metcalf (Oxford UP 2011). Time slot 14:00 (8:00 NY), variant of B3-time-slots (Saturday; completes the 12 reels). Illustrations generated 7/12 in the pooled sheets 2026-12-07_1/_2 (ok_w50:boston_street, ok_w50:printing_press, ok_w50:top_hat, ok_w50:campaign_flag, ok_w50:telegraph_key, ok_w50:quill_inkwell).",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",
@@ -259,16 +231,11 @@
    "headheat_w50:ice_water_tank"
   ],
   "illustrations": [],
-  "missing": [
-   "headheat_w50:arctic_suit",
-   "headheat_w50:field_manual",
-   "headheat_w50:winter_hat",
-   "headheat_w50:ice_water_tank"
-  ],
+  "missing": [],
   "large": [
    "arctic_suit"
   ],
-  "notes": "Strongest fact: the 'most heat escapes through your head' rule traces to 1950s US military tests in Arctic survival suits where the head was the only uncovered part; the head is ~10% of the skin and loses heat like other bare skin (BMJ 2008; Pretorius 2006). Verdict MYTH in sentence 9 (78%). Send filter: everyone has been told to cover their head; seasonal (December). No health advice. Hook shape: discovery with an open question. Category body: rotation after history. Format myth: all at 5, myth used longest ago (6/12). Sources: Vreeman & Carroll BMJ 2008, Pretorius et al. 2006, Live Science, Cleveland Clinic. Role base: B3-time-slots has its 12 reels, so this reel goes at the 20:30 control and refreshes the 20:30 reference under current conditions (useful given the account-wide drop since 26/11).",
+  "notes": "Strongest fact: the 'most heat escapes through your head' rule traces to 1950s US military tests in Arctic survival suits where the head was the only uncovered part; the head is ~10% of the skin and loses heat like other bare skin (BMJ 2008; Pretorius 2006). Verdict MYTH in sentence 9 (78%). Send filter: everyone has been told to cover their head; seasonal (December). No health advice. Hook shape: discovery with an open question. Category body: rotation after history. Format myth: all at 5, myth used longest ago (6/12). Sources: Vreeman & Carroll BMJ 2008, Pretorius et al. 2006, Live Science, Cleveland Clinic. Role base: B3-time-slots has its 12 reels, so this reel goes at the 20:30 control and refreshes the 20:30 reference under current conditions (useful given the account-wide drop since 26/11). Illustrations generated 7/12 in the pooled sheets 2026-12-07_1/_2 (headheat_w50:arctic_suit, headheat_w50:field_manual, headheat_w50:winter_hat, headheat_w50:ice_water_tank).",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",
@@ -301,17 +268,11 @@
    "smell_w50:perfume_bottle"
   ],
   "illustrations": [],
-  "missing": [
-   "smell_w50:airlock_hatch",
-   "smell_w50:seared_steak",
-   "smell_w50:rose",
-   "smell_w50:welding_torch",
-   "smell_w50:perfume_bottle"
-  ],
+  "missing": [],
   "large": [
    "airlock_hatch"
   ],
-  "notes": "Rendered in the night of Sunday 13 to Monday 14: the weekly plan of 14/12 must keep this entry unchanged. Strongest fact: after spacewalks astronauts smell seared steak, hot metal and welding fumes on suits and tools in the airlock; Apollo moondust smelled like spent gunpowder. Options A roses / B seared steak / C nothing at all; answer B in sentence 9 (82%). Rule 5b: claim first, 'Pop quiz' after. Hook shape: concrete fact (13/12 is discovery). Category space: rotation after body. Format quiz: all at 5-6, quiz used longest ago after myth (7/12). Sources: Space.com, Smithsonian Magazine, NASA Science 'The mysterious smell of moondust', NBC/Live Science. Role base, 20:30 control (beyond the batch).",
+  "notes": "Rendered in the night of Sunday 13 to Monday 14: the weekly plan of 14/12 must keep this entry unchanged. Strongest fact: after spacewalks astronauts smell seared steak, hot metal and welding fumes on suits and tools in the airlock; Apollo moondust smelled like spent gunpowder. Options A roses / B seared steak / C nothing at all; answer B in sentence 9 (82%). Rule 5b: claim first, 'Pop quiz' after. Hook shape: concrete fact (13/12 is discovery). Category space: rotation after body. Format quiz: all at 5-6, quiz used longest ago after myth (7/12). Sources: Space.com, Smithsonian Magazine, NASA Science 'The mysterious smell of moondust', NBC/Live Science. Role base, 20:30 control (beyond the batch). Illustrations generated 7/12 in the pooled sheets 2026-12-07_1/_2 (smell_w50:airlock_hatch, smell_w50:seared_steak, smell_w50:rose, smell_w50:welding_torch, smell_w50:perfume_bottle).",
   "experiment": {
    "batch": "B3-time-slots",
    "test": "time_slots",
