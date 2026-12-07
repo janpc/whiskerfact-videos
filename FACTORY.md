@@ -106,6 +106,11 @@ All public-facing content is in **English**. **The video engine is Remotion (`re
 3. **New turn at 8-12 s:** the link test (self-check 4) still applies, and one «but» turn that opens a new question lands between seconds 8 and 12.
 4. **Frame 0 like the first sentence:** look at frame 0 alone, without sound. The image by itself must make someone stop and show the topic, without giving away the answer.
 
+#### Narration must not sound like AI (approved by the owner on 7/12/2026; same scope as above)
+1. **Concrete over general:** an instance, a number or a mechanism instead of a category.
+2. **No hollow reframe:** no «it's not X, it's Y» (or knocking down a frame nobody raised) when what follows is vague.
+3. **No inflation:** do not present a normal fact as if it changed everything; cut «the strangest part»-style announcements and let the fact land.
+
 - Record `variants.script_rules: "impact-v1"` in the log. Several things change at once: do not use these reels to refresh an experiment baseline without saying so in the review.
 
 - **Length (profile chosen by the `length` test, 15/11/2026):** read today's option in `growth/experiments.json` (`length`, assigned by the week plan; no entry means the control `standard`). **Retention comes first** in both profiles: the shortest script that tells the whole story wins.
