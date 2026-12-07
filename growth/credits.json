@@ -7,7 +7,7 @@
   "date": "2026-11-23",
   "note": "dicho por la dueña tras ampliar a Creator; renueva el 23/12; antes de las hojas B (918 v1 descartada + 918 v2 + 609 edición fallida)"
  },
- "estimated_balance": 96747,
+ "estimated_balance": 95829,
  "warn_below": 8000,
  "image_budget_month": 4000,
  "costs_estimate": {
@@ -387,6 +387,13 @@
    "what": "hoja compartida 2026-12-07_1 (moonsun/bug/flame/heart _w50; gemini-3.1-flash-image 2K + 1 ref)",
    "credits": 918,
    "note": "flow Q4RWsQia6pHRGabsab5B, node HgCb7xCSmIMGOQzk3hQ0, session FXgz4vqTvsSlU8UnY1hO, generation UQbNTb8PoGOdaUVM4XpG"
+  },
+  {
+   "date": "2026-12-07",
+   "slug": "weekly_w50",
+   "what": "hoja compartida 2026-12-07_2 (heart/ok/headheat/smell _w50; gemini-3.1-flash-image 2K + 1 ref)",
+   "credits": 918,
+   "note": "flow Q4RWsQia6pHRGabsab5B, node HaVYo4qexg4Xjohzqkvx, session 4CEBKhAe3HxpagZQrQjl, generation oQpaXZCDJFYqICTiheti"
   }
  ],
  "renewal_day": 30,
