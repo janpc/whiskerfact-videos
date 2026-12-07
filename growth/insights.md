@@ -2,6 +2,66 @@
 
 Written by the weekly review. Newest first. Each entry: date, what was compared, numbers, conclusion, and what changed.
 
+## 2026-12-07 — weekly review
+
+**Data.** 23 logged reels (29 Oct – 6 Dec) plus 2 unlogged ones. Metricool for Instagram (`IGRE*`), TikTok views (`TKPO*`) and followers; **Buffer** (`get_post`, updated 7 Dec 05:45–08:16 UTC) for TikTok watch time and YouTube views of the six Buffer reels from dog_nose to ant_size. flamingo_pink (35 h) and viking_horns (10 h): stored, not scored. liver_regrow goes out today at 17:30. Snapshot: `growth/metrics/2026-12-07.json`.
+- Metricool `YTVV` still empty; TikTok `TKPO13/15/16` still null. Instagram country (`IGDP01/02`) still returns no rows.
+- **Followers:** TikTok **37 → 76** (+39 recorded on 30 Nov); Instagram 16 → 16; YouTube 10 → 12.
+- **Unlogged reels (not scored):** 29 Nov dog reel ("Send this to someone whose dog knows too much": IG 135 views, 3.5 s watched, 57.4 % skip; TikTok 217) and 30 Nov cow reel ("Send this to the one you'd pick": IG 143, 3.5 s, 60.8 % skip, 5 shares; TikTok 240 views, **9 shares**). Neither is in `log/published.json`.
+- TikTok `api`: every reel at 7 days+ has 217–1,956 TikTok views → no warning.
+
+| Video | Length | Role / slot | Window (age) | IG watch % | IG avg watch | IG views | 3-s skip | Eng/100 | TikTok views (avg watch) | YouTube views |
+|---|---|---|---|---|---|---|---|---|---|---|
+| lightning_vs_sun | 55.7 s | B2 variant, 20:30 | final (326 h) | 33.2 | 18.5 s | 422 | 38.8 | 4.03 | 448 | – |
+| dog_nose | 66.7 s | base, 20:30 | final (254 h) | 24.0 | 16.0 s | 187 | 54.6 | 3.74 | 330 (6.5 s) | 1,242 |
+| week_7_days | 80.0 s | base, 20:30 | final (206 h) | **33.8** | 27.0 s | **1,001** | 38.6 | 5.19 | 315 (13.7 s) | 1,163 |
+| knuckle_cracking | 69.4 s | B3, 23:30 | early (131 h) | **16.5** | 11.5 s | 155 | 57.9 | 3.23 | 258 (14.1 s) | 1,284 |
+| mars_red | 63.7 s | B3, 17:30 | early (113 h) | 23.8 | 15.2 s | 171 | 41.8 | 4.68 | 239 (10.3 s) | 1,245 |
+| apollo_vs_phone | 65.4 s | B3, 00:30 | early (83 h) | **32.9** | 21.5 s | **402** | **25.3** | 1.49 | 251 (**20.5 s**) | **79** |
+| ant_size | 62.4 s | B3, 14:00 | early (69 h) | 31.8 | 19.8 s | 162 | 34.7 | 2.47 | 217 (12.8 s) | 1,226 |
+| flamingo_pink | 61.9 s | B3, 23:30 | too early (35 h) | (30.2) | 18.7 s | 166 | 38.1 | 1.81 | 244 | – |
+| viking_horns | 69.5 s | B3, 00:30 | too early (10 h) | (26.4) | 18.3 s | 174 | 46.3 | 2.87 | – | – |
+
+Older reels unchanged since 30 Nov (all final; see snapshot). Eng/100 here is Instagram (likes+comments+saves+shares per 100 views).
+
+**Baseline** (last 5 base/control with final figures: wifi_bands, bone_vs_steel, first_thanksgiving, dog_nose, week_7_days — dog_nose and week_7_days replace vampire_bats and hottest_planet): IG watch % **29.5** (29.5, 21.7, 40.3, 24.0, 33.8), unchanged figure but different videos. Median IG views **1,001** (was 1,431), median 3-s skip **42.3 %** (was 40.7). All five went out at 20:30, so this is also the B3 reference.
+
+**Batch B2-length (short vs standard) — closed: failure.** 3 of 3 final: moon_earth_view 193 IG views (−80.7 %), overnight_charging 695 (−30.6 %), lightning_vs_sun 422 (−57.8 %) vs 1,001; against the 30 Nov baseline (1,431) it is −86.5 / −51.4 / −70.5. Failure needs 2 of 3 below −20 %: all three are, also without the confounded moon_earth_view. Skip was below the baseline in 2 of 3 (40.2, 38.8) but views did not follow. `standard` stays the length control (`length` → decided), rule written in `learned`, batch moved to `history`.
+
+**Batch B3-time-slots — now the running batch, 0 of 12 final.** Early reads, provisional (vs 20:30 baseline 1,001 views / 42.3 % skip):
+- 23:30 knuckle_cracking: 155 views (−84.5 %), skip 57.9 % (worse).
+- 17:30 mars_red: 171 (−82.9 %), skip 41.8 %.
+- 00:30 apollo_vs_phone: **402 (−59.8 %), skip 25.3 % (lowest the channel has had)**, but only 79 YouTube views.
+- 14:00 ant_size: 162 (−83.8 %), skip 34.7 %.
+- Not scored yet: flamingo_pink (23:30), viking_horns (00:30), liver_regrow (17:30, tonight).
+- **Caveat:** Instagram views dropped for nearly every reel since 26 Nov whatever the hour (dog_nose 187 at 20:30, the two unlogged reels 135–143, only week_7_days above 1,000), while the skip rate did not get worse. Against a baseline built on 3–28 Nov reels, every slot may end up "failing". The thresholds are not changed here; flagged to the owner.
+
+**Best / worst by watch % this week (early reads).** Best: apollo_vs_phone, 32.9 % of 65 s on Instagram and 31.3 % on TikTok (20.5 s, the best TikTok hold so far), with a 25.3 % skip. Worst: knuckle_cracking, 16.5 % of 69 s (11.5 s), 57.9 % skip — the `body` category again. Newly final: week_7_days best (33.8 % of 80 s), dog_nose worst (24.0 % of 67 s; 6.5 s on TikTok).
+
+**Scoreboard (reels of 1–6 Dec, 6 videos, ages 10–131 h; reference 2 Dec in brackets).**
+- 3-s skip (`IGRE30`) median: **40.0 %** (≈40 %): unchanged.
+- Instagram reach median: **139** (≈480): about 70 % lower.
+- Instagram average watch time: **17.5 s** mean (11.5–21.5 s).
+- (saves + shares + comments) per 100 IG views: **0.33** (0 saves, 3 shares, 1 comment on 1,230 views).
+- Comments per video, all networks: **1.7** (10 in 6 reels; 8 of them on mars_red, 6 on YouTube).
+- YouTube views per video: **1,236 median / 958 mean** over 4 reels (1,284, 1,245, 1,226 and 79) (≈1,100–1,250).
+- TikTok: 217–258 views per reel, 10.3–20.5 s average watch (217–448, 7–14 s).
+- No paid promo recorded this week.
+
+**Hypotheses (not rules):**
+- *Instagram distribution dropped account-wide around 26 Nov:* 9 of the last 10 reels (logged and unlogged) are at 135–402 IG views with normal or good skip rates. Not explained by hour, length or engine. Possible causes: the two unlogged "Send this…" reels, the Buffer switch for Instagram (24 Nov), or Instagram treating the posts differently. Two weeks of data; watch it.
+- *Skip rate no longer predicts reach on Instagram:* the "below ~42 % → 1,300+ views" rule held until 23 Nov; since then apollo_vs_phone (25.3 %), ant_size (34.7 %), flamingo_pink (38.1 %) and lightning_vs_sun (38.8 %) all stayed under 450.
+- *YouTube is the steadiest network:* 1,163–1,284 views for 5 of 6 Buffer reels within days. The exception is the 00:30 reel (79). One case, but it is the one time 00:30 has been measured on YouTube.
+- *00:30 may help Instagram and hurt YouTube* (apollo_vs_phone: best IG views and skip of the batch, worst YouTube). One reel; viking_horns (00:30) will tell.
+- *Shareable "Send this to…" posts get shares, not reach:* the cow reel had 9 TikTok shares in 240 views (more than any logged reel) but 3.5 s watched and 143 IG views.
+- *`body` keeps losing:* knuckle_cracking joins goosebumps and bone_vs_steel at the bottom (watch 13.8–21.7 %, skip 47–58 %). Three cases.
+- *TikTok followers come in jumps:* +28 on 22 Nov (Thanksgiving reel) and +39 on 30 Nov (no logged reel that day; the unlogged reels went out 29–30 Nov).
+- Remotion engine and `impact-v1` script rules apply to every December reel, so they cannot be told apart from the hour.
+
+**Changed:** `experiments.json` → B2-length closed as failure and moved to `history` (read of 2026-12-07 added); `length` → decided (control `standard`), rule added to `learned`; B3-time-slots promoted from `next_batch` to `batch` with its first read (early). `time_slots` testing, everything else fixed. Queue unchanged (next: B1b-hook-style).
+
+**Ask:** TikTok audience countries (monthly ask, TikTok Studio) — pending.
+
 ## 2026-11-30 — weekly review
 
 **Data.** 16 public reels (29 Oct – 28 Nov). Metricool for Instagram and TikTok views; **Buffer** (`get_post`, metrics updated 29 Nov) for the TikTok watch time and YouTube views of the two Buffer reels (dog_nose, week_7_days). `week_7_days` (28 Nov, base, Remotion) is 38 h old: stored, not scored. Snapshot: `growth/metrics/2026-11-30.json`.
