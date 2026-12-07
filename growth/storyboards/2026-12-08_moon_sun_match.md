@@ -6,14 +6,14 @@ Formato `versus` (Sol contra Luna, 3 rondas + giro), categoría espacio (`space`
 **Dato más fuerte (abre el vídeo):** el Sol es unas 400 veces más ancho que la Luna; en el fotograma 0 se ven los dos discos con la cifra, todavía sin explicar por qué en el cielo miden igual.
 **Formato al servicio de la historia:** el duelo no es predecible porque la tercera ronda es un empate y el «por qué» queda abierto hasta la frase 8.
 
-## 1. Guion (182 palabras; ≈70 s; tope 210)
+## 1. Guion (181 palabras; ≈70 s; tope 210)
 1. The Sun is 400 times wider than the Moon.
-2. Yet in our sky, they look the same size. So, Sun versus Moon, three rounds.
+2. Yet in our sky, they look the same size. So, Sun versus Moon, three rounds. But can the little one win a single round?
 3. Round one: weight. It would take about 27 million Moons to balance the Sun. Sun wins.
 4. Round two: heat. The Sun's surface is around 10,000 degrees Fahrenheit, about 5,500 Celsius. The Moon's sunny side peaks near 250. Sun again.
 5. Round three: size in the sky. Here it's a perfect tie, and a solar eclipse proves it.
 6. In a total eclipse, the Moon slides in and covers the Sun's bright disc almost exactly, leaving only its glowing outer halo.
-7. But how can something so small hide something so huge? It isn't an illusion, and the Moon isn't secretly bigger.
+7. But how can something so small hide something so huge?
 8. The answer is distance. The Sun is also about 400 times farther away, so the two cancel out.
 9. And it won't last. The Moon drifts about an inch and a half farther every year.
 10. Hundreds of millions of years from now, it will look too small, and total eclipses will end.
@@ -23,16 +23,17 @@ Formato `versus` (Sol contra Luna, 3 rondas + giro), categoría espacio (`space`
 **Puente de bucle:** sin punto final. Cierre: `loop` (antes, `mind_blown` implícito en 10). Momento para compartir: ninguno en el guion (el dato de la frase 10 es `shareable`; la petición va al pie si encaja).
 
 ## Revisión del guion (7/12)
+- **Cambio aprobado por la dueña (8/12):** giro nuevo en la frase 2 (segundos 8-12) y fuera «It isn't an illusion…» de la 7. El guion entero sigue sin marcar «aprobado».
 - Ganchos (tres formas): **«The Sun is 400 times wider than the Moon.»** (paradoja con la frase 2; elegido: cifra concreta que casi nadie sabe); «Every total eclipse is a cosmic accident.» (dato concreto, pero revela el giro); «The Moon is slowly losing its eclipses.» (descubrimiento; revela el final).
 - ¿Ya lo sabía? Aprende la cifra 400 y que, aun así, en el cielo miden igual: sí.
-- **No desvelar antes de la frase 8:** distance, far, farther, away, closer, near, perspective; ningún dibujo con la Luna más cerca que el Sol en una línea, ni regla de distancias, ni anillo de fuego. La respuesta empieza en la palabra 123 de 182 (67 %, pasa los dos tercios).
+- **No desvelar antes de la frase 8:** distance, far, farther, away, closer, near, perspective; ningún dibujo con la Luna más cerca que el Sol en una línea, ni regla de distancias, ni anillo de fuego. La respuesta empieza en la palabra 122 de 181 (67 %, pasa los dos tercios).
 - Enlaces: 2→3 «So», 3→4→5 rondas que suben hacia el empate, 5→6 «and … proves it», 6→7 «But how», 7→8 respuesta, 8→9 «And it won't last», 9→10 consecuencia, 10→11 «So». Sin listas sueltas.
 - Promesas: tres rondas anunciadas y cumplidas en orden; la pregunta de la frase 7 se responde en la 8.
 - Relleno: ninguno; «Sun again» es el marcador de la ronda.
 - Puentes: **«So every total eclipse is a lucky accident, because»** (elegido: comenta el último dato y lleva al gancho); «And all of that only happens because»; «Which is pure luck, since».
 - Cuentas: 1.392.000 km / 3.474 km = 400,7 (≈400). 149,6 M km / 384.400 km = 389 (≈400; «about»). Masa 1,989e30 / 7,342e22 kg = 2,71e7 (≈27 millones). 3,8 cm/año ≈ 1,5 pulgadas.
 - Dibujos: halo (corona) visible en el eclipse; los dos discos con tamaños relativos correctos en la ronda 1 (escala en código).
-- Lectura de extraño y longitud: 182 palabras, ≈70 s: sí.
+- Lectura de extraño y longitud: 181 palabras, ≈70 s: sí.
 
 ## 2. Verificación (verosimilitud 7/12; comprobar el día)
 - **400 veces más ancho y 400 veces más lejos:** NASA Space Place («How is the Sun completely blocked in an eclipse?»), Scientific American («Total solar eclipses are cosmic coincidences that won't last forever»), Sky at Night.

@@ -5,32 +5,33 @@ Formato `what_if` («¿y si enciendes una vela en la estación espacial?»), cat
 **Por qué se enviaría:** una llama redonda y azul, y llamas «frías» invisibles: asombra y se entiende sin saber física.
 **Dato más fuerte (abre el vídeo):** en el espacio la llama de una vela es una bola; el fotograma 0 enseña la vela con la bola azul junto a una vela normal.
 
-## 1. Guion (193 palabras; ≈74 s; tope 210)
+## 1. Guion (186 palabras; ≈72 s; tope 210)
 1. In space, a candle flame isn't a teardrop. It's a ball.
 2. So what if you lit one aboard the space station? Scientists have tried it, inside sealed chambers.
 3. In the first second, the flame puffs out into a round glowing bubble around the wick.
 4. Then it turns blue. On Earth, the yellow glow comes from tiny bits of hot soot, and up there far less of it forms.
 5. Next, it gets dim and slow. Fresh oxygen only drifts in, a little at a time, so the flame starves.
-6. And then the strangest part. In 2012, NASA saw drops of fuel keep burning after the flame seemed to go out.
+6. Yet in 2012, NASA saw drops of fuel keep burning after the flame seemed to go out.
 7. Scientists call them cool flames: invisible, and hundreds of degrees colder than a normal fire.
 8. So why does space reshape fire like this?
 9. Because on Earth, gravity shapes every flame. Hot gas is lighter, so heavier cool air sinks under it and pushes it up, into a teardrop, pulling fresh air in from below.
 10. In orbit, nothing feels heavier than anything else, so nothing rises.
-11. Which means the candle on your table is quietly drawing gravity for you. Take it away, and you'll see:
+11. Which means gravity is shaping the candle on your table. Take it away, and you'll see:
 → (bucle) «…take it away, and you'll see: / in space, a candle flame isn't a teardrop.»
 
 **Puente de bucle:** sin punto final (termina en dos puntos). Cierre: `real_life` (la vela de la mesa) + `loop`. Momento para compartir: ninguno en el guion (las llamas frías son `shareable`; petición, si acaso, en el pie).
 
 ## Revisión del guion (7/12)
+- **Cambio aprobado por la dueña (8/12):** fuera «And then the strangest part» y la frase 11 en lenguaje literal. El guion entero sigue sin marcar «aprobado».
 - Ganchos: **«In space, a candle flame isn't a teardrop.»** (rompe lo que todos dan por hecho; elegido); «NASA found flames that burn without being seen.» (descubrimiento; gasta el mejor giro al principio); «Fire on the space station grows round and blue.» (dato concreto, menos limpio).
 - ¿Ya lo sabía? Casi nadie ha visto una llama esférica: sí.
 - **No desvelar antes de la frase 9:** gravity, weightless, float, rises, heavy, lighter, buoyancy, «hot air goes up»; ningún astronauta flotando ni flechas de aire subiendo antes de la escena 9. La respuesta empieza en la palabra 133 de 193 (69 %).
-- Enlaces: 2→3 «In the first second», 3→4 «Then», 4→5 «Next», 5→6 «And then», 6→7 nombre, 7→8 «So why», 8→9 «Because», 9→10 contraste, 10→11 «Which means». Es la estructura temporal del `what_if` (primer segundo → después → largo plazo → lección).
+- Enlaces: 2→3 «In the first second», 3→4 «Then», 4→5 «Next», 5→6 «Yet», 6→7 nombre, 7→8 «So why», 8→9 «Because», 9→10 contraste, 10→11 «Which means». Es la estructura temporal del `what_if` (primer segundo → después → largo plazo → lección).
 - Promesas: la pregunta de la 8 se responde en 9-10.
 - Puentes: **«Take it away, and you'll see:»** (elegido); «So without that pull,»; «Remove it, and suddenly,».
 - Cuentas: llamas frías ≈500-800 °C menos… comprobar: NASA las sitúa en torno a 600 °C frente a ≈1.500 °C; «hundreds of degrees colder» se queda corto y seguro.
 - Dibujos: la bola azul alrededor de la mecha debe verse; el hollín, en código (puntitos amarillos).
-- Lectura de extraño y longitud: «soot» y «cool flames» se explican en la misma frase. 193 palabras, ≈74 s: sí.
+- Lectura de extraño y longitud: «soot» y «cool flames» se explican en la misma frase. 186 palabras, ≈72 s: sí.
 
 ## 2. Verificación (verosimilitud 7/12; comprobar el día)
 - **Llamas esféricas y azules en microgravedad; amarillo = hollín incandescente; menos hollín:** NASA SVS «Great Balls of Fire» y «Spherical Flames», NASA («Studying flames in microgravity…»).

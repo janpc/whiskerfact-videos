@@ -5,11 +5,11 @@ Formato `explainer` (misterio), categoría tecnología (`tech`), longitud están
 **Por qué se enviaría:** todo el mundo «sabe» que la palabra *bug* viene de la polilla; el giro (Edison ya la usaba 70 años antes y la nota era un chiste) se manda a cualquiera que programe.
 **Dato más fuerte (abre el vídeo):** una polilla de verdad sacada de un ordenador en 1947; el fotograma 0 enseña la polilla y el armario de relés.
 
-## 1. Guion (173 palabras; ≈67 s; tope 210)
+## 1. Guion (165 palabras; ≈64 s; tope 210)
 1. In 1947, engineers pulled a real moth from a computer.
 2. Not a laptop. The Harvard Mark Two, a machine that filled a room.
-3. Inside it, thousands of relays, little metal switches, clicked open and shut to do the maths.
-4. One day it kept getting answers wrong, so the team went hunting, panel by panel.
+3. But one day, it started getting answers wrong.
+4. So the team went hunting, panel by panel, through thousands of relays, little metal switches.
 5. In relay number seventy, they found it: a moth, stuck between the contacts.
 6. So they did what careful scientists do. They taped it into the logbook.
 7. Computer pioneer Grace Hopper, who worked on that machine, loved telling the story for decades.
@@ -23,15 +23,16 @@ Formato `explainer` (misterio), categoría tecnología (`tech`), longitud están
 **Puente de bucle:** sin punto final. Cierre: `loop`. Personalidad `light`: «what careful scientists do» es el único toque. Momento para compartir: ninguno en el guion.
 
 ## Revisión del guion (7/12)
+- **Cambio aprobado por la dueña (8/12):** frases 3 y 4 reordenadas para que el problema llegue a los 8-12 s. El guion entero sigue sin marcar «aprobado».
 - Ganchos: **«In 1947, engineers pulled a real moth from a computer.»** (dato concreto inesperado; elegido); «The first computer bug wasn't the first bug.» (rompe lo que se cree, pero revela la respuesta); «A moth is taped inside a Smithsonian logbook.» (secreto de algo conocido, menos concreto).
 - ¿Ya lo sabía? Muchos han oído la anécdota de la polilla; lo nuevo es la imagen concreta (relé 70, cinta adhesiva) y, sobre todo, el giro final. Riesgo conocido: parte del público cree saber la respuesta, y eso es justo lo que se rompe en la frase 10.
-- **No desvelar antes de la frase 10:** Edison, 1878, «already», «older», «before computers», «the word existed», «joke»; ninguna bombilla ni carta antigua antes de la escena 10. La respuesta empieza en la palabra 127 de 173 (73 %).
+- **No desvelar antes de la frase 10:** Edison, 1878, «already», «older», «before computers», «the word existed», «joke»; ninguna bombilla ni carta antigua antes de la escena 10. La respuesta empieza en la palabra 118 de 165 (72 %).
 - Enlaces: 2→3 «Inside it», 3→4 «One day … so», 4→5 hallazgo, 5→6 «So», 6→7→8 «And next to», 8→9 pista, 9→10 «Because», 10→11 «So», 11→12 «And». La frase 7 (Hopper) cuenta por qué la historia se hizo famosa: se queda solo si el día sigue verificada; si no, se corta.
 - Promesas: la pregunta de la 9 se responde en la 10.
 - Puentes: **«And the joke only works because»** (elegido); «Edison would have laughed, because»; «So it's funny, and true, that».
 - Cuentas: 1947 − 1878 = 69 años → «almost seventy years earlier».
 - Dibujos: la polilla atrapada entre contactos y pegada con cinta deben verse; la página sin texto legible (la frase va en la capa de texto).
-- Lectura de extraño y longitud: «relays» se explica en la misma frase. 173 palabras, ≈67 s: sí.
+- Lectura de extraño y longitud: «relays» se explica en la misma frase. 165 palabras, ≈64 s: sí.
 
 ## 2. Verificación (verosimilitud 7/12; comprobar el día)
 - **9/9/1947, polilla en el relé 70 del panel F del Harvard Mark II; nota «First actual case of bug being found»:** Smithsonian NMAH (objeto nmah_334663), Computer History Museum («This day in history, September 9»), Naval History and Heritage Command.
@@ -45,8 +46,8 @@ Formato `explainer` (misterio), categoría tecnología (`tech`), longitud están
 |---|---|---|---|---|
 | HOOK | 1 | Portada con rayos de tecnología: polilla grande delante del armario de relés; título REAL / BUG, sub «Inside a 1947 computer» | `bug_w50:moth; bug_w50:mark_ii_computer` | La polilla bate las alas a 0,2 s |
 | 2 | 2 | Portátil que sale tachado; entra el Mark II enorme | `wifi_objects:laptop; bug_w50:mark_ii_computer` | Barrido lateral con los dos a la vez |
-| 3 | 3 | Relé grande en primer plano; clic abierto/cerrado (código) | `bug_w50:relay_switch` | El contacto sube y baja con sonido de clic |
-| 4 | 4 | Lupa recorriendo paneles; «2+2=5» en código | `bone_steel_items:magnifier; bug_w50:mark_ii_computer` | La lupa avanza panel a panel |
+| 3 | 3 | El Mark II con «2+2=5» en código | `bug_w50:mark_ii_computer` | El «5» entra con golpe |
+| 4 | 4 | Lupa recorriendo paneles; relé en primer plano, clic abierto/cerrado (código) | `bone_steel_items:magnifier; bug_w50:relay_switch` | La lupa avanza y el contacto sube y baja |
 | 5 | 5 | Relé con la polilla atrapada; rótulo «Relay 70» | `bug_w50:relay_switch; bug_w50:moth` | Zoom logarítmico hasta la polilla |
 | 6 | 6 | Libro de registro abierto con la polilla pegada | `bug_w50:taped_logbook` | La cinta se pega con golpe |
 | 7 | 7 | Retrato en medallón de Grace Hopper (dibujo de la científica de la biblioteca como figura genérica, sin parecido) junto al Mark II | `scientist:talk; bug_w50:mark_ii_computer` | Entra en `Medallion` |
