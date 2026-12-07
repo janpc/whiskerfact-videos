@@ -7,7 +7,7 @@
   "date": "2026-11-23",
   "note": "dicho por la dueña tras ampliar a Creator; renueva el 23/12; antes de las hojas B (918 v1 descartada + 918 v2 + 609 edición fallida)"
  },
- "estimated_balance": 98610,
+ "estimated_balance": 97665,
  "warn_below": 8000,
  "image_budget_month": 4000,
  "costs_estimate": {
@@ -373,6 +373,13 @@
    "what": "voice (eleven_v4, Brad, 1 take)",
    "credits": 911,
    "note": "flow Q4RWsQia6pHRGabsab5B, node 1Zbh9okYZL8xic6T0dOw, session FGVuLqZ3v0679jRt8MIP, generation kzIvJ4eYYTz7leurt1yh"
+  },
+  {
+   "date": "2026-12-07",
+   "slug": "liver_regrow",
+   "what": "music (video-to-music, 1 generation)",
+   "credits": 945,
+   "note": "flow Q4RWsQia6pHRGabsab5B, node lQZMBhv4biB0GjjSUCd5, session 7xYa8aITP33PAbeTuFzp, generation Z92w61Y7zff1Fh3ulE3P"
   }
  ],
  "renewal_day": 30,
