@@ -1140,7 +1140,8 @@
   "poses": {
    "elephant": "heart_w50/elephant.png",
    "blue_whale": "heart_w50/blue_whale.png",
-   "bathroom_scale": "heart_w50/bathroom_scale.png"
+   "bathroom_scale": "heart_w50/bathroom_scale.png",
+   "paperclip": "heart_w50/paperclip.png"
   },
   "tags": [
    "animal",
@@ -1148,6 +1149,57 @@
    "illustration",
    "nature",
    "object"
+  ],
+  "source": "elevenlabs"
+ },
+ "ok_w50": {
+  "poses": {
+   "boston_street": "ok_w50/boston_street.png",
+   "printing_press": "ok_w50/printing_press.png",
+   "top_hat": "ok_w50/top_hat.png",
+   "campaign_flag": "ok_w50/campaign_flag.png",
+   "telegraph_key": "ok_w50/telegraph_key.png",
+   "quill_inkwell": "ok_w50/quill_inkwell.png"
+  },
+  "tags": [
+   "1800s",
+   "history",
+   "illustration",
+   "language",
+   "object"
+  ],
+  "source": "elevenlabs"
+ },
+ "headheat_w50": {
+  "poses": {
+   "arctic_suit": "headheat_w50/arctic_suit.png",
+   "field_manual": "headheat_w50/field_manual.png",
+   "winter_hat": "headheat_w50/winter_hat.png",
+   "ice_water_tank": "headheat_w50/ice_water_tank.png"
+  },
+  "tags": [
+   "body",
+   "cold",
+   "illustration",
+   "object",
+   "winter"
+  ],
+  "source": "elevenlabs"
+ },
+ "smell_w50": {
+  "poses": {
+   "airlock_hatch": "smell_w50/airlock_hatch.png",
+   "seared_steak": "smell_w50/seared_steak.png",
+   "rose": "smell_w50/rose.png",
+   "welding_torch": "smell_w50/welding_torch.png",
+   "perfume_bottle": "smell_w50/perfume_bottle.png"
+  },
+  "tags": [
+   "astronaut",
+   "illustration",
+   "object",
+   "smell",
+   "space"
   ],
   "source": "elevenlabs"
  }
