@@ -16,6 +16,8 @@ EXTRA_PHONES = {   # pronunciaciones de nombres propios que no están en cmudict
     "wildfowl": "W AY L D F AW L", "winslow": "W IH N Z L OW",
     "n321": "TH R IY HH AH N D R AH D T W EH N T IY W AH N", "n1793": "S EH V AH N T IY N N AY N T IY TH R IY",
     "n1806": "EY T IY N OW S IH K S", "tenday": "T EH N D EY", "eightday": "EY T D EY", "tenhour": "T EH N AW ER",
+    "n400": "F AO R HH AH N D R AH D", "n27": "T W EH N T IY S EH V AH N", "n10000": "T EH N TH AW Z AH N D",
+    "n5500": "F AY V TH AW Z AH N D F AY V HH AH N D R AH D", "n250": "T UW HH AH N D R AH D F IH F T IY",
     "skywatchers": "S K AY W AA CH ER Z", "martes": "M AA R T EH S", "viernes": "V Y EH R N EH S",
 }
 LETTER = {"a": "AE", "b": "B", "c": "K", "d": "D", "e": "EH", "f": "F", "g": "G", "h": "HH", "i": "IH", "j": "JH", "k": "K",
