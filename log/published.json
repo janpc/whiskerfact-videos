@@ -1780,5 +1780,99 @@
    "youtube": "sent https://www.youtube.com/shorts/dCw4tabGMO8",
    "note": "safety net in the 8/12 nightly run"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "category": "space",
+  "slug": "moon_sun_match",
+  "title": "The Sun is 400 times wider than the Moon.",
+  "hook": "The Sun is 400 times wider than the Moon.",
+  "sources": [
+   "https://spaceplace.nasa.gov/total-solar-eclipse/en/",
+   "https://www.skyatnightmagazine.com/space-science/sun-vs-moon-size",
+   "https://eos.org/features/the-end-of-the-eclipse",
+   "https://skyandtelescope.com/astronomy-resources/astronomy-questions-answers/when-will-the-last-total-solar-eclipse-occur",
+   "https://science.nasa.gov/sun/facts",
+   "https://britannica.com/science/How-Hot-Is-the-Sun",
+   "https://science.nasa.gov/moon/weather-on-the-moon",
+   "https://www.esa.int/ESA_Multimedia/Images/2021/09/Moon_facts_Temperature",
+   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+   "https://pressbooks.online.ucf.edu/osuniversityphysics3/back-matter/astronomical-data/",
+   "https://iya.cfa.harvard.edu/Enlarged_images/total_solar_eclipse.php",
+   "https://www.nesdis.noaa.gov/our-environment/optical-phenomena/solar-eclipse/total-solar-eclipse"
+  ],
+  "buffer_post_ids": {
+   "tiktok": "6b174c718a5d25057648e1b8",
+   "instagram": "6b174c7200ca2cb88c3c7188",
+   "youtube": "6b174c7247d203cbe2c7e06b"
+  },
+  "scheduled": "2026-12-08T14:00:00+01:00",
+  "duration_s": 72.9,
+  "pinned_comment": "Did you know the Sun and Moon match by pure coincidence? Yes or no 👇",
+  "qa": {
+   "fails": 0,
+   "warns": 2
+  },
+  "variants": {
+   "time_slot": "14:00",
+   "hook_style": "statement",
+   "caption_style": "teaser",
+   "format": "versus",
+   "personality": "light",
+   "cta": "🐱 Follow for more curious facts.",
+   "closing": "loop",
+   "tiktok_mode": "api",
+   "look": {
+    "custom": [
+     "space_cover_rays",
+     "dusk_hills",
+     "split_sun_moon",
+     "teal_card_scale",
+     "heat_red_spot",
+     "sun_heat_spot",
+     "lunar_ground_night",
+     "indigo_pink_twilight",
+     "night_hills_eclipse_card",
+     "magenta_spot",
+     "blueprint_grid",
+     "deep_space_stars",
+     "sunset_dunes_ring_card"
+    ],
+    "wow": [
+     "moon_grows_to_match",
+     "moons_rain_on_scale",
+     "score_pop",
+     "thermo_rise",
+     "disc_snap_tie",
+     "moon_slides_eclipse_halo",
+     "log_zoom_out_cones",
+     "moon_drift_tape",
+     "ring_widen_dim",
+     "two_numbers_loop"
+    ],
+    "card": true
+   },
+   "share_ask": "none",
+   "length": "standard",
+   "script_rules": "impact-v1",
+   "experiment": {
+    "batch": "B3-time-slots",
+    "test": "time_slots",
+    "option": "14:00",
+    "role": "variant"
+   },
+   "loop_join": "So every total eclipse hangs on two matching numbers. First: the Sun is 400 times wider than the Moon.",
+   "slop_check": "notas finales: gancho 7, legibilidad 7, movimiento 7, variedad 8, marca 7, sincronía 7. 'No' en la hoja: 0. Cambios: glifo '×' sin soporte en Londrina (salía como caja) -> 'x' en etiquetas; Sol en el plato y Luna sobre el Sol marcados como superposición intencionada; etiqueta 'ROUND 3' acortada a 3 palabras",
+   "music_style": "ElevenLabs video-to-music: playful cosmic pizzicato/mallets/synth arps, awed pad at the eclipse",
+   "voice_tempo": 1.07,
+   "quality_changes": [
+    "first_second_rule",
+    "share_rule",
+    "niche_hashtags"
+   ],
+   "engine": "remotion"
+  },
+  "note": "Ejecución nocturna automática. Plan semanal (versus, space) con storyboard (sin marcar «aprobado»; giro de la frase 2 aprobado por la dueña el 8/12). Guion 191 palabras (standard). Cambios por verificación y revisor independiente (ronda 1, 4 puntos; ronda 2 sin puntos): s2 'look the same size' -> 'look about the same size'; s4 'surface' -> 'visible surface' y '250' -> '250 Fahrenheit'; s5 'perfect tie' -> 'near-perfect tie' (el tamaño aparente varía: hay eclipses anulares); s6 'leaving only its glowing outer halo' -> 'leaving its glowing outer halo in view'; s8 'cancel out' -> 'nearly cancel out'; s10 'will end' -> 'it will look too small far more often, and total eclipses will die out' (ya hay eclipses anulares hoy; los totales empiezan a fallar en ~620 M años y el último en ~1.200 M); puente nuevo: 'So every total eclipse is a lucky accident, because' (causa incompleta: no basta con ser 400 veces más ancho) -> 'So every total eclipse hangs on two matching numbers. First:'. Primera frase intacta; respuesta 'distance' en la palabra 129/191 (67 %). Voz: toma bruta 82,1 s -> 72,3 s con tighten.py; números añadidos a EXTRA_PHONES de align.py. Música de ElevenLabs (72,9 s). Red de seguridad: liver_regrow comprobado (enviado en las 3 redes). Pasos 8b/8c: ver campos check_task / pinned_task."
  }
 ]
