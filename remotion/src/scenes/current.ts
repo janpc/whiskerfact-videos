@@ -1,1 +1,1 @@
-export * from './moon_sun_match';
+export * from './computer_bug';
