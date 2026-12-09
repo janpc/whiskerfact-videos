@@ -1881,5 +1881,93 @@
    "youtube": "sent https://www.youtube.com/shorts/6SWjFVOmFLk",
    "by": "red de seguridad (ejecución nocturna 9/12)"
   }
+ },
+ {
+  "date": "2026-12-09",
+  "category": "tech",
+  "slug": "computer_bug",
+  "title": "In 1947, engineers pulled a real moth from a computer.",
+  "hook": "In 1947, engineers pulled a real moth from a computer.",
+  "sources": [
+   "https://www.si.edu/object/log-book-computer-bug:nmah_334663",
+   "https://www.computerhistory.org/tdih/September/9/",
+   "https://daily.jstor.org/the-bug-in-the-computer-bug-story",
+   "https://spectrum.ieee.org/did-you-know-edison-coined-the-term-bug",
+   "https://americanheritage.com/historic-bug",
+   "https://en.wikipedia.org/wiki/Harvard_Mark_II",
+   "https://www.ams.org/mcom/1947-02-018/S0025-5718-47-99592-6/S0025-5718-47-99592-6.pdf",
+   "https://en.wikipedia.org/wiki/Relay",
+   "https://technav.ieee.org/topic/relay/",
+   "https://www.computinghistory.org.uk/det/5927/First-computer-bug-is-found/"
+  ],
+  "buffer_post_ids": {
+   "tiktok": "6b189a55b49ffbcc705cb3d2",
+   "instagram": "6b189a5da02a31f15ad20edf",
+   "youtube": "6b189a5edb94c08c06d4e53a"
+  },
+  "scheduled": "2026-12-09T23:30:00+01:00",
+  "duration_s": 64.0,
+  "pinned_comment": "Did you know engineers called glitches 'bugs' long before this moth? Yes or no 👇",
+  "qa": {
+   "fails": 0,
+   "warns": 0
+  },
+  "variants": {
+   "time_slot": "23:30",
+   "hook_style": "statement",
+   "caption_style": "teaser",
+   "format": "explainer",
+   "personality": "light",
+   "cta": "💾 Save this for your next trivia night.",
+   "closing": "loop",
+   "tiktok_mode": "api",
+   "look": {
+    "custom": [
+     "tech_cover_rays",
+     "teal_office_floor",
+     "red_warning_stripes",
+     "teal_spot",
+     "grey_metal_spot",
+     "wood_desk",
+     "navy_rings",
+     "chalk_green",
+     "magenta_spot",
+     "orange_spot",
+     "sepia_lamp",
+     "museum_gallery"
+    ],
+    "wow": [
+     "moth_wing_flap",
+     "laptop_out_mark_ii_in",
+     "error_five_shake",
+     "magnifier_sweep_relay_click",
+     "log_zoom_moth_relay70",
+     "tape_flash",
+     "speech_bubbles_moth",
+     "handwritten_note",
+     "actual_underline",
+     "bulb_glow_1878",
+     "moth_crossed_to_pedestal_spotlight"
+    ],
+    "card": false
+   },
+   "share_ask": "none",
+   "length": "standard",
+   "script_rules": "impact-v1",
+   "experiment": {
+    "batch": "B3-time-slots",
+    "test": "time_slots",
+    "option": "23:30",
+    "role": "variant"
+   },
+   "loop_join": "And that wink only works because in 1947, engineers pulled a real moth from a computer.",
+   "engine": "remotion",
+   "quality_changes": [
+    "first_second_rule",
+    "share_rule",
+    "niche_hashtags"
+   ]
+  },
+  "note": "Ejecución nocturna automática. Completando…"
  }
 ]
