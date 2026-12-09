@@ -1966,8 +1966,11 @@
     "first_second_rule",
     "share_rule",
     "niche_hashtags"
-   ]
+   ],
+   "slop_check": "notas finales: gancho 7, legibilidad 7, movimiento 7, variedad 7, marca 7, sincronía 7. 'No' en la hoja: 0. Cambios: barrido portátil->Mark II sin salir del borde (FAIL del comprobador), '5' de 2+2=5 y etiquetas adelantadas para que duren ≥1,5 s, polilla y armario del gancho más grandes; página izquierda del logbook tapada con página rayada en código (el sprite traía garabatos que parecían texto inventado)",
+   "music_style": "ElevenLabs video-to-music: retro-tech detective, pizzicato/vibraphone/upright bass; la pista salió de 57,9 s y se alargó a 66 s con un fundido de 2 s repitiendo el tramo 30-40 s",
+   "voice_tempo": 1.07
   },
-  "note": "Ejecución nocturna automática. Completando…"
+  "note": "Ejecución nocturna automática. Plan semanal (explainer, tech) con storyboard (sin marcar «aprobado»; reorden de frases 3-4 aprobado por la dueña el 8/12). Guion 174 palabras (standard); revelación 'Because engineers already called glitches bugs' en la palabra 125/174 (72 %). Primera frase y posición de la revelación intactas. Cambios por verificación: s2 'a machine that filled a room' -> 'a giant early computer built for the US Navy' (tamaño de sala con una sola fuente); s3-4 'started getting answers wrong' / 'panel by panel, through thousands of relays' -> 'one day in September' / 'hunting through its relays, little metal switches that click open and shut' (sin dos fuentes para el número de relés); s6 'careful scientists' -> 'careful engineers'; s7 'loved telling the story for decades' -> 'later made the story famous in her talks'. Revisor independiente ronda 1 (3 puntos): 'stopped working' -> 'started making errors'; 'It was a perfect joke' -> 'The note was a wink' (interpretación, no hecho) y puente 'And the joke only works because' -> 'And that wink only works because'; 'Even Thomas Edison' (para no presentarlo como inventor de la palabra). Ronda 2 sin puntos. Escena 7: sin retrato de Grace Hopper (alternativa del storyboard: Mark II con su nombre y bocadillos con la polilla). Voz: toma bruta 71,9 s -> 63,4 s con tighten.py; '1947' y '1878' añadidos a EXTRA_PHONES. Música de ElevenLabs alargada (ver music_style). Vídeo 64,0 s. Red de seguridad: moon_sun_match comprobado (enviado en las 3 redes). Pasos 8b/8c: create_trigger rechazado en la ejecución nocturna (requiere aprobación de la dueña); la comprobación la hará la red de seguridad de la próxima noche y el comentario fijado va en la notificación. Limpieza: borrados los mp4 del 1/12 (enviados en las 3 redes)."
  }
 ]
