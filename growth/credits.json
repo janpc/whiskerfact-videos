@@ -7,7 +7,7 @@
   "date": "2026-11-23",
   "note": "dicho por la dueña tras ampliar a Creator; renueva el 23/12; antes de las hojas B (918 v1 descartada + 918 v2 + 609 edición fallida)"
  },
- "estimated_balance": 91772,
+ "estimated_balance": 90646,
  "warn_below": 8000,
  "image_budget_month": 4000,
  "costs_estimate": {
@@ -418,6 +418,12 @@
    "slug": "computer_bug",
    "what": "music video-to-music (flow Q4RWsQia6pHRGabsab5B, node Re1ljiQIWjzZYpSp1N0i, session 8dV9oBGVAhtlQgKBKV1N)",
    "credits": 958
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "space_flame",
+   "what": "voice Brad eleven_v4 (flow Q4RWsQia6pHRGabsab5B, node XmWJs9Crg87uN21hLn7o, session Wd8OJiRV4cL09KTMGTja)",
+   "credits": 1126
   }
  ],
  "renewal_day": 30,
