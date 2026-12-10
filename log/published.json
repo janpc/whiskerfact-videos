@@ -1979,5 +1979,63 @@
    "youtube": "sent https://www.youtube.com/shorts/6R4AO8wRh_Y",
    "by": "red de seguridad (ejecución nocturna 10/12)"
   }
+ },
+ {
+  "date": "2026-12-10",
+  "category": "science",
+  "slug": "space_flame",
+  "title": "In space, a candle flame isn't a teardrop. It's almost round.",
+  "hook": "In space, a candle flame isn't a teardrop. It's almost round.",
+  "sources": [
+   "https://www.nasa.gov/image-article/candle-flame-1g-vs-microgravity/",
+   "https://science.nasa.gov/svs/spherical-flames/",
+   "https://svs.gsfc.nasa.gov/11318",
+   "https://corpora.tika.apache.org/base/docs/govdocs1/362/362761.html",
+   "https://www.nasa.gov/image-feature/studying-flames-in-microgravity",
+   "https://www.scientificamerican.com/article/how-does-a-flame-behave-i/",
+   "https://www.nasa.gov/mission_pages/station/research/news/Cool_Flames_First_for_ISS",
+   "https://eng.umd.edu/news/story/unusual-cool-flames-discovered-aboard-international-space-station",
+   "https://today.ucsd.edu/story/researchers_discover_cool_burning_flames_in_space_that_could_lead_to_better",
+   "https://www.candles.org/candle-science"
+  ],
+  "buffer_post_ids": {
+   "tiktok": "6b19ed16d456f1c6e62db0e4",
+   "instagram": "6b19ed1de63d8e6a1bcda0e2",
+   "youtube": "6b19ed1effb6fd582ec5e915"
+  },
+  "scheduled": "2026-12-10T17:30:00+01:00",
+  "duration_s": 70.9,
+  "pinned_comment": "Have you ever seen a blue, round candle flame? Yes or no 👇",
+  "qa": {
+   "fails": 0,
+   "warns": 1
+  },
+  "variants": {
+   "time_slot": "17:30",
+   "hook_style": "statement",
+   "caption_style": "teaser",
+   "format": "what_if",
+   "personality": "light",
+   "cta": "👇 Tag someone who needs to know this.",
+   "closing": "loop (real_life)",
+   "tiktok_mode": "api",
+   "share_ask": "caption",
+   "length": "standard",
+   "script_rules": "impact-v1",
+   "experiment": {
+    "batch": "B3-time-slots",
+    "test": "time_slots",
+    "option": "17:30",
+    "role": "variant"
+   },
+   "loop_join": "Take it away, and you'll see: in space, a candle flame isn't a teardrop.",
+   "engine": "remotion",
+   "quality_changes": [
+    "first_second_rule",
+    "share_rule",
+    "niche_hashtags"
+   ]
+  },
+  "note": "(en curso) posts creados en Buffer; se completa en el paso 9."
  }
 ]
