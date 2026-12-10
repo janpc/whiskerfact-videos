@@ -16,7 +16,7 @@ Script: 204 words after review. Answer («gravity shapes the flame») starts at 
 | 10 | In orbit, everything falls together, weightless, so hot gas doesn't rise and cool air doesn't sink. | "neither buoyancy nor convection occur in a zero-gravity environment such as space" https://www.scientificamerican.com/article/how-does-a-flame-behave-i/ | "Without gravity, there's no 'up' direction for warm air to rise and create a convection current." https://www.candles.org/candle-science | yes |
 | 11 | Which means gravity is shaping the candle flame on your table right now. Take it away, and you'll see: | Same as 9 (NASA 1g: teardrop from gravity-driven convection) | candles.org (as 9) | yes (bridge) |
 
-shareable: cool flames (sentence 7) is curious, but no share line fits the story: share ask goes nowhere in the script; caption uses Follow/Save.
+shareable: yes, sentence 7 (cool flames). No share line fits the story, so the one share ask goes in the caption («Tag someone»).
 
 Independent reviewer, round 1: 3 points (s1 'a ball' -> 'almost round': flame settles to nearly hemispherical; s4 the 8-10 s timing is from the Shuttle only (on Mir yellow lasted minutes) -> 'On the space shuttle, it turned blue within about ten seconds'; s10 orbit still has gravity, buoyancy vanishes because everything falls together). All applied.
 Independent reviewer, round 2: no open points.
