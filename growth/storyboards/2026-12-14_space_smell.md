@@ -1,13 +1,15 @@
-# Guion visual: «Astronauts come back from spacewalks smelling something strange.» (14/12/2026)
+# Guion visual: «Never sniff an Apollo or Shuttle spacesuit before this.» (14/12/2026)
 
 Formato `quiz` (¿a qué huele el espacio?), categoría espacio (`space`), longitud estándar (control), rol **`base`** (fuera de la tanda B3), hora 20:30 de Madrid (14:30 NY). Reglas de impacto `impact-v1`; regla 5b (afirmación primero, «Pop quiz» después). Escrito por el plan semanal del 7/12/2026 (sin aprobar). **Se renderiza en la noche del domingo 13 al lunes 14**, antes del siguiente plan semanal.
 
 **Por qué se enviaría:** «el espacio huele a filete a la plancha» es raro, divertido y verificable.
 **Dato más fuerte (abre el vídeo):** los astronautas vuelven de los paseos espaciales oliendo algo raro; el fotograma 0 enseña al astronauta oliendo su guante, sin pista de a qué.
 
+**Gancho y puente cambiados el 11/12 (aprobado por la dueña): prueba hookscore ≥90 (ver FACTORY.md). No cambiarlos en el render salvo que falle la verificación. Sustituyen a las líneas «Ganchos» y «Puentes» de la revisión del 7/12. Anotar `quality_changes: ["hookscore_90"]` en `variants`.**
+
 ## 1. Guion (174 palabras; ≈67 s; tope 210)
-1. Astronauts come back from spacewalks smelling something strange.
-2. So what does space smell like? Pop quiz. A: roses. B: seared steak. C: nothing at all. Comment your answer before I tell you.
+1. Never sniff an Apollo or Shuttle spacesuit before this.
+2. Astronauts come back from spacewalks smelling something strange. So what does space smell like? Pop quiz. A: roses. B: seared steak. C: nothing at all. Comment your answer before I tell you.
 3. First, a problem. Nobody can sniff space directly: the suit is sealed, and space has almost no air to carry a smell.
 4. So the clue shows up later, in the airlock, the little room where astronauts climb back inside.
 5. Once the hatch shuts and air rushes back in, they take off their helmets, and the smell is clinging to their suits and tools.
@@ -16,8 +18,8 @@ Formato `quiz` (¿a qué huele el espacio?), categoría espacio (`space`), longi
 8. So what do astronauts say it smells like?
 9. It's B. They describe seared steak, hot metal and welding fumes.
 10. And on the Moon, Apollo astronauts said the dust smelled like spent gunpowder.
-11. So nobody can sniff it out there, and yet
-→ (bucle) «…so nobody can sniff it out there, and yet / astronauts come back from spacewalks smelling something strange.»
+11. So take it from the crews:
+→ (bucle) «…so take it from the crews: / never sniff an Apollo or Shuttle spacesuit before this.»
 
 **Puente de bucle:** sin punto final. Cierre: `bonus` (polvo lunar) + `loop`. Momento para compartir: ninguno en el guion. Ask de comentarios: el del propio quiz (frase 2).
 

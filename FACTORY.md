@@ -106,6 +106,15 @@ All public-facing content is in **English**. **The video engine is Remotion (`re
 3. **New turn at 8-12 s:** the link test (self-check 4) still applies, and one «but» turn that opens a new question lands between seconds 8 and 12.
 4. **Frame 0 like the first sentence:** look at frame 0 alone, without sound. The image by itself must make someone stop and show the topic, without giving away the answer.
 
+#### Test in progress: hooks scoring 90+ (started 11/12/2026, asked by the owner)
+**Reels:** 12, 13, 14, 15, 16 and 17/12 (six). **Question:** does a hook that scores 90 or more on `factory/hookscore/hookscore.py` lower the Instagram 3 s skip rate (Metricool `IGRE30`)?
+- Before closing the storyboard, score the first sentence: `python3 factory/hookscore/hookscore.py --hook "..."`. It must reach 90.
+- Impact rules still prevail (nothing given away, true, at most 10 words). Never trade accuracy for points.
+- Vary the shape: no two in a row alike, and do not keep opening with «Stop».
+- Write the score in the storyboard and add `"hookscore_90"` to `variants.quality_changes`.
+- **Reading:** 7-day figures against the usual skip rate (about 40%). If it does not clearly drop, stop using the score.
+- Known limits: on 26 past reels the score did not predict skip rate (rank correlation -0.03), and it wrongly penalises hooks that start with «You» or «Your».
+
 #### Narration must not sound like AI (approved by the owner on 7/12/2026; same scope as above)
 1. **Concrete over general:** an instance, a number or a mechanism instead of a category.
 2. **No hollow reframe:** no «it's not X, it's Y» (or knocking down a frame nobody raised) when what follows is vague.
