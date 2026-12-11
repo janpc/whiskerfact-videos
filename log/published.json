@@ -2079,5 +2079,106 @@
    "youtube": "sent https://www.youtube.com/shorts/I4LMuFYJcmQ",
    "by": "red de seguridad (ejecución nocturna 11/12)"
   }
+ },
+ {
+  "date": "2026-12-11",
+  "category": "nature",
+  "slug": "heartbeats",
+  "title": "A mouse's heart beats about 600 times a minute.",
+  "hook": "A mouse's heart beats about 600 times a minute.",
+  "sources": [
+   "https://ebsco.com/research-starters/anatomy-and-physiology/metabolic-rates-animals",
+   "https://www.merckvetmanual.com/multimedia/table/resting-heart-rates",
+   "https://www.ucl.ac.uk/culture-online/creating-aspirations-grant-museum-takeover/visit-museum/7-elephant-heart",
+   "https://www.sanparks.org/conservation/parks/kruger/letaba-elephant-hall/about-elephants/african-elephant-biology",
+   "https://animaldiversity.org/accounts/Mus_musculus",
+   "https://www.msdvetmanual.com/all-other-pets/mice/description-and-physical-characteristics-of-mice",
+   "https://www.elephantvoices.org/a-long-life",
+   "https://animaldiversity.org/accounts/Loxodonta_africana/",
+   "https://seaworld.org/animals/all-about/elephants/characteristics/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6708213/table/Tab1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6470758/table/ijms-20-01273-t001",
+   "https://mathsisfun.com/measure/metric-mass.html",
+   "https://kids.kiddle.co/Grams",
+   "https://www.open.edu/openlearn/nature-environment/natural-history/studying-mammals-the-insect-hunters/content-section-5.3",
+   "https://www.eurekalert.org/news-releases/700080",
+   "https://scripps.ucsd.edu/node/4601"
+  ],
+  "buffer_post_ids": {
+   "tiktok": "6b1b3f301f13833596bba012",
+   "instagram": "6b1b3f38ffb008d7258c1339",
+   "youtube": "6b1b3f39ffb008d7258c133a"
+  },
+  "scheduled": "2026-12-12T00:30:00+01:00",
+  "duration_s": 70.3,
+  "pinned_comment": "Did you know a mouse's heart beats that fast? Yes or no 👇",
+  "qa": {
+   "fails": 0,
+   "warns": 3
+  },
+  "variants": {
+   "time_slot": "00:30",
+   "hook_style": "statement",
+   "caption_style": "teaser",
+   "format": "versus",
+   "personality": "light",
+   "cta": "🐱 Follow for more curious facts.",
+   "closing": "loop",
+   "tiktok_mode": "api",
+   "share_ask": "none",
+   "length": "standard",
+   "script_rules": "impact-v1",
+   "experiment": {
+    "batch": "B3-time-slots",
+    "test": "time_slots",
+    "option": "00:30",
+    "role": "variant"
+   },
+   "loop_join": "That's why the smallest hearts live fastest: a mouse's heart beats about 600 times a minute.",
+   "engine": "remotion",
+   "quality_changes": [
+    "first_second_rule",
+    "share_rule",
+    "niche_hashtags"
+   ],
+   "look": {
+    "custom": [
+     "nature_cover_rays",
+     "sunset_dunes",
+     "split_orange_blue",
+     "crimson_spot",
+     "party_pink_bunting",
+     "dawn_forest",
+     "teal_lab_lines",
+     "chalkboard_frame",
+     "magenta_spot",
+     "snow_night",
+     "ocean_light_rays",
+     "night_stars_violet",
+     "orange_spot",
+     "indigo_spot"
+    ],
+    "wow": [
+     "fast_heart_beating_frame0",
+     "elephant_slow_heart",
+     "vs_slide_in",
+     "heart_tempo_20_to_1",
+     "cake_2_years",
+     "elephant_60_tick",
+     "heart_on_scale_whip_to_paperclip",
+     "score_1_2",
+     "heat_waves_to_eating",
+     "whale_dive_slow_heart",
+     "log_counter_947M",
+     "log_counter_631M",
+     "near_equal_bars",
+     "heart_back_to_cover"
+    ],
+    "card": false
+   },
+   "slop_check": "notas finales: gancho 7, legibilidad 7, movimiento 7, variedad 8, marca 7, sincronía 7. 'No' en la hoja: 0. Cambios (ronda 2): el signo × no existe en la fuente Londrina (salía un recuadro) -> 'x20', '30x', '1.5x'; suelo nevado aclarado demasiado para los subtítulos -> gris azulado; contadores con las cifras exactas (946,728,000 y 631,152,000)",
+   "music_style": "ElevenLabs video-to-music: playful nature underscore, pizzicato strings, marimba, soft heartbeat kick ~100 BPM (70,3 s)"
+  },
+  "note": "Ejecución nocturna automática. Plan semanal (versus, nature) con storyboard (sin «aprobado»). Guion 190 palabras (standard); respuesta en la frase 10 (palabra 139/190, 73 %). Cambios por verificación: s4 'A mouse lives' -> 'A pet mouse lives' (ratones salvajes 12-18 meses, ADW); s10 'Now the maths' -> 'Now the numbers' (público EE. UU./R. U.). Revisor independiente (3 puntos, corregidos): 'as much as 40 pounds' -> 'over 40 pounds'; 'burn energy faster' -> 'for their size'; s9 ballena: 'slow hearts. And when a blue whale dives, its heart can drop…' (bradicardia de buceo, no solo tamaño). Voz: toma bruta 79,5 s -> 69,7 s con tighten.py. Música de ElevenLabs. Vídeo 70,3 s. Buffer: posts creados con la URL del vídeo. Red de seguridad: space_flame comprobado (enviado en las 3 redes)."
  }
 ]
