@@ -20,6 +20,8 @@ EXTRA_PHONES = {   # pronunciaciones de nombres propios que no están en cmudict
     "n1947": "N AY N T IY N F AO R T IY S EH V AH N", "n1878": "EY T IY N S EH V AH N T IY EY T",
     "n5500": "F AY V TH AW Z AH N D F AY V HH AH N D R AH D", "n250": "T UW HH AH N D R AH D F IH F T IY",
     "skywatchers": "S K AY W AA CH ER Z", "n2012": "T W EH N T IY T W EH L V", "martes": "M AA R T EH S", "viernes": "V Y EH R N EH S",
+    "n1839": "EY T IY N TH ER T IY N AY N", "rd": "T W EH N T IY TH ER D", "s": "EY T IY N TH ER T IY Z",
+    "lol": "EH L OW EH L", "o": "OW", "k": "K EY", "ok": "OW K EY", "oll": "AA L", "korrect": "K ER EH K T", "kinderhook": "K IH N D ER HH UH K",
 }
 LETTER = {"a": "AE", "b": "B", "c": "K", "d": "D", "e": "EH", "f": "F", "g": "G", "h": "HH", "i": "IH", "j": "JH", "k": "K",
           "l": "L", "m": "M", "n": "N", "o": "AA", "p": "P", "q": "K", "r": "R", "s": "S", "t": "T", "u": "AH", "v": "V",

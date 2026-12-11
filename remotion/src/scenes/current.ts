@@ -1,1 +1,1 @@
-export * from './heartbeats';
+export * from './ok_word';
