@@ -7,7 +7,7 @@
   "date": "2026-11-23",
   "note": "dicho por la dueña tras ampliar a Creator; renueva el 23/12; antes de las hojas B (918 v1 descartada + 918 v2 + 609 edición fallida)"
  },
- "estimated_balance": 88534,
+ "estimated_balance": 88043,
  "warn_below": 8000,
  "image_budget_month": 4000,
  "costs_estimate": {
@@ -442,6 +442,12 @@
    "slug": "heartbeats",
    "what": "music video-to-music (flow Q4RWsQia6pHRGabsab5B, node nl6DLbGng78Exvb5ZA7t, session DVD3luJt8PrJxdQYDxNT)",
    "credits": 527
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "ok_word",
+   "what": "voice Brad eleven_v4 (flow Q4RWsQia6pHRGabsab5B, node BwNTmkVJWUXQb8CntieT, session GOmwaEjn0aUiyNl8Y4pC)",
+   "credits": 491
   }
  ],
  "renewal_day": 30,
