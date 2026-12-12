@@ -2187,5 +2187,63 @@
    "youtube": "sent https://www.youtube.com/shorts/lpcowe0vrgU",
    "by": "red de seguridad (ejecución nocturna 12/12)"
   }
+ },
+ {
+  "date": "2026-12-12",
+  "category": "history",
+  "slug": "ok_word",
+  "title": "A secret 1839 Boston joke still hides in your OK.",
+  "hook": "A secret 1839 Boston joke still hides in your OK.",
+  "sources": [
+   "https://www.history.com/articles/the-birth-of-ok-175-years-ago",
+   "https://www.merriam-webster.com/wordplay/the-hilarious-history-of-ok-okay",
+   "https://www.npr.org/2010/11/20/131390650/ok-how-two-letters-made-america-s-greatest-word",
+   "https://www.mentalfloss.com/article/50042/whats-real-origin-ok",
+   "https://blog.oup.com/2011/03/ok-day/",
+   "https://www.wgbh.org/news/local/2015-04-01/how-boston-created-the-american-philosophy-in-2-letters-ok",
+   "https://www.smithsonianmag.com/arts-culture/the-history-of-the-green-bean-casserole-1-180953258/"
+  ],
+  "buffer_post_ids": {
+   "tiktok": "6b1c8eae6424bceeb2e8f27c",
+   "instagram": "6b1c8eb9669944ad5fa45b26",
+   "youtube": "6b1c8eb9eb81417f37dd5709"
+  },
+  "scheduled": "2026-12-12T14:00:00+01:00",
+  "duration_s": 63.5,
+  "pinned_comment": "Did you know OK stands for a joke misspelling? Yes or no 👇",
+  "qa": {
+   "fails": 0,
+   "warns": 2
+  },
+  "variants": {
+   "time_slot": "14:00",
+   "hook_style": "statement",
+   "caption_style": "teaser",
+   "format": "explainer",
+   "personality": "light",
+   "cta": "👇 Tag someone who needs to know this.",
+   "closing": "loop (mind_blown)",
+   "tiktok_mode": "api",
+   "share_ask": "caption",
+   "length": "standard",
+   "script_rules": "impact-v1",
+   "experiment": {
+    "batch": "B3-time-slots",
+    "test": "time_slots",
+    "option": "14:00",
+    "role": "variant"
+   },
+   "loop_join": "Two letters, both of them wrong. And that's how a secret 1839 Boston joke still hides in your OK.",
+   "engine": "remotion",
+   "quality_changes": [
+    "first_second_rule",
+    "share_rule",
+    "niche_hashtags",
+    "hook_checks_0712",
+    "hookscore_90"
+   ],
+   "hookscore": 100
+  },
+  "note": "Ejecución nocturna automática (en curso)."
  }
 ]
