@@ -2242,8 +2242,46 @@
     "hook_checks_0712",
     "hookscore_90"
    ],
-   "hookscore": 100
+   "hookscore": 100,
+   "look": {
+    "custom": [
+     "history_cover_rays",
+     "paper_stripes_framed_street",
+     "violet_pixels",
+     "teal_swirl",
+     "workshop_lamp",
+     "grey_mist",
+     "navy_bunting",
+     "velvet_curtain",
+     "dusk_stars",
+     "telegraph_wires_green",
+     "magenta_spot",
+     "indigo_spot",
+     "orange_spot",
+     "teal_spot"
+    ],
+    "wow": [
+     "giant_OK_on_newspaper_frame0",
+     "street_pan",
+     "LOL_vs_OW",
+     "newspaper_spin_twist",
+     "press_bang_sheet_ok",
+     "jokes_fade_one_by_one",
+     "1840_flag",
+     "Old_Kinderhook_O_K_yellow",
+     "flag_OK_spreads",
+     "morse_OK",
+     "OK_equals_question",
+     "quill_writes_oll_korrect",
+     "o_k_underlined",
+     "OK_tick_vs_misspelling",
+     "crosses_on_O_K_back_to_cover"
+    ],
+    "card": false
+   },
+   "slop_check": "notas finales: gancho 8, legibilidad 7, movimiento 7, variedad 8, marca 7, sincronía 7. 'No' en la hoja: 0. Cambios (ronda 1-2): O.F.M. tapaba el cuadro de la calle -> cuadro más pequeño y rótulo arriba; '= ?' solapaba 'O.K.' -> separados; círculos de la escena 'joke' desalineados con la o y la k -> letras en amarillo con subrayado rojo.",
+   "music_style": "ElevenLabs video-to-music: playful 1830s Americana, ragtime piano, banjo, brushes, fife ~105 BPM (63,5 s)"
   },
-  "note": "Ejecución nocturna automática (en curso)."
+  "note": "Ejecución nocturna automática. Plan semanal (explainer, history) con storyboard (sin «aprobado»; gancho y puente nuevos aprobados por la dueña el 11/12, prueba hookscore: 100). Guion 177 palabras (standard); respuesta 'All correct' en la palabra 138/177 (78 %). Gancho, puente y posición de la revelación intactos. Cambios por verificación: s5 'vanished within months' -> 'faded away' (sin fuente para 'meses'); s7 'the letters rang out at rallies, and soon all of America knew them' -> 'the letters became a campaign slogan, and soon they spread across the country'; s8 'slipped into everyday business, from offices to telegraph lines' -> 'outlived the campaign and found a new home on the telegraph lines' (negocios: una sola fuente). Revisor independiente ronda 1 (4 puntos): s3 'these came' -> 'many of them came'; s4 letras en pantalla en minúscula 'o.k.' como se imprimió; s7 'clubs' retirado tras ver History.com y Merriam-Webster; s11 'is spelled wrong' -> 'stands for a misspelling'. Ronda 2 sin puntos. Voz: toma bruta 71,2 s -> 62,9 s con tighten.py; '1839', '23rd', '1830s', LOL, O/K, oll korrect y Kinderhook añadidos a EXTRA_PHONES. Música de ElevenLabs. Vídeo 63,5 s. Buffer: posts creados con la URL del vídeo. Red de seguridad: heartbeats comprobado (enviado en las 3 redes). Pasos 8b/8c: create_trigger rechazado en la ejecución nocturna (requiere aprobación de la dueña); la comprobación la hará la red de seguridad de la próxima noche y el comentario fijado va en la notificación. Limpieza: borrado el mp4 del 4/12 (enviado en las 3 redes)."
  }
 ]
